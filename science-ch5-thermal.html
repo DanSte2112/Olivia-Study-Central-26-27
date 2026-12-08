@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thermal Energy Quiz Prep 🔥</title>
+<style>
+:root{--bg:#f3f6fb;--paper:#fff;--ink:#1d2433;--muted:#5d6779;--line:#dde3ee;--hot:#e4572e;--hot-soft:#fde7e0;--cold:#2f7fd8;--cold-soft:#e1edfb;--good:#22894f;--good-soft:#e3f5ea;--bad:#c62f3a;--bad-soft:#fbe5e7;--gold:#e8a317;--purple:#6c4fd1}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Avenir Next",ui-rounded,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+header.top{background:linear-gradient(110deg,#2f7fd8,#6c4fd1 50%,#e4572e);color:#fff;padding:18px 16px 24px}
+header.top .in{max-width:1000px;margin:0 auto}
+header a{color:#fff;text-decoration:none;font-weight:700;opacity:.9}
+h1{font-size:clamp(28px,5vw,40px);margin:6px 0 2px;line-height:1.1}
+h2{font-size:24px;margin:0 0 4px}h3{margin:6px 0 2px}
+.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.tabs .in{max-width:1000px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;padding:8px 12px}
+.tab{flex:none;border:1px solid var(--line);background:#fff;border-radius:99px;padding:8px 14px;font:700 15px inherit;font-family:inherit;color:var(--ink);cursor:pointer}
+.tab[aria-current="true"]{background:var(--purple);color:#fff;border-color:var(--purple)}
+main{max-width:1000px;margin:0 auto;padding:18px 14px 70px;display:grid;gap:16px}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:clamp(14px,3vw,24px);display:grid;gap:12px}
+.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.mode{border:1px solid var(--line);border-radius:16px;background:#fff;padding:16px;text-align:left;cursor:pointer;font:inherit;color:inherit;display:grid;gap:4px}
+.mode:hover{border-color:var(--purple)}.mode .t{font-weight:800;font-size:18px}
+.btn{border:0;border-radius:12px;padding:11px 16px;font:800 16px inherit;font-family:inherit;cursor:pointer;background:var(--purple);color:#fff}
+.btn.ghost{background:#ece8fb;color:var(--purple)}.btn:disabled{opacity:.5;cursor:default}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.calm{background:#eaf6ef;border:1px solid #cbe8d6;border-radius:14px;padding:12px 14px}
+.tip{background:#fff6dd;border:1px dashed #e8c15a;border-radius:14px;padding:12px 14px}
+.pill{display:inline-block;padding:3px 10px;border-radius:99px;background:#ece8fb;color:var(--purple);font-weight:700;font-size:13px}
+.card{border:1px solid var(--line);border-left:6px solid var(--purple);border-radius:12px;background:#fff;padding:12px 14px;display:grid;gap:4px}
+.card.hot{border-left-color:var(--hot)}.card.cold{border-left-color:var(--cold)}
+.card b.t{font-size:18px}
+.formula{font-size:clamp(20px,4vw,28px);font-weight:800;text-align:center;padding:14px;border-radius:14px;background:linear-gradient(90deg,var(--cold-soft),var(--hot-soft))}
+.fb{border-radius:12px;padding:10px 14px}.fb.ok{background:var(--good-soft);color:#17663a}.fb.no{background:var(--bad-soft);color:#8e1d26}.fb.warn{background:#fff3d6;color:#6b4e00}
+.opts{display:grid;gap:8px}
+.opt{display:flex;gap:10px;text-align:left;border:1px solid var(--line);border-radius:12px;background:#fff;padding:12px 14px;font:inherit;color:inherit;cursor:pointer}
+.opt:hover{border-color:var(--purple)}.opt.ok{background:var(--good-soft);border-color:var(--good)}.opt.no{background:var(--bad-soft);border-color:var(--bad)}
+.opt .k{font-weight:800;color:var(--purple)}
+.inp{font:700 20px inherit;font-family:inherit;padding:10px 12px;border:2px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);width:100%;max-width:220px}
+.inp:focus{outline:none;border-color:var(--purple)}.inp.ok{border-color:var(--good);background:var(--good-soft)}.inp.no{border-color:var(--bad);background:var(--bad-soft)}
+textarea.inp{max-width:none;min-height:110px;font-weight:500;font-size:16px}
+.steps{display:grid;gap:6px;font-size:18px}.steps div{background:#f6f4ff;border-radius:10px;padding:8px 12px}
+.bar{height:10px;border-radius:99px;background:#e6e9f2;overflow:hidden}.bar i{display:block;height:100%;background:var(--good);transition:width .3s}
+.score{font-size:46px;font-weight:800;color:var(--purple)}
+canvas{width:100%;max-width:520px;height:auto;border-radius:14px;background:#0f1730;display:block;margin:0 auto}
+input[type=range]{width:100%}
+.thermo{display:grid;grid-template-columns:1fr 1fr;gap:12px;text-align:center}
+.thermo .big{font-size:40px;font-weight:800}
+.flash{min-height:180px;border-radius:18px;border:2px solid var(--line);background:#fff;display:grid;place-items:center;text-align:center;padding:20px;cursor:pointer;font-size:19px;font-family:inherit;color:inherit}
+.flash .term{font-size:30px;font-weight:800;color:var(--purple)}
+.match{display:grid;grid-template-columns:1fr 1.6fr;gap:10px}@media (max-width:620px){.match{grid-template-columns:1fr}}
+.mcol{display:grid;gap:8px;align-content:start}
+.mitem{border:2px solid var(--line);border-radius:12px;background:#fff;padding:10px 12px;font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%}
+.mitem.sel{border-color:var(--gold);background:#fff6dd}.mitem.done{border-color:var(--good);background:var(--good-soft);opacity:.75;cursor:default}.mitem.no{animation:sh .35s;border-color:var(--bad)}
+@keyframes sh{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.sortbtns{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.sortbtns button{border:0;border-radius:14px;padding:16px 8px;font:800 17px inherit;font-family:inherit;color:#fff;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:99px;padding:8px 14px;font:700 15px inherit;font-family:inherit;cursor:pointer;color:var(--ink)}
+.chip.ok{background:var(--good-soft);border-color:var(--good)}.chip.no{background:var(--bad-soft);border-color:var(--bad)}
+.blank{display:inline-block;min-width:120px;border-bottom:3px solid var(--purple);text-align:center;font-weight:800;color:var(--purple)}
+.keys{display:flex;flex-wrap:wrap;gap:6px}.key{padding:3px 10px;border-radius:99px;font-size:13px;font-weight:700}.key.hit{background:var(--good-soft);color:var(--good)}.key.miss{background:var(--bad-soft);color:var(--bad)}
+.sample{background:#f1eefc;border-radius:12px;padding:12px 14px}
+table.cmp{width:100%;border-collapse:collapse;font-size:15px}table.cmp th,table.cmp td{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}table.cmp th{background:#f1eefc}
+.speak{border:0;background:#ece8fb;color:var(--purple);border-radius:99px;padding:3px 10px;cursor:pointer;font-weight:700}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+</style></head><body>
+<header class="top"><div class="in"><a href="./">← Study Central</a><h1>Thermal Energy 🔥❄️</h1><div>Science · Quiz on Chapter 5, Lessons 1 & 2 · formula, matching, multiple choice, written</div></div></header>
+<nav class="tabs"><div class="in" id="tabs"></div></nav>
+<main id="app"></main>
+<script>
+// ================= CONTENT (from the teacher's slides & textbook pages 162–181) =================
+const VOCAB=[
+ ["Kinetic energy","The energy an object has because of its motion.","L1","⚡ motion"],
+ ["Potential energy","Energy stored in an object because of its position (for particles, the distance between them). The farther apart particles are, the more potential energy they have.","L1","📦 stored"],
+ ["Thermal energy","The SUM of the kinetic energy and the potential energy of the particles that make up an object.","L1","➕ KE + PE"],
+ ["Temperature","The measure of the AVERAGE kinetic energy of the particles in a material.","L1","🌡️ average KE"],
+ ["Heat","The movement of thermal energy from a region of higher temperature to a region of lower temperature.","L1","🔥➡️❄️ always hot to cold"],
+ ["Thermometer","The tool used to measure temperature. Common scales: Celsius (°C), Fahrenheit (°F), and Kelvin (K).","L1","🌡️ measures temperature"],
+ ["Radiation","The transfer of thermal energy from one material to another by electromagnetic waves. It doesn't need matter, so it can travel through empty space.","L2","☀️ waves, no touching"],
+ ["Conduction","The transfer of thermal energy between materials by the collisions of particles.","L2","🤝 touching / collisions"],
+ ["Thermal conductor","A material through which thermal energy flows easily (like metal).","L2","🥄 metal spoon"],
+ ["Thermal insulator","A material through which thermal energy does NOT flow easily (like cloth, wood, plastic).","L2","🧤 oven mitt"],
+ ["Specific heat","The amount of thermal energy it takes to increase the temperature of 1 kg of a material by 1°C.","L2","💧 water = high"],
+ ["Thermal expansion","An increase in a material's volume when its temperature increases.","L2","🎈 heats up → spreads out"],
+ ["Thermal contraction","A decrease in a material's volume when its temperature decreases.","L2","🥶 cools down → shrinks"],
+ ["Convection","The transfer of thermal energy by the movement of particles from one part of a material to another. It only happens in fluids (liquids and gases).","L2","🌀 fluids move"],
+ ["Convection current","The movement of fluids in a cycle because of convection.","L2","🔄 warm rises, cool sinks"]
+];
+const FACTS1=[
+ ["Everything is made of moving particles","Every solid, liquid, and gas is made of trillions of tiny particles that are always moving. Moving particles have kinetic energy, and the faster they move, the more kinetic energy they have."],
+ ["Particles also have potential energy","The greater the average distance between particles, the greater their potential energy. Gas particles are farthest apart, then liquids, then solids."],
+ ["Temperature vs. thermal energy","Temperature is the AVERAGE kinetic energy of the particles. Thermal energy is the TOTAL (kinetic + potential). Warmer air has particles moving at a greater average speed than colder air."],
+ ["Heat is energy on the move","All objects have thermal energy, but you only heat something when thermal energy transfers from one object to another, always from warmer to cooler. The bigger the temperature difference, the faster heating happens."],
+ ["When a material is heated, its temperature changes","A temperature change always means the kinetic energy of the particles changed."],
+ ["Bonus: state changes and absolute zero","While water melts or boils, its thermal energy changes but its temperature stays the same. At 0 Kelvin (absolute zero), all particle motion stops."]
+];
+const FACTS2=[
+ ["3 ways thermal energy moves","☀️ Radiation (waves), 🤝 Conduction (touching / collisions), 🌀 Convection (moving fluids)."],
+ ["Radiation","Travels by electromagnetic waves and doesn't need matter, so it is the ONLY way the Sun's energy reaches Earth through empty space. All objects radiate thermal energy, even ice cubes and people. Radiation can also travel through solids, liquids, and gases."],
+ ["Conduction","Faster (hotter) particles collide with slower (cooler) particles and pass along kinetic energy. It continues until the temperatures are equal. Example: a cold glass of lemonade warming up in warm air."],
+ ["Conductors vs. insulators","Metals are good conductors because their electrons move easily and collide often. That's why the metal seat-belt buckle gets hotter than the cloth seat in a hot car. Insulators (cloth, wood, plastic) have electrons that don't move easily, so there are fewer collisions."],
+ ["Specific heat","LOW specific heat (metals) means it heats up and cools down QUICKLY, because a small amount of energy raises its temperature a lot. HIGH specific heat (water) means it heats up and cools down SLOWLY. Conductors usually have low specific heat and insulators high. Water's high specific heat makes it good for cooling, like in car engines, and keeps pools cool in summer."],
+ ["Expansion & contraction","When a material is heated, its particles move faster and spread out, so it expands. When cooled, the particles move closer together, so it contracts. It's most noticeable in GASES, less in liquids, and least in solids."],
+ ["Convection & convection currents","Only in fluids (liquids and gases). Heated fluid expands, becomes less dense, and rises, while cooler, denser fluid sinks to take its place. This cycle is a convection current, as in boiling water, ocean currents, and air in the atmosphere. Near the equator, warm air rises, then cools and sinks, which creates climate patterns."]
+];
+const SORT=[
+ ["The Sun warms your face on a cold day","rad"],["You feel the heat of a campfire without touching it","rad"],["Thermal energy travels from the Sun to Earth through space","rad"],["A heat lamp keeps fries warm at a restaurant","rad"],
+ ["A metal spoon in hot soup gets hot","con"],["A metal seat-belt buckle burns your leg in a hot car","con"],["An ice cube melts in your hand","con"],["A pan heats up on a hot stove burner","con"],["Warm air heats a cold glass of lemonade","con"],
+ ["The second floor of a house feels warmer than the first","vec"],["Water circulates in a pot of boiling water","vec"],["Ocean currents move warm and cold water around Earth","vec"],["Warm air near the equator rises, cools, and sinks","vec"],["Hot air rises in a hot-air balloon","vec"]
+];
+const SORTNAME={rad:"☀️ Radiation",con:"🤝 Conduction",vec:"🌀 Convection"};
+const SORTWHY={rad:"Energy travels as electromagnetic waves, with no touching needed.",con:"Particles touch and collide, passing energy from hot to cold.",vec:"A fluid (liquid or gas) moves: warm rises and cool sinks."};
+const MC=[
+ ["Which describes the sum of the kinetic energy and the potential energy of the particles in a material?",["heat","temperature","thermal energy","mechanical energy"],2],
+ ["Temperature is a measure of the…",["total energy of all particles","average kinetic energy of the particles","potential energy of the particles","size of the particles"],1],
+ ["Heat always moves…",["from cooler to warmer","from warmer to cooler","only through metals","only in liquids"],1],
+ ["A temperature change in a substance always means…",["its state has changed","the kinetic energy of its particles has changed","its potential energy has changed","its mass has changed"],1],
+ ["The particles in warm air compared with cold air…",["move at a greater average speed","move at a slower average speed","don't move","are larger"],0],
+ ["What tool measures temperature?",["barometer","thermometer","thermostat","scale"],1],
+ ["Water boils at…",["100°F","32°C","100°C (212°F)","0°C"],2],
+ ["Water freezes at…",["0°C (32°F)","32°C","0°F","100°C"],0],
+ ["At what temperature does all particle motion stop?",["0°C","0 Kelvin","32°F","100 Kelvin"],1],
+ ["The transfer of thermal energy by electromagnetic waves is called…",["conduction","radiation","convection","specific heat"],1],
+ ["Thermal energy from the Sun reaches Earth by…",["conduction","convection","radiation","contraction"],2],
+ ["The transfer of thermal energy between materials by the collisions of particles is…",["convection","conduction","radiation","thermal expansion"],1],
+ ["Which is a good thermal conductor?",["cloth","wood","metal","plastic"],2],
+ ["Which is a good thermal insulator?",["copper pot","aluminum foil","silver spoon","wool mitten"],3],
+ ["Why are metals good thermal conductors?",["Their electrons move easily and collide often","They are heavy","They have high specific heat","They don't have particles"],0],
+ ["A material with a LOW specific heat will…",["heat up slowly","heat up quickly with a small amount of energy","never change temperature","always be a liquid"],1],
+ ["Why is water good for cooling car engines?",["It has a low specific heat","It has a high specific heat","It is a conductor","It expands a lot"],1],
+ ["In which would thermal expansion be MOST noticeable?",["the metal parts of a car","the water in a cup","the air in a balloon","a wooden table"],2],
+ ["A decrease in a material's volume when its temperature decreases is…",["thermal expansion","thermal contraction","conduction","radiation"],1],
+ ["Convection can only happen in…",["solids","fluids (liquids and gases)","empty space","metals"],1],
+ ["In a convection current, warm fluid…",["sinks because it is denser","rises because it is less dense","stops moving","becomes a solid"],1],
+ ["The movement of fluids in a cycle because of convection is a…",["convection current","thermal conductor","thermal contraction","radiation wave"],0],
+ ["Conduction continues until…",["the hotter object melts","the temperatures of the objects are equal","the cooler object explodes","all energy is destroyed"],1],
+ ["Which material does thermal energy NOT flow through easily?",["thermal conductor","thermal insulator","convection current","metal"],1],
+ ["When a material is heated, it usually…",["contracts","expands","loses all its particles","stops moving"],1]
+];
+const COMPLETION=[ // sentence with ___, answer, bank group
+ ["___ is the sum of the kinetic energy and potential energy of the particles in a material.","thermal energy"],
+ ["The energy of motion is ___.","kinetic energy"],
+ ["___ is energy stored because of the position of particles.","potential energy"],
+ ["___ is the measure of the average kinetic energy of the particles in a material.","temperature"],
+ ["The movement of thermal energy from a warmer object to a cooler object is called ___.","heat"],
+ ["A ___ is used to measure temperature.","thermometer"],
+ ["___ is the only way thermal energy can travel from the Sun to Earth.","radiation"],
+ ["A material through which thermal energy flows easily is a thermal ___.","conductor"],
+ ["A material through which thermal energy does not flow easily is a thermal ___.","insulator"],
+ ["Water has a high ___, so it heats up and cools down slowly.","specific heat"],
+ ["Convection only happens in ___, which are liquids and gases.","fluids"],
+ ["The cycle of warm fluid rising and cool fluid sinking is a convection ___.","current"],
+ ["An increase in volume when temperature increases is thermal ___.","expansion"],
+ ["A decrease in volume when temperature decreases is thermal ___.","contraction"],
+ ["Conduction is the transfer of thermal energy by ___ between particles.","collisions"]
+];
+const WRITTEN=[
+ {q:"What is the difference between heat and temperature?",a:"Temperature is the measure of the average kinetic energy of the particles in a material. Heat is the movement of thermal energy from a warmer object to a cooler object. Temperature is how hot something is; heat is energy moving.",k:[["average"],["kinetic"],["movement","moves","transfer"],["warmer","hotter","higher"]]},
+ {q:"What is the difference between thermal energy and temperature?",a:"Thermal energy is the total, or sum, of the kinetic and potential energy of all the particles in an object. Temperature is only the average kinetic energy of the particles.",k:[["sum","total"],["potential"],["average"],["kinetic"]]},
+ {q:"Identify one material that is a good thermal conductor and one that is a good thermal insulator.",a:"Metal (like a spoon or seat-belt buckle) is a good thermal conductor. Cloth, wood, or plastic is a good thermal insulator.",k:[["metal","copper","aluminum","iron","silver","steel"],["cloth","wood","plastic","wool","rubber","foam","fabric"]]},
+ {q:"By what type of energy transfer does the Sun's energy travel to Earth? Explain.",a:"Radiation. The Sun's energy travels by electromagnetic waves, which do not need matter, so they can move through the empty space between the Sun and Earth.",k:[["radiation"],["wave"],["space","vacuum","no matter","doesn't need","does not need"]]},
+ {q:"Tell how the volume of a material is related to its temperature. Use the terms thermal expansion and thermal contraction.",a:"When a material's temperature increases, its particles move faster and spread out, so its volume increases. This is thermal expansion. When its temperature decreases, its particles move closer together, so its volume decreases. This is thermal contraction.",k:[["expansion"],["contraction"],["increase","increases","heated","rises"],["decrease","decreases","cooled"],["volume"]]},
+ {q:"Explain how a convection current forms.",a:"When part of a fluid is heated, its particles move faster and spread out, so it becomes less dense and rises. Cooler, denser fluid sinks to take its place. This repeating cycle is a convection current, like boiling water in a pot.",k:[["fluid","liquid","gas","water","air"],["rise","rises"],["sink","sinks"],["dense","density"],["cycle"]]},
+ {q:"Why does a metal spoon in hot soup get hot, but a wooden spoon doesn't get as hot?",a:"Metal is a thermal conductor. Its electrons move easily and collide often, so thermal energy flows through it quickly by conduction. Wood is a thermal insulator, so thermal energy does not flow through it easily.",k:[["conductor","conduction"],["insulator"],["electron","collide","collision"]]},
+ {q:"What does it mean for water to have a high specific heat? Give an example.",a:"Specific heat is the amount of thermal energy needed to raise the temperature of 1 kg of a material by 1°C. Water's specific heat is high, so it takes a lot of energy to change its temperature, and it heats up and cools down slowly. That's why pools stay cool in summer and why water is used to cool car engines.",k:[["1 kg","one kilogram","1kg"],["1°c","1 degree","one degree","1 °c"],["slow","slowly","a lot"],["pool","engine","cool"]]}
+];
+const CONV={c2f:[0,10,15,20,25,30,35,37,40,50,60,80,100,-10,-40],f2c:[32,41,50,59,68,77,86,95,98.6,104,122,212,14,5,-40]};
+
+// ================= HELPERS =================
+const KEY="sci-ch5-thermal";let S={best:{}};try{const x=localStorage.getItem(KEY);if(x)S=Object.assign(S,JSON.parse(x));}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}};const best=(k,v)=>{if(!(S.best[k]>=v)){S.best[k]=v;save();}};
+const $=s=>document.querySelector(s);const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const R=a=>a[Math.floor(Math.random()*a.length)];const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+function speak(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang="en-US";u.rate=.95;speechSynthesis.speak(u);}catch(e){}}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-say]");if(b)speak(b.dataset.say);});
+const sb=t=>`<button class="speak" data-say="${esc(t)}" aria-label="Read aloud">🔊</button>`;
+const fmt=n=>{const r=Math.round(n*10)/10;return (Object.is(r,-0)?0:r).toString();};
+const c2f=c=>c*1.8+32,f2c=f=>(f-32)/1.8;
+let ANIM=null;
+function done(name,ok,n,again,back){$("#app").innerHTML=`<section class="panel" style="text-align:center;justify-items:center"><h2>${name} done!</h2><div class="score">${ok} / ${n}</div><p>${ok/n>=.9?"🌟 You've got this!":ok/n>=.7?"💪 Almost there. Once more to lock it in!":"🧠 Every round makes it stick. Review and try again!"}</p><div class="row"><button class="btn" onclick="${again}">Again</button><button class="btn ghost" onclick="${back}">Back</button></div></section>`;}
+
+// ================= NAV =================
+const VIEWS=[["home","Start"],["l1","🌡️ Lesson 1"],["l2","🔥 Lesson 2"],["formula","🧮 Formula"],["vocab","📇 Vocab & Matching"],["mc","✅ Multiple Choice"],["written","✍️ Written"],["quiz","📝 Practice Quiz"]];
+let view="home";
+function nav(v){view=v;cancelAnimationFrame(ANIM);try{speechSynthesis.cancel();}catch(e){}
+ $("#tabs").innerHTML=VIEWS.map(([k,l])=>`<button class="tab" aria-current="${k===view}" onclick="nav('${k}')">${l}</button>`).join("");
+ ({home,l1,l2,formula:formulaHome,vocab:vocabHome,mc:mcStart,written:writtenHome,quiz:quizStart})[v]();window.scrollTo(0,0);}
+const mode=(fn,t,d,b)=>`<button class="mode" onclick="${fn}"><span class="t">${t}</span><span class="muted">${d}</span>${b!=null?`<span class="pill" style="justify-self:start">Best: ${b}</span>`:""}</button>`;
+
+function home(){
+ $("#app").innerHTML=`<section class="panel"><div class="calm">💜 <b>Hi Olivia!</b> This quiz covers just 2 lessons and about 15 words. Learn them a little at a time, and you'll be ready.</div>
+ <h2>What's on the quiz</h2><div class="grid">
+  <div class="card cold"><b class="t">🧮 One formula</b><span>Converting °F ↔ °C. Learn both directions step by step.</span><button class="btn" onclick="nav('formula')">Practice</button></div>
+  <div class="card"><b class="t">📇 Matching</b><span>Match each word to its definition.</span><button class="btn" onclick="nav('vocab')">Practice</button></div>
+  <div class="card"><b class="t">✅ Multiple choice</b><span>25 questions in the style of your textbook quizzes.</span><button class="btn" onclick="nav('mc')">Practice</button></div>
+  <div class="card hot"><b class="t">✍️ Written</b><span>Short explanations, with a checker and sample answers.</span><button class="btn" onclick="nav('written')">Practice</button></div>
+ </div></section>
+ <section class="panel"><h2>Suggested order (about 20 minutes a day)</h2><div class="grid">
+  ${mode("nav('l1')","1 · Lesson 1","Thermal energy, temperature, heat, plus a particle simulator.")}
+  ${mode("nav('formula')","2 · The formula","°F ↔ °C with a step-by-step coach.",S.best.formula!=null?S.best.formula+"%":null)}
+  ${mode("nav('l2')","3 · Lesson 2","Radiation, conduction, convection, plus a sorting game.",S.best.sort!=null?S.best.sort+"%":null)}
+  ${mode("nav('vocab')","4 · Vocab","Flashcards, matching, and word-bank fill-ins.",S.best.match!=null?S.best.match+"%":null)}
+  ${mode("nav('quiz')","5 · Practice Quiz","All 4 parts, like the real quiz.",S.best.quiz!=null?S.best.quiz+"%":null)}
+ </div></section>`;}
+
+// ================= LESSON 1 =================
+function l1(){
+ $("#app").innerHTML=`<section class="panel"><h2>🌡️ Lesson 1: Thermal Energy, Temperature, and Heat</h2>
+ <div class="grid">${VOCAB.filter(v=>v[2]==="L1").map(([w,d,_,h])=>`<div class="card"><b class="t">${w} ${sb(w+". "+d)}</b><span>${d}</span><span class="pill" style="justify-self:start">${h}</span></div>`).join("")}</div></section>
+ <section class="panel"><h2>🔬 Particle simulator</h2><p class="muted">Slide to heat it up or cool it down. Watch what the particles do!</p>
+ <canvas id="cv" width="520" height="260" aria-label="Moving particles that speed up as temperature increases"></canvas>
+ <input type="range" id="tmp" min="0" max="100" value="35" aria-label="Temperature">
+ <div class="sample" id="simtxt" aria-live="polite"></div></section>
+ <section class="panel"><h2>Key ideas</h2>${FACTS1.map(([t,d])=>`<div class="card cold"><b>${t}</b><span>${d}</span></div>`).join("")}
+ <div class="tip">🧠 <b>Don't mix them up:</b> <b>Temperature</b> = the <i>average</i> (like your average grade). <b>Thermal energy</b> = the <i>total</i> (KE + PE). <b>Heat</b> = energy <i>moving</i> from hot ➜ cold.</div>
+ <div class="row"><button class="btn" onclick="nav('formula')">Next: the formula →</button></div></section>`;
+ const cv=$("#cv"),ctx=cv.getContext("2d"),P=Array.from({length:45},()=>({x:Math.random()*520,y:Math.random()*260,a:Math.random()*6.28}));
+ const txt=()=>{const t=+$("#tmp").value;$("#simtxt").innerHTML=t<25?"❄️ <b>Cold:</b> particles move slowly, so they have low average kinetic energy and a low temperature.":t<65?"🌤️ <b>Warm:</b> particles move faster, so they have more kinetic energy and a higher temperature.":"🔥 <b>Hot:</b> particles move very fast and spread out, so they have high kinetic energy, a high temperature, and the material expands!";};
+ $("#tmp").oninput=txt;txt();
+ const step=()=>{if(!$("#tmp"))return;const t=+$("#tmp").value,sp=.3+t/14,col=`hsl(${220-t*2.1},85%,60%)`;ctx.fillStyle="#0f1730";ctx.fillRect(0,0,520,260);
+  P.forEach(p=>{p.a+=(Math.random()-.5)*.6;p.x+=Math.cos(p.a)*sp;p.y+=Math.sin(p.a)*sp;if(p.x<6||p.x>514)p.a=Math.PI-p.a;if(p.y<6||p.y>254)p.a=-p.a;p.x=Math.max(6,Math.min(514,p.x));p.y=Math.max(6,Math.min(254,p.y));
+   ctx.beginPath();ctx.arc(p.x,p.y,6,0,6.28);ctx.fillStyle=col;ctx.fill();});ANIM=requestAnimationFrame(step);};step();}
+
+// ================= LESSON 2 =================
+function l2(){
+ $("#app").innerHTML=`<section class="panel"><h2>🔥 Lesson 2: Thermal Energy Transfers</h2>
+ <div class="grid">
+  <div class="card hot"><b class="t">☀️ Radiation</b><span>Electromagnetic waves. No touching, no matter needed. Example: the Sun, a campfire.</span></div>
+  <div class="card"><b class="t">🤝 Conduction</b><span>Particles collide (touching). Example: a metal spoon in hot soup.</span></div>
+  <div class="card cold"><b class="t">🌀 Convection</b><span>Fluids move: warm rises, cool sinks. Example: boiling water, a warm 2nd floor.</span></div>
+ </div>
+ <div class="tip">🧠 <b>Memory trick:</b> <b>R</b>adiation = <b>R</b>ays · Con<b>d</b>uction = <b>d</b>irect contact · Con<b>v</b>ection = mo<b>v</b>ing fluids</div>
+ <div class="row"><button class="btn" onclick="sortGame()">🎯 Play: Which transfer is it?</button></div></section>
+ <section class="panel"><h2>Vocabulary</h2><div class="grid">${VOCAB.filter(v=>v[2]==="L2").map(([w,d,_,h])=>`<div class="card"><b class="t">${w} ${sb(w+". "+d)}</b><span>${d}</span><span class="pill" style="justify-self:start">${h}</span></div>`).join("")}</div></section>
+ <section class="panel"><h2>Key ideas</h2>${FACTS2.map(([t,d])=>`<div class="card hot"><b>${t}</b><span>${d}</span></div>`).join("")}
+ <table class="cmp"><tr><th></th><th>Low specific heat</th><th>High specific heat</th></tr><tr><td><b>Example</b></td><td>Metals (conductors)</td><td>Water, insulators</td></tr><tr><td><b>Heats up / cools down</b></td><td>Quickly</td><td>Slowly</td></tr><tr><td><b>Energy to raise temperature</b></td><td>A little</td><td>A lot</td></tr></table></section>`;}
+let SG=null;
+function sortGame(){SG={list:shuffle(SORT).slice(0,10),i:0,ok:0};sortStep();}
+function sortStep(){if(SG.i>=SG.list.length){best("sort",Math.round(SG.ok/SG.list.length*100));return done("Which transfer?",SG.ok,SG.list.length,"sortGame()","nav('l2')");}
+ const [s,a]=SG.list[SG.i];
+ $("#app").innerHTML=`<section class="panel"><div class="row" style="justify-content:space-between"><span class="pill">${SG.i+1} of ${SG.list.length} · ✅ ${SG.ok}</span><button class="btn ghost" onclick="nav('l2')">← Lesson 2</button></div>
+ <div class="bar"><i style="width:${SG.i/SG.list.length*100}%"></i></div><p style="font-size:22px;font-weight:700;text-align:center">${s}</p>
+ <div class="sortbtns"><button style="background:var(--hot)" data-a="rad">☀️ Radiation</button><button style="background:var(--purple)" data-a="con">🤝 Conduction</button><button style="background:var(--cold)" data-a="vec">🌀 Convection</button></div><div id="fb"></div></section>`;
+ document.querySelectorAll(".sortbtns button").forEach(b=>b.onclick=()=>{if(SG.lock)return;SG.lock=true;const ok=b.dataset.a===a;if(ok)SG.ok++;
+  document.querySelectorAll(".sortbtns button").forEach(x=>{x.disabled=true;x.style.opacity=x.dataset.a===a?1:.35;});
+  $("#fb").innerHTML=`<div class="fb ${ok?"ok":"no"}"><b>${ok?"✅ Yes!":"It's "+SORTNAME[a]+"."}</b> ${SORTWHY[a]}</div><div class="row" style="margin-top:10px"><button class="btn" id="nb">Next</button></div>`;
+  $("#nb").onclick=()=>{SG.lock=false;SG.i++;sortStep();};$("#nb").focus();});}
+
+// ================= FORMULA =================
+function formulaHome(){
+ $("#app").innerHTML=`<section class="panel"><h2>🧮 The Formula: °F ↔ °C</h2>
+ <div class="formula">°F = (°C × 1.8) + 32</div><div class="formula">°C = (°F − 32) ÷ 1.8</div>
+ <p class="muted" style="text-align:center">1.8 is the same as 9/5. Your teacher's slides use both.</p>
+ <div class="tip">🧠 <b>How to remember the order:</b><br>➡️ <b>To Fahrenheit:</b> multiply by 1.8 FIRST, then ADD 32.<br>⬅️ <b>To Celsius:</b> SUBTRACT 32 FIRST, then divide by 1.8. (Undo it backwards!)<br>✅ <b>Check:</b> °F is always the bigger number (until −40, where they're equal).</div>
+ <table class="cmp"><tr><th>Landmark</th><th>°C</th><th>°F</th></tr><tr><td>Water freezes</td><td>0°C</td><td>32°F</td></tr><tr><td>Room temperature</td><td>20°C</td><td>68°F</td></tr><tr><td>Body temperature</td><td>37°C</td><td>98.6°F</td></tr><tr><td>Water boils</td><td>100°C</td><td>212°F</td></tr></table></section>
+ <section class="panel"><h2>🌡️ Try it: slide the thermometer</h2><input type="range" id="tc" min="-40" max="110" value="20" aria-label="Celsius">
+ <div class="thermo"><div class="card cold"><span class="muted">Celsius</span><span class="big" id="vc"></span></div><div class="card hot"><span class="muted">Fahrenheit</span><span class="big" id="vf"></span></div></div><div class="steps" id="vs"></div></section>
+ <section class="panel"><div class="row"><button class="btn" onclick="convDrill()">Start the formula coach (10 problems)</button></div></section>`;
+ const upd=()=>{const c=+$("#tc").value,f=c2f(c);$("#vc").textContent=c+"°C";$("#vf").textContent=fmt(f)+"°F";$("#vs").innerHTML=`<div>°F = (${c} × 1.8) + 32</div><div>°F = ${fmt(c*1.8)} + 32 = <b>${fmt(f)}°F</b></div>`;};$("#tc").oninput=upd;upd();}
+let CD=null;
+function convProblem(){const dir=Math.random()<.5?"c2f":"f2c",v=R(CONV[dir]);return {dir,v,ans:dir==="c2f"?c2f(v):f2c(v)};}
+function convSteps(p){return p.dir==="c2f"?[`°F = (°C × 1.8) + 32`,`°F = (${p.v} × 1.8) + 32`,`°F = ${fmt(p.v*1.8)} + 32`,`<b>°F = ${fmt(p.ans)}</b>`]:[`°C = (°F − 32) ÷ 1.8`,`°C = (${p.v} − 32) ÷ 1.8`,`°C = ${fmt(p.v-32)} ÷ 1.8`,`<b>°C = ${fmt(p.ans)}</b>`];}
+function convDrill(){CD={i:0,ok:0,n:10};convStep();}
+function convStep(){if(CD.i>=CD.n){best("formula",Math.round(CD.ok/CD.n*100));return done("Formula coach",CD.ok,CD.n,"convDrill()","nav('formula')");}
+ const p=convProblem();let shown=0;const st=convSteps(p);
+ $("#app").innerHTML=`<section class="panel"><div class="row" style="justify-content:space-between"><span class="pill">${CD.i+1} of ${CD.n} · ✅ ${CD.ok}</span><button class="btn ghost" onclick="nav('formula')">← Formula</button></div>
+ <p style="font-size:24px;font-weight:800;text-align:center">Convert <span style="color:${p.dir==="c2f"?"var(--cold)":"var(--hot)"}">${p.v}°${p.dir==="c2f"?"C":"F"}</span> to °${p.dir==="c2f"?"F":"C"}</p>
+ <div class="formula" style="font-size:20px">${p.dir==="c2f"?"°F = (°C × 1.8) + 32":"°C = (°F − 32) ÷ 1.8"}</div>
+ <div class="row" style="justify-content:center"><input class="inp" id="in" inputmode="decimal" aria-label="Your answer" placeholder="Answer"><b>°${p.dir==="c2f"?"F":"C"}</b><button class="btn" id="go">Check</button><button class="btn ghost" id="hint">Show a step</button></div>
+ <div class="steps" id="st"></div><div id="fb"></div></section>`;
+ $("#in").focus();
+ $("#hint").onclick=()=>{if(shown<st.length-1){shown++;$("#st").innerHTML=st.slice(0,shown+1).map(x=>`<div>${x}</div>`).join("");}};
+ const check=()=>{const t=parseFloat($("#in").value.replace(",","."));if(isNaN(t))return;const ok=Math.abs(t-p.ans)<=.15;if(ok&&shown<1)CD.ok++;else if(ok)CD.ok+=.5;
+  $("#in").classList.add(ok?"ok":"no");$("#in").readOnly=true;$("#go").disabled=true;$("#hint").disabled=true;
+  $("#st").innerHTML=st.map(x=>`<div>${x}</div>`).join("");
+  $("#fb").innerHTML=`<div class="fb ${ok?"ok":"no"}">${ok?"✅ Correct!"+(shown?" (with a hint: half credit)":""):`The answer is <b>${fmt(p.ans)}°${p.dir==="c2f"?"F":"C"}</b>. Check the steps above. ${p.dir==="f2c"?"Did you subtract 32 FIRST?":"Did you multiply by 1.8 BEFORE adding 32?"}`}</div><div class="row" style="margin-top:10px"><button class="btn" id="nb">Next</button></div>`;
+  $("#nb").onclick=()=>{CD.i++;convStep();};setTimeout(()=>{const n=$("#nb");n&&n.focus();},250);};
+ $("#go").onclick=check;$("#in").onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();check();}};}
+
+// ================= VOCAB =================
+function vocabHome(){
+ $("#app").innerHTML=`<section class="panel"><h2>📇 Vocab (15 words)</h2><div class="grid">
+ ${mode("flash(0)","1 · Flashcards","Tap to flip.")}
+ ${mode("matchGame()","2 · Matching","Match words to definitions, like the quiz.",S.best.match!=null?S.best.match+"%":null)}
+ ${mode("compStart()","3 · Word-bank fill-in","Complete the sentence, like Lesson Quiz B.",S.best.comp!=null?S.best.comp+"%":null)}</div></section>
+ <section class="panel"><h3>All 15 words</h3>${VOCAB.map(([w,d,l,h])=>`<div class="card ${l==="L1"?"cold":"hot"}"><b class="t">${w} <span class="pill">Lesson ${l[1]}</span> ${sb(w+". "+d)}</b><span>${d}</span><span class="muted">💡 ${h}</span></div>`).join("")}</section>`;}
+function flash(i){const n=VOCAB.length;i=(i+n)%n;const [w,d,_,h]=VOCAB[i];let side=0;
+ $("#app").innerHTML=`<section class="panel"><div class="row" style="justify-content:space-between"><h2>Flashcards</h2><button class="btn ghost" onclick="vocabHome()">← Vocab</button></div><p class="muted">${i+1} of ${n} · tap the card to flip</p>
+ <button class="flash" id="fc"><span class="term">${w}</span></button><div class="row" style="justify-content:center"><button class="btn ghost" onclick="flash(${i-1})">← Back</button><button class="btn" onclick="flash(${i+1})">Next →</button></div></section>`;
+ $("#fc").onclick=()=>{side=1-side;$("#fc").innerHTML=side?`<span>${d}<br><br><span class="pill">${h}</span></span>`:`<span class="term">${w}</span>`;};}
+let MG=null;
+function matchGame(){const pick=shuffle(VOCAB).slice(0,5);MG={sel:null,done:0,miss:0};
+ $("#app").innerHTML=`<section class="panel"><div class="row" style="justify-content:space-between"><h2>Matching</h2><button class="btn ghost" onclick="vocabHome()">← Vocab</button></div><p class="muted">Tap a word, then tap its definition.</p>
+ <div class="match"><div class="mcol" id="L">${pick.map(([w],i)=>`<button class="mitem" data-i="${i}">${w}</button>`).join("")}</div><div class="mcol" id="Rt">${shuffle(pick.map((v,i)=>[v,i])).map(([v,i])=>`<button class="mitem" data-i="${i}">${v[1]}</button>`).join("")}</div></div><div id="fb"></div></section>`;
+ document.querySelectorAll("#L .mitem").forEach(b=>b.onclick=()=>{if(b.classList.contains("done"))return;MG.sel=+b.dataset.i;document.querySelectorAll("#L .mitem").forEach(x=>x.classList.toggle("sel",x===b));});
+ document.querySelectorAll("#Rt .mitem").forEach(b=>b.onclick=()=>{if(b.classList.contains("done")||MG.sel===null)return;
+  if(+b.dataset.i===MG.sel){[b,document.querySelector(`#L .mitem[data-i="${MG.sel}"]`)].forEach(x=>{x.classList.add("done");x.classList.remove("sel");});MG.sel=null;MG.done++;
+   if(MG.done===5){best("match",Math.round(5/(5+MG.miss)*100));$("#fb").innerHTML=`<div class="fb ok">🎉 All matched with ${MG.miss} mistake${MG.miss===1?"":"s"}!</div><div class="row" style="margin-top:10px"><button class="btn" onclick="matchGame()">New set</button></div>`;}}
+  else{MG.miss++;b.classList.add("no");setTimeout(()=>b.classList.remove("no"),400);}});}
+let CP=null;
+function compStart(){CP={list:shuffle(COMPLETION).slice(0,8),i:0,ok:0};compStep();}
+function compStep(){if(CP.i>=CP.list.length){best("comp",Math.round(CP.ok/CP.list.length*100));return done("Word-bank fill-in",CP.ok,CP.list.length,"compStart()","vocabHome()");}
+ const [s,a]=CP.list[CP.i];const bank=shuffle([a,...shuffle([...new Set(COMPLETION.map(c=>c[1]))].filter(x=>x!==a)).slice(0,4)]);const [pre,post]=s.split("___");
+ $("#app").innerHTML=`<section class="panel"><div class="row" style="justify-content:space-between"><span class="pill">${CP.i+1} of ${CP.list.length} · ✅ ${CP.ok}</span><button class="btn ghost" onclick="vocabHome()">← Vocab</button></div>
+ <p style="font-size:20px">${esc(pre)}<span class="blank" id="bl">&nbsp;</span>${esc(post)}</p><p class="muted" style="font-weight:700;margin:0">Word bank</p>
+ <div class="chips" id="ch">${bank.map(w=>`<button class="chip" data-w="${esc(w)}">${w}</button>`).join("")}</div><div id="fb"></div></section>`;
+ $("#ch").onclick=e=>{const c=e.target.closest(".chip");if(!c||c.disabled)return;const ok=c.dataset.w===a;if(ok)CP.ok++;
+  document.querySelectorAll(".chip").forEach(x=>{x.disabled=true;if(x.dataset.w===a)x.classList.add("ok");});if(!ok)c.classList.add("no");$("#bl").textContent=a;
+  $("#fb").innerHTML=`<div class="fb ${ok?"ok":"no"}">${ok?"✅ Correct!":"The answer is <b>"+a+"</b>."}</div><div class="row" style="margin-top:10px"><button class="btn" id="nb">Next</button></div>`;$("#nb").onclick=()=>{CP.i++;compStep();};$("#nb").focus();};}
+
+// ================= MULTIPLE CHOICE =================
+let MQ=null;
+function mcStart(){MQ={list:shuffle(MC).slice(0,12),i:0,ok:0};mcStep();}
+function mcStep(){if(MQ.i>=MQ.list.length){best("mc",Math.round(MQ.ok/MQ.list.length*100));return done("Multiple choice",MQ.ok,MQ.list.length,"mcStart()","nav('home')");}
+ const [q,o,a]=MQ.list[MQ.i];const ord=shuffle(o.map((_,i)=>i));
+ $("#app").innerHTML=`<section class="panel"><div class="row" style="justify-content:space-between"><span class="pill">${MQ.i+1} of ${MQ.list.length} · ✅ ${MQ.ok}</span><span class="muted">Best: ${S.best.mc!=null?S.best.mc+"%":"–"}</span></div>
+ <div class="bar"><i style="width:${MQ.i/MQ.list.length*100}%"></i></div><p style="font-size:20px;font-weight:700">${q} ${sb(q)}</p>
+ <div class="opts" id="o">${ord.map((k,n)=>`<button class="opt" data-k="${k}"><span class="k">${"ABCD"[n]}</span>${o[k]}</button>`).join("")}</div><div id="fb"></div></section>`;
+ $("#o").onclick=e=>{const b=e.target.closest(".opt");if(!b||b.disabled)return;const ok=+b.dataset.k===a;if(ok)MQ.ok++;
+  document.querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(+x.dataset.k===a)x.classList.add("ok");});if(!ok)b.classList.add("no");
+  $("#fb").innerHTML=`<div class="fb ${ok?"ok":"no"}">${ok?"✅ Correct!":"The answer is <b>"+o[a]+"</b>."}</div><div class="row" style="margin-top:10px"><button class="btn" id="nb">Next</button></div>`;$("#nb").onclick=()=>{MQ.i++;mcStep();};$("#nb").focus();};}
+
+// ================= WRITTEN =================
+function writtenHome(){
+ $("#app").innerHTML=`<section class="panel"><h2>✍️ Written answers</h2><div class="tip">✍️ <b>Recipe:</b> Use the vocabulary word, say what it means, and give an example. 2–3 complete sentences.</div>
+ ${WRITTEN.map((w,i)=>`<button class="mode" onclick="wq(${i})"><span class="t">${w.q}</span></button>`).join("")}</section>`;}
+function wq(i){const w=WRITTEN[i];
+ $("#app").innerHTML=`<section class="panel"><div class="row" style="justify-content:space-between"><h2>✍️ Written</h2><button class="btn ghost" onclick="writtenHome()">← Questions</button></div>
+ <p style="font-size:20px;font-weight:700">${w.q} ${sb(w.q)}</p><textarea class="inp" id="ta" placeholder="Write 2–3 sentences…"></textarea>
+ <div class="row"><button class="btn" id="chk">Check my answer</button>${i<WRITTEN.length-1?`<button class="btn ghost" onclick="wq(${i+1})">Next question →</button>`:""}</div><div id="fb"></div></section>`;
+ $("#chk").onclick=()=>{const t=$("#ta").value.toLowerCase();const r=w.k.map(g=>({l:g[0],hit:g.some(x=>t.includes(x))}));
+  $("#fb").innerHTML=`<div class="keys">${r.map(x=>`<span class="key ${x.hit?"hit":"miss"}">${x.hit?"✓":"✗"} ${x.l}</span>`).join("")}</div><p class="muted">Green = you used that key idea. Red = think about adding it.</p><div class="sample"><b>Sample answer:</b> ${w.a} ${sb(w.a)}</div>`;};}
+
+// ================= PRACTICE QUIZ =================
+let Q=null;
+function quizStart(){
+ const p=convProblem(),m=shuffle(VOCAB).slice(0,5),defs=shuffle(m.map((v,i)=>[v,i])),mc=shuffle(MC).slice(0,6),w=shuffle(WRITTEN).slice(0,2);Q={p,m,defs,mc,w};const L="ABCDE";
+ $("#app").innerHTML=`<section class="panel"><h2>📝 Practice Quiz</h2><div class="calm">Take a breath. You can do the parts in any order. Press “Grade my quiz” at the end.</div></section>
+ <section class="panel"><h3>Part 1 · Formula</h3><p style="font-size:20px">Convert <b>${p.v}°${p.dir==="c2f"?"C":"F"}</b> to °${p.dir==="c2f"?"F":"C"}. Show your work on paper.</p><div class="row"><input class="inp" id="qf" inputmode="decimal" aria-label="Formula answer"> <b>°${p.dir==="c2f"?"F":"C"}</b></div><div id="qfs"></div></section>
+ <section class="panel"><h3>Part 2 · Matching</h3>${defs.map(([v],k)=>`<div><b>${L[k]}.</b> ${v[1]}</div>`).join("")}
+ <div class="grid">${m.map((v,i)=>`<label class="row"><select class="inp" style="max-width:80px" data-i="${i}"><option value="">–</option>${defs.map((_,k)=>`<option value="${k}">${L[k]}</option>`).join("")}</select><b>${v[0]}</b></label>`).join("")}</div></section>
+ <section class="panel"><h3>Part 3 · Multiple choice</h3>${mc.map(([q,o,a],i)=>`<div class="card"><b>${i+1}. ${q}</b>${o.map((x,k)=>`<label class="row" style="gap:8px"><input type="radio" name="m${i}" value="${k}"> ${x}</label>`).join("")}</div>`).join("")}</section>
+ <section class="panel"><h3>Part 4 · Written</h3>${w.map((x,i)=>`<p><b>${i+1}. ${x.q}</b></p><textarea class="inp qw" data-i="${i}" placeholder="2–3 sentences"></textarea>`).join("")}</section>
+ <div class="row"><button class="btn" id="gr">Grade my quiz</button></div><div id="res"></div>`;
+ $("#gr").onclick=()=>{
+  const fv=parseFloat($("#qf").value);const fok=!isNaN(fv)&&Math.abs(fv-p.ans)<=.15;$("#qf").classList.add(fok?"ok":"no");$("#qfs").innerHTML=`<div class="steps">${convSteps(p).map(x=>`<div>${x}</div>`).join("")}</div>`;
+  let mm=0;document.querySelectorAll("select[data-i]").forEach(s=>{const i=+s.dataset.i,ok=s.value!==""&&defs[+s.value][1]===i;if(ok)mm++;s.classList.add(ok?"ok":"no");});
+  let mo=0;mc.forEach(([q,o,a],i)=>{const c=document.querySelector(`input[name=m${i}]:checked`);const ok=c&&+c.value===a;if(ok)mo++;document.querySelectorAll(`input[name=m${i}]`).forEach(r=>{if(+r.value===a)r.parentElement.style.background="var(--good-soft)";else if(r.checked)r.parentElement.style.background="var(--bad-soft)";});});
+  let wk=0,wt=0;document.querySelectorAll(".qw").forEach(t=>{const x=w[+t.dataset.i],v=t.value.toLowerCase();x.k.forEach(g=>{wt++;if(g.some(z=>v.includes(z)))wk++;});});
+  const auto=(fok?1:0)+mm+mo,tot=1+5+6;const pct=Math.round(auto/tot*100);best("quiz",pct);$("#gr").disabled=true;
+  $("#res").innerHTML=`<section class="panel" style="text-align:center;justify-items:center"><h2>Your score</h2><div class="score">${auto} / ${tot}</div><p>Formula <b>${fok?1:0}/1</b> · Matching <b>${mm}/5</b> · Multiple choice <b>${mo}/6</b> · Written key ideas <b>${wk}/${wt}</b></p></section>
+  <section class="panel"><h3>Sample written answers</h3>${w.map(x=>`<div class="sample"><b>${x.q}</b><br>${x.a}</div>`).join("")}<div class="row"><button class="btn" onclick="quizStart()">New practice quiz</button></div></section>`;$("#res").scrollIntoView({behavior:"smooth"});};}
+
+nav("home");
+</script></body></html>
