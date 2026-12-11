@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vocab Unit 3: Road to 100 💯</title>
+<style>
+:root{--bg:#fbf7f1;--paper:#fff;--ink:#22202b;--muted:#6a6577;--line:#e9e2d6;--a:#0f766e;--a-soft:#dff3f0;--b:#db2777;--b-soft:#fde4ef;--c:#7c3aed;--c-soft:#efe7fe;--d:#ea580c;--d-soft:#ffedd5;--good:#16803c;--good-soft:#e2f5e8;--bad:#c42b3b;--bad-soft:#fde5e8;--gold:#e0a400}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Avenir Next",ui-rounded,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+header.top{background:linear-gradient(115deg,#0f766e,#7c3aed 55%,#db2777);color:#fff;padding:18px 16px 24px}
+header.top .in{max-width:980px;margin:0 auto}header a{color:#fff;text-decoration:none;font-weight:700;opacity:.9}
+h1{font-size:clamp(28px,5vw,42px);margin:6px 0 2px;line-height:1.1}h2{font-size:24px;margin:0 0 4px}h3{margin:4px 0}
+.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.tabs .in{max-width:980px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;padding:8px 12px}
+.tab{flex:none;border:1px solid var(--line);background:#fff;border-radius:99px;padding:8px 14px;font:700 15px inherit;font-family:inherit;color:var(--ink);cursor:pointer}
+.tab[aria-current="true"]{background:var(--c);color:#fff;border-color:var(--c)}
+main{max-width:980px;margin:0 auto;padding:18px 14px 70px;display:grid;gap:16px}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:clamp(14px,3vw,24px);display:grid;gap:12px}
+.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.mode{border:0;border-radius:16px;padding:16px;text-align:left;cursor:pointer;font:inherit;color:#fff;display:grid;gap:4px;box-shadow:0 5px 0 rgba(0,0,0,.18)}
+.mode:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.18)}.mode .t{font-weight:800;font-size:19px}.mode .s{font-size:14px;opacity:.95}
+.btn{border:0;border-radius:12px;padding:11px 16px;font:800 16px inherit;font-family:inherit;cursor:pointer;background:var(--c);color:#fff}
+.btn.ghost{background:var(--c-soft);color:var(--c)}.btn:disabled{opacity:.5;cursor:default}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.calm{background:#e9f6f1;border:1px solid #c8e8dc;border-radius:14px;padding:12px 14px}
+.tip{background:#fff6dd;border:1px dashed #e8c15a;border-radius:14px;padding:12px 14px}
+.pill{display:inline-block;padding:3px 10px;border-radius:99px;background:var(--c-soft);color:var(--c);font-weight:700;font-size:13px}
+.wcard{border:1px solid var(--line);border-radius:16px;background:#fff;padding:14px 16px;display:grid;gap:6px;border-top:6px solid var(--a)}
+.wcard .w{font-size:26px;font-weight:800;color:var(--a)}
+.wcard .pos{font-style:italic;color:var(--muted)}
+.syn{color:var(--good);font-weight:600}.ant{color:var(--bad);font-weight:600}
+.trick{background:var(--d-soft);border-radius:10px;padding:8px 10px;color:#7a2e05}
+.ex{border-left:4px solid var(--b);padding-left:10px;font-style:italic}
+.fb{border-radius:12px;padding:10px 14px}.fb.ok{background:var(--good-soft);color:#125a2c}.fb.no{background:var(--bad-soft);color:#8c1b28}.fb.warn{background:#fff3d6;color:#6b4e00}
+.opts{display:grid;gap:8px}
+.opt{display:flex;gap:10px;text-align:left;border:2px solid var(--line);border-radius:12px;background:#fff;padding:12px 14px;font:inherit;color:inherit;cursor:pointer}
+.opt:hover{border-color:var(--c)}.opt.ok{background:var(--good-soft);border-color:var(--good)}.opt.no{background:var(--bad-soft);border-color:var(--bad)}.opt .k{font-weight:800;color:var(--c)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.two button{border:0;border-radius:16px;padding:18px 10px;font:800 22px inherit;font-family:inherit;color:#fff;cursor:pointer}
+.q{font-size:21px;font-weight:700}.q b{color:var(--c)}
+.blank{display:inline-block;min-width:130px;border-bottom:3px solid var(--c);text-align:center;font-weight:800;color:var(--c)}
+.inp{font:700 20px inherit;font-family:inherit;padding:10px 12px;border:2px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);width:100%;max-width:300px}
+.inp:focus{outline:none;border-color:var(--c)}.inp.ok{border-color:var(--good);background:var(--good-soft)}.inp.no{border-color:var(--bad);background:var(--bad-soft)}
+.bar{height:10px;border-radius:99px;background:#eee7dc;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--a),var(--c));transition:width .3s}
+.hud{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-weight:800;color:var(--muted)}.combo{color:var(--b)}
+.flash{min-height:220px;border-radius:20px;border:2px solid var(--line);background:#fff;display:grid;place-items:center;text-align:center;padding:20px;cursor:pointer;font:inherit;color:inherit;font-size:19px}
+.flash .term{font-size:38px;font-weight:800;color:var(--a)}
+.match{display:grid;grid-template-columns:1fr 1.7fr;gap:10px}@media (max-width:620px){.match{grid-template-columns:1fr}}
+.mcol{display:grid;gap:8px;align-content:start}
+.mitem{border:2px solid var(--line);border-radius:12px;background:#fff;padding:10px 12px;font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%}
+.mitem.sel{border-color:var(--gold);background:#fff6dd}.mitem.done{border-color:var(--good);background:var(--good-soft);opacity:.7;cursor:default}.mitem.no{animation:sh .35s;border-color:var(--bad)}
+@keyframes sh{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{border:1px solid var(--line);background:#fff;border-radius:99px;padding:7px 12px;font:700 15px inherit;font-family:inherit;cursor:pointer;color:var(--ink)}
+.timer{font-size:40px;font-weight:900;color:var(--b);text-align:center}
+.score{font-size:52px;font-weight:900;color:var(--c)}
+.plan{display:grid;gap:8px}.day{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:#fff}.day input{width:20px;height:20px;margin-top:3px}
+.mastery{display:flex;flex-wrap:wrap;gap:6px}.mw{padding:4px 10px;border-radius:99px;font-weight:700;font-size:14px;background:#f1ede6;color:var(--muted)}.mw.m1{background:#fff3d6;color:#7a5600}.mw.m2{background:var(--good-soft);color:var(--good)}
+.speak{border:0;background:var(--a-soft);color:var(--a);border-radius:99px;padding:3px 10px;cursor:pointer;font-weight:700}
+.confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:9}.confetti i{position:absolute;top:-20px;width:10px;height:14px;border-radius:2px;animation:fall 1.6s linear forwards}@keyframes fall{to{transform:translateY(105vh) rotate(720deg)}}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+</style></head><body>
+<header class="top"><div class="in"><a href="./">← Study Central</a><h1>Vocab Unit 3: Road to 💯</h1><div>English · Pop quiz Monday · 20 words · Sadlier Vocabulary Workshop pages 32–41</div></div></header>
+<nav class="tabs"><div class="in" id="tabs"></div></nav>
+<main id="app"></main><div class="confetti" id="conf"></div>
+<script>
+// ===== 20 WORDS (definitions, synonyms, antonyms from the book; tricks & sentences are new practice) =====
+const W=[
+{w:"allot",pos:"v.",pr:"uh-LOT",d:"to assign or distribute in shares or portions",s:["apportion","parcel out","allocate"],a:[],t:"Give A LOT to each person, a share for everyone.",ex:"The teacher will allot ten minutes to each group's presentation.",f:["allot","allots","allotted","allotting","allotment"],
+ comp:["The coach will ___ ten minutes of practice time to each team.","allot"],ch:["Each student was (allotted, tethered) one locker for the whole year.","allotted","tethered"],sq:["will distribute the prizes to the winners","distribute"],aq:null},
+{w:"amass",pos:"v.",pr:"uh-MASS",d:"to bring together, collect, gather, especially for oneself; to come together",s:["pile up","garner"],a:["scatter","dissipate","squander","waste"],t:"Amass = make a MASS. Pile it up!",ex:"Over the years, my grandpa amassed a huge stamp collection.",f:["amass","amasses","amassed","amassing"],
+ comp:["Pirates spent years trying to ___ a treasure of gold coins.","amass"],ch:["The pirates buried the gold they had (amassed, allotted) over many years.","amassed","allotted"],sq:["gather a big pile of firewood","gather"],aq:["wasted all of his savings","wasted"]},
+{w:"audacious",pos:"adj.",pr:"aw-DAY-shus",d:"bold, adventurous, recklessly daring",s:["enterprising","brave"],a:["timid","cowardly"],t:"It takes AUDACITY (nerve!) to be AUDACIOUS.",ex:"The audacious skateboarder tried a trick no one had ever landed.",f:["audacious","audacity","audaciously"],
+ comp:["The ___ climber tried to scale the cliff without a rope.","audacious"],ch:["It was (audacious, skittish) of the tiny dog to bark at the bear.","audacious","skittish"],sq:["a daring escape plan","daring"],aq:["a timid little move","timid"]},
+{w:"comply",pos:"v.",pr:"kum-PLY",d:"to yield to a request or command",s:["consent","acquiesce"],a:["reject","refuse","decline"],t:"COMPLY = COMPLete what you're told to do.",ex:"Students must comply with the school dress code.",f:["comply","complies","complied","complying","compliance","compliant"],
+ comp:["Drivers must ___ with the speed limit or get a ticket.","comply"],ch:["Everyone had to (comply, vie) with the new phone rule.","comply","vie"],sq:["obey the rules of the game","obey"],aq:["refused to follow the orders","refused"]},
+{w:"devoid",pos:"adj.",pr:"dih-VOID",d:"not having or using, lacking",s:["wanting","bereft"],a:["full","abounding"],t:"Devoid has a VOID inside: empty, lacking.",ex:"The desert was devoid of trees and shade.",f:["devoid"],
+ comp:["After the move, the room was completely ___ of furniture.","devoid"],ch:["The boring speech was totally (devoid, relevant) of jokes.","devoid","relevant"],sq:["a story lacking in humor","lacking in"],aq:["a lake full of fish","full of"]},
+{w:"elite",pos:"n., adj.",pr:"ay-LEET",d:"(n.) the choice part of a group of people or things; (adj.) superior",s:["cream of the crop","upper crust"],a:["rank and file","dregs of society"],t:"ELITE sounds like ELECT: the chosen best.",ex:"Only an elite group of swimmers made the Olympic team.",f:["elite"],
+ comp:["Only an ___ group of dancers was chosen for the national tour.","elite"],ch:["Only the (elite, myriad) athletes made it to the final round.","elite","myriad"],sq:["only the best of the best chefs","best of the best"],aq:["the ordinary rank and file members","rank and file"]},
+{w:"grapple",pos:"n., v.",pr:"GRAP-ul",d:"(n.) an iron hook used to grab and hold; (v.) to come to grips with, wrestle or fight with",s:["tackle","confront","struggle with"],a:[],t:"GRAB + APPLE: grab hold and wrestle with it.",ex:"I grappled with the hardest math problem for an hour.",f:["grapple","grapples","grappled","grappling"],
+ comp:["The detective had to ___ with a very confusing mystery.","grapple"],ch:["The two wrestlers (grappled, instigated) on the mat for three minutes.","grappled","instigated"],sq:["struggle with a hard problem","struggle with"],aq:null},
+{w:"incapacitate",pos:"v.",pr:"in-kuh-PASS-ih-tate",d:"to deprive of strength or ability; to make legally ineligible",s:["debilitate","paralyze","cripple"],a:["rehabilitate","renew"],t:"IN-CAPACITY = no capacity, no ability left.",ex:"A bad case of the flu incapacitated half our class.",f:["incapacitate","incapacitates","incapacitated","incapacitating"],
+ comp:["A sprained ankle can ___ a soccer player for weeks.","incapacitate"],ch:["The storm (incapacitated, amassed) the whole power system.","incapacitated","amassed"],sq:["an injury that disables the player","disables"],aq:["rehabilitate the injured knee","rehabilitate"]},
+{w:"instigate",pos:"v.",pr:"IN-stih-gate",d:"to urge on; to stir up, start, incite",s:[],a:["stop","quell","squelch","quash"],t:"INSTIGATE: INSTantly start trouble at the GATE.",ex:"He was sent to the office for trying to instigate a food fight.",f:["instigate","instigates","instigated","instigating","instigator"],
+ comp:["The bully tried to ___ an argument in the cafeteria.","instigate"],ch:["Please don't (instigate, comply) another fight with your brother.","instigate","comply"],sq:["tried to stir up trouble","stir up"],aq:["the police quelled the riot","quelled"]},
+{w:"longevity",pos:"n.",pr:"lon-JEV-ih-tee",d:"long life, long duration, length of life",s:[],a:["shortness","transience"],t:"LONGevity = how LONG something lives or lasts.",ex:"Tortoises are famous for their longevity; some live past 150.",f:["longevity"],
+ comp:["Healthy food and exercise can add to your ___.","longevity"],ch:["Sea turtles are known for their (longevity, unison).","longevity","unison"],sq:["famous for their long life","long life"],aq:["the shortness of summer vacation","shortness"]},
+{w:"myriad",pos:"adj., n.",pr:"MEER-ee-ud",d:"(adj.) in very great numbers; (n.) a very great number",s:["innumerable","countless"],a:["few","scant","sparse"],t:"MYRIAD ≈ MILLION: way too many to count.",ex:"On a clear night, you can see a myriad of stars.",f:["myriad","myriads"],
+ comp:["The ocean is home to a ___ of colorful fish.","myriad"],ch:["The garden was filled with a (myriad, tether) of butterflies.","myriad","tether"],sq:["countless grains of sand","countless"],aq:["only a few choices","few"]},
+{w:"perspective",pos:"n.",pr:"per-SPEK-tiv",d:"a point of view or general standpoint from which things are viewed; the appearance to the eye of objects at a given time, place, or distance",s:["viewpoint","sense of proportion"],a:[],t:"PERSPECTive: how you inSPECT things, your point of view.",ex:"Climbing the mountain gave me a new perspective on how small our town is.",f:["perspective","perspectives"],
+ comp:["Hearing both sides of the story gave me a fresh ___.","perspective"],ch:["Looking back years later, she had a new (perspective, longevity) on the argument.","perspective","longevity"],sq:["from my point of view","point of view"],aq:null},
+{w:"perturb",pos:"v.",pr:"per-TURB",d:"to trouble, make uneasy; to disturb greatly; to throw into confusion",s:["upset","agitate","anger"],a:["delight","gladden","please"],t:"PERTURB rhymes with DISTURB, and means it too.",ex:"Strange noises in the attic perturbed the whole family.",f:["perturb","perturbs","perturbed","perturbing","perturbation"],
+ comp:["Loud talking during the test seemed to ___ the nervous students.","perturb"],ch:["The scary movie (perturbed, allotted) my little sister all night.","perturbed","allotted"],sq:["news that will upset the coach","upset"],aq:["news that delighted everyone","delighted"]},
+{w:"prodigious",pos:"adj.",pr:"pruh-DIJ-us",d:"immense; extraordinary in bulk, size, or degree",s:["gigantic","tremendous","astounding"],a:["puny","minuscule","insignificant"],t:"A child PRODIGY has PRODIGIOUS (huge!) talent.",ex:"The bakery made a prodigious cake that fed the entire school.",f:["prodigious","prodigiously"],
+ comp:["The weightlifter showed ___ strength, lifting twice her body weight.","prodigious"],ch:["The giant redwood trees are (prodigiously, audaciously) tall.","prodigiously","audaciously"],sq:["a gigantic appetite","gigantic"],aq:["a puny amount of food","puny"]},
+{w:"relevant",pos:"adj.",pr:"REL-uh-vunt",d:"connected with or related to the matter at hand",s:["pertinent","germane","applicable"],a:["unconnected","extraneous"],t:"RELevant = RELated to the topic.",ex:"Only include facts that are relevant to your essay question.",f:["relevant","relevance"],
+ comp:["Please only ask questions that are ___ to today's lesson.","relevant"],ch:["Is that story really (relevant, audacious) to what we're discussing?","relevant","audacious"],sq:["facts related to the topic","related to"],aq:["an unconnected comment","unconnected"]},
+{w:"skittish",pos:"adj.",pr:"SKIT-ish",d:"extremely nervous and easily frightened; shy or timid; extremely cautious; unstable, undependable",s:["jumpy","restive","capricious","fickle"],a:["bold","daring","reckless","cool","unflappable"],t:"A SKITTISH cat SKITTERS away at every sound.",ex:"The skittish kitten hid under the bed whenever the doorbell rang.",f:["skittish","skittishly"],
+ comp:["The ___ horse jumped every time a car drove by.","skittish"],ch:["The (skittish, elite) deer ran off at the slightest sound.","skittish","elite"],sq:["a jumpy horse","jumpy"],aq:["a bold and fearless cat","bold"]},
+{w:"tether",pos:"n., v.",pr:"TETH-er",d:"(n.) a rope or chain used to fasten something to a fixed object; the outer limit of strength or resources; (v.) to fasten with a rope or chain",s:["tie up","chain up","leash"],a:["untie","let loose"],t:"TETHERball: the ball is TIED to the pole. “At the end of my tether” = out of strength.",ex:"After the marathon, I was at the end of my tether.",f:["tether","tethers","tethered","tethering"],
+ comp:["The campers ___ their horses to a tree for the night.","tethered"],ch:["The goat was (tethered, perturbed) to a post so it wouldn't wander off.","tethered","perturbed"],sq:["tie up the boat at the dock","tie up"],aq:["untie the dog's leash","untie"]},
+{w:"unison",pos:"n.",pr:"YOO-nih-sun",d:"a sounding together; agreement or accord",s:["harmony","concord","assent"],a:[],t:"UNI = ONE (like unicorn): one sound, together.",ex:"The whole class shouted “Happy birthday!” in unison.",f:["unison"],
+ comp:["The choir sang the final note in perfect ___.","unison"],ch:["The crowd chanted the team's name in (unison, perspective).","unison","perspective"],sq:["sang together in harmony","harmony"],aq:null},
+{w:"vie",pos:"v.",pr:"VYE",d:"to compete; to strive for victory or superiority",s:["contend","rival"],a:[],t:"VIE sounds like “V.S.” (versus): you compete!",ex:"Six students will vie for class president.",f:["vie","vies","vied","vying"],
+ comp:["Five teams will ___ for the championship trophy this weekend.","vie"],ch:["Two classmates will (vie, grapple) for the lead role in the play.","vie","grapple"],sq:["compete for first place","compete"],aq:null},
+{w:"willful",pos:"adj.",pr:"WIL-ful",d:"stubbornly self-willed; done on purpose, deliberate",s:["headstrong","obstinate","premeditated"],a:["docile","obedient","tractable"],t:"WILL-FUL = FULL of your own WILL. Stubborn, or on purpose.",ex:"Breaking the window was a willful act, not an accident.",f:["willful","willfully"],
+ comp:["The ___ toddler refused to put on his coat, no matter what.","willful"],ch:["Ignoring the rules on purpose is a (willful, relevant) choice.","willful","relevant"],sq:["a headstrong child","headstrong"],aq:["an obedient puppy","obedient"]}
+];
+const PLAN=[["Fri","Learn words 1–10 (Step 1 & 2). Play Matching once."],["Sat","Learn words 11–20. Flashcards for all 20 until every word is green."],["Sun","Choose the Right Word, Synonym & Antonym Showdown, Complete the Sentence. Then the Pop Quiz: aim for 100%!"],["Mon AM","5 minutes: flashcards for any word that's not green. You've got this! 💯"]];
+const GROUPS=[[0,5],[5,10],[10,15],[15,20]];
+
+// ===== STATE =====
+const KEY="vocab-unit3";let S={m:{},plan:{},best:{}};try{const x=localStorage.getItem(KEY);if(x)S=Object.assign(S,JSON.parse(x));}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}};
+function hit(w,ok){const v=S.m[w]||0;S.m[w]=ok?Math.min(2,v+1):0;save();}
+const best=(k,v)=>{if(!(S.best[k]>=v)){S.best[k]=v;save();}};
+const $=s=>document.querySelector(s);const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const R=a=>a[Math.floor(Math.random()*a.length)];const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+function speak(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang="en-US";u.rate=.9;speechSynthesis.speak(u);}catch(e){}}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-say]");if(b)speak(b.dataset.say);});
+const sb=t=>`<button class="speak" data-say="${esc(t)}" aria-label="Hear it">🔊</button>`;
+const PRAISE=["Nice!","Yes!","Awesome!","Nailed it!","Perfect!","Brilliant!"];
+function confetti(n){const c=$("#conf"),cols=["#0f766e","#7c3aed","#db2777","#ea580c","#e0a400"];for(let i=0;i<n;i++){const e=document.createElement("i");e.style.left=Math.random()*100+"vw";e.style.background=R(cols);e.style.animationDelay=Math.random()*.4+"s";c.appendChild(e);setTimeout(()=>e.remove(),2400);}}
+// weakest words first
+const weakOrder=list=>shuffle(list).sort((a,b)=>(S.m[a.w]||0)-(S.m[b.w]||0));
+function finish(name,ok,n,again,extra){const p=ok/n;if(p===1)confetti(70);
+ $("#app").innerHTML=`<section class="panel" style="text-align:center;justify-items:center"><h2>${name}</h2><div class="score">${ok} / ${n}</div><p style="font-size:18px">${p===1?"💯 PERFECT! That's how you get 100 on Monday!":p>=.85?"🌟 So close to 💯. Play once more!":"💪 Good practice! The words you missed come first next time."}</p>${extra||""}<div class="row" style="justify-content:center"><button class="btn" onclick="${again}">Play again</button><button class="btn ghost" onclick="nav('home')">Home</button></div></section>`;}
+const hud=(i,n,ok,combo)=>`<div class="hud"><span>${i+1} / ${n}</span><span>✅ ${ok}</span><span class="combo">${combo>=3?`🔥 ${combo} in a row!`:""}</span></div><div class="bar"><i style="width:${i/n*100}%"></i></div>`;
+
+// ===== NAV =====
+const VIEWS=[["home","🏠 Start"],["learn","📖 Learn"],["flash","🃏 Flashcards"],["match","🧩 Matching"],["choose","✌️ Right Word"],["synant","🔁 Syn & Ant"],["complete","✏️ Complete"],["speed","⚡ Speed"],["pop","💯 Pop Quiz"]];
+let view="home",TM=null;
+function nav(v,arg){view=v;clearInterval(TM);try{speechSynthesis.cancel();}catch(e){}
+ $("#tabs").innerHTML=VIEWS.map(([k,l])=>`<button class="tab" aria-current="${k===view}" onclick="nav('${k}')">${l}</button>`).join("");
+ ({home,learn,flash:flashStart,match:matchGame,choose:chooseStart,synant:synStart,complete:compStart,speed:speedStart,pop:popStart})[v](arg);window.scrollTo(0,0);}
+const mode=(fn,t,s,c,b)=>`<button class="mode" style="background:${c}" onclick="${fn}"><span class="t">${t}</span><span class="s">${s}</span>${b!=null?`<span class="s">⭐ Best: ${b}</span>`:""}</button>`;
+
+function home(){const g=W.filter(x=>(S.m[x.w]||0)>=2).length;
+ $("#app").innerHTML=`<section class="panel"><div class="calm">💜 <b>Olivia, 20 words, one weekend, done.</b> Short games, 10 minutes at a time. Each word turns <b style="color:var(--good)">green</b> once you get it right twice in a row. Get all 20 green and you're ready for 100.</div>
+ <div class="row" style="justify-content:space-between"><b>Words mastered: ${g} / 20</b></div><div class="bar"><i style="width:${g/20*100}%"></i></div>
+ <div class="mastery">${W.map(x=>`<span class="mw m${S.m[x.w]||0}">${x.w}</span>`).join("")}</div></section>
+ <section class="panel"><h2>🗓️ Weekend plan</h2><div class="plan">${PLAN.map(([d,t],i)=>`<label class="day"><input type="checkbox" data-i="${i}" ${S.plan[i]?"checked":""}><span><b>${d}</b> · ${t}</span></label>`).join("")}</div></section>
+ <section class="panel"><h2>Step by step</h2><div class="grid">
+  ${mode("nav('learn')","1 · Learn 📖","Words in 4 groups of 5, with memory tricks and audio","#0f766e")}
+  ${mode("nav('flash')","2 · Flashcards 🃏","Flip, then: Got it / Not yet","#7c3aed")}
+  ${mode("nav('match')","3 · Matching 🧩","Word ↔ meaning, 5 at a time","#2563eb",S.best.match!=null?S.best.match+"%":null)}
+  ${mode("nav('choose')","4 · Choose the Right Word ✌️","Pick 1 of 2 words in a sentence","#db2777",S.best.choose!=null?S.best.choose+"%":null)}
+  ${mode("nav('synant')","5 · Synonym & Antonym Showdown 🔁","Same meaning? Opposite?","#ea580c",S.best.syn!=null?S.best.syn+"%":null)}
+  ${mode("nav('complete')","6 · Complete the Sentence ✏️","Type the word, spelling counts!","#0891b2",S.best.comp!=null?S.best.comp+"%":null)}
+  ${mode("nav('speed')","7 · Speed Round ⚡","60 seconds, beat your record","#ca8a04",S.best.speed!=null?S.best.speed+" pts":null)}
+  ${mode("nav('pop')","8 · Pop Quiz 💯","20 mixed questions, like Monday","#16a34a",S.best.pop!=null?S.best.pop+"%":null)}
+ </div></section>`;
+ document.querySelectorAll("[data-i]").forEach(c=>c.onchange=()=>{S.plan[c.dataset.i]=c.checked;save();});}
+
+// ===== LEARN =====
+function learn(g){g=g||0;const [a,b]=GROUPS[g];
+ $("#app").innerHTML=`<section class="panel"><div class="row">${GROUPS.map((x,i)=>`<button class="btn ${i===g?"":"ghost"}" onclick="nav('learn',${i})">Words ${x[0]+1}–${x[1]}</button>`).join("")}</div>
+ <div class="tip">Read each card out loud. Say the memory trick, then make up your OWN sentence with the word. That's what makes it stick!</div></section>
+ ${W.slice(a,b).map((x,i)=>`<section class="wcard"><div class="row"><span class="w">${a+i+1}. ${x.w}</span>${sb(x.w)}<span class="pos">${x.pos}</span><span class="muted">(${x.pr})</span></div>
+  <div><b>Means:</b> ${x.d}</div>${x.s.length?`<div class="syn">✅ Synonyms: ${x.s.join(", ")}</div>`:""}${x.a.length?`<div class="ant">❌ Antonyms: ${x.a.join(", ")}</div>`:""}
+  <div class="trick">🧠 ${x.t}</div><div class="ex">${x.ex} ${sb(x.ex)}</div>${x.f.length>1?`<div class="muted">Word family: ${x.f.join(" · ")}</div>`:""}</section>`).join("")}
+ <section class="panel"><div class="row"><button class="btn" onclick="flashStart(${g})">Flashcards for these 5 →</button><button class="btn ghost" onclick="matchGame(${g})">Matching for these 5</button></div></section>`;}
+
+// ===== FLASHCARDS (repeat missed until all known) =====
+let F=null;
+function flashStart(g){const list=g!=null&&g!==""?W.slice(...GROUPS[g]):weakOrder(W);F={q:list.slice(),known:0,total:list.length,side:0,rev:false};flashStep();}
+function flashStep(){if(!F.q.length){confetti(50);return finish("Flashcards complete!",F.total,F.total,"flashStart()","<p>Every card is in the “Got it” pile.</p>");}
+ const x=F.q[0];F.side=0;
+ $("#app").innerHTML=`<section class="panel"><div class="hud"><span>Cards left: ${F.q.length}</span><label><input type="checkbox" id="rv" ${F.rev?"checked":""}> Show meaning first</label></div>
+ <button class="flash" id="fc"></button><div class="row" style="justify-content:center" id="ctl"><button class="btn ghost" id="flip">Flip 🔄</button></div></section>`;
+ const front=()=>F.rev?`<span>${x.d}<br><br><span class="pill">${x.pos}</span></span>`:`<span class="term">${x.w}</span>`;
+ const back=()=>`<span>${F.rev?`<span class="term">${x.w}</span>`:`<b>${x.d}</b>`}<br><br><span class="syn">${x.s.slice(0,3).join(", ")}</span><br><span class="trick" style="display:inline-block;margin-top:8px">🧠 ${x.t}</span></span>`;
+ $("#fc").innerHTML=front();$("#rv").onchange=e=>{F.rev=e.target.checked;flashStep();};
+ const flip=()=>{F.side=1-F.side;$("#fc").innerHTML=F.side?back():front();if(F.side){speak(x.w);$("#ctl").innerHTML=`<button class="btn" style="background:var(--good)" id="y">✅ Got it</button><button class="btn" style="background:var(--bad)" id="n">🔁 Not yet</button>`;
+  $("#y").onclick=()=>{hit(x.w,true);F.q.shift();flashStep();};$("#n").onclick=()=>{hit(x.w,false);F.q.push(F.q.shift());flashStep();};}};
+ $("#fc").onclick=flip;$("#flip").onclick=flip;}
+
+// ===== MATCHING =====
+let MG=null;
+function matchGame(g){const pick=g!=null&&g!==""?W.slice(...GROUPS[g]):weakOrder(W).slice(0,5);MG={pick,sel:null,done:0,miss:0,g};
+ $("#app").innerHTML=`<section class="panel"><h2>🧩 Matching</h2><p class="muted">Tap a word, then tap its meaning.</p>
+ <div class="match"><div class="mcol" id="L">${pick.map((x,i)=>`<button class="mitem" data-i="${i}"><b>${x.w}</b></button>`).join("")}</div><div class="mcol" id="Rt">${shuffle(pick.map((x,i)=>[x,i])).map(([x,i])=>`<button class="mitem" data-i="${i}">${x.d}</button>`).join("")}</div></div><div id="fb"></div></section>`;
+ document.querySelectorAll("#L .mitem").forEach(b=>b.onclick=()=>{if(b.classList.contains("done"))return;MG.sel=+b.dataset.i;document.querySelectorAll("#L .mitem").forEach(x=>x.classList.toggle("sel",x===b));speak(pick[MG.sel].w);});
+ document.querySelectorAll("#Rt .mitem").forEach(b=>b.onclick=()=>{if(b.classList.contains("done")||MG.sel===null)return;
+  if(+b.dataset.i===MG.sel){hit(pick[MG.sel].w,true);[b,document.querySelector(`#L .mitem[data-i="${MG.sel}"]`)].forEach(x=>{x.classList.add("done");x.classList.remove("sel");});MG.sel=null;MG.done++;
+   if(MG.done===5){const p=Math.round(5/(5+MG.miss)*100);best("match",p);if(!MG.miss)confetti(40);$("#fb").innerHTML=`<div class="fb ok">🎉 All matched with ${MG.miss} mistake${MG.miss===1?"":"s"}!</div><div class="row" style="margin-top:10px"><button class="btn" onclick="matchGame()">New set</button></div>`;}}
+  else{MG.miss++;hit(pick[MG.sel].w,false);b.classList.add("no");setTimeout(()=>b.classList.remove("no"),400);}});}
+
+// ===== CHOOSE THE RIGHT WORD =====
+let CH=null;
+function chooseStart(){CH={list:weakOrder(W).slice(0,10),i:0,ok:0,combo:0};chooseStep();}
+function chooseStep(){if(CH.i>=CH.list.length){best("choose",Math.round(CH.ok/CH.list.length*100));return finish("Choose the Right Word",CH.ok,CH.list.length,"chooseStart()");}
+ const x=CH.list[CH.i],[sent,ans,other]=x.ch;const opts=shuffle([ans,other]);const shown=sent.replace(/\(([^)]+)\)/,'<span class="blank">?</span>');
+ $("#app").innerHTML=`<section class="panel">${hud(CH.i,CH.list.length,CH.ok,CH.combo)}<p class="q">${shown}</p>
+ <div class="two">${opts.map((o,k)=>`<button style="background:${k?"var(--b)":"var(--a)"}" data-o="${o}">${o}</button>`).join("")}</div><div id="fb"></div></section>`;
+ document.querySelectorAll(".two button").forEach(b=>b.onclick=()=>{if(CH.lock)return;CH.lock=true;const ok=b.dataset.o===ans;hit(x.w,ok);if(ok){CH.ok++;CH.combo++;}else CH.combo=0;
+  document.querySelectorAll(".two button").forEach(y=>y.style.opacity=y.dataset.o===ans?1:.35);$(".blank").textContent=ans;
+  $("#fb").innerHTML=`<div class="fb ${ok?"ok":"no"}"><b>${ok?R(PRAISE):"The answer is “"+ans+"”."}</b> ${x.w} = ${x.d}.</div><div class="row" style="margin-top:10px"><button class="btn" id="nb">Next</button></div>`;
+  $("#nb").onclick=()=>{CH.lock=false;CH.i++;chooseStep();};$("#nb").focus();});}
+
+// ===== SYNONYM / ANTONYM SHOWDOWN =====
+let SA=null;
+function synItems(){const it=[];W.forEach(x=>{it.push({x,type:"syn",ph:x.sq});if(x.aq)it.push({x,type:"ant",ph:x.aq});});return it;}
+function synStart(){const it=synItems();const ord=shuffle(it).sort((a,b)=>(S.m[a.x.w]||0)-(S.m[b.x.w]||0));SA={list:ord.slice(0,12),i:0,ok:0,combo:0};synStep();}
+function synStep(){if(SA.i>=SA.list.length){best("syn",Math.round(SA.ok/SA.list.length*100));return finish("Synonym & Antonym Showdown",SA.ok,SA.list.length,"synStart()");}
+ const {x,type,ph}=SA.list[SA.i];const [phrase,bold]=ph;const html=esc(phrase).replace(esc(bold),`<b>${esc(bold)}</b>`);
+ const opts=shuffle([x.w,...shuffle(W.filter(y=>y.w!==x.w)).slice(0,3).map(y=>y.w)]);
+ $("#app").innerHTML=`<section class="panel">${hud(SA.i,SA.list.length,SA.ok,SA.combo)}
+ <span class="pill" style="justify-self:start;background:${type==="syn"?"var(--good-soft)":"var(--bad-soft)"};color:${type==="syn"?"var(--good)":"var(--bad)"}">${type==="syn"?"✅ SYNONYM: same meaning as the bold word":"❌ ANTONYM: OPPOSITE of the bold word"}</span>
+ <p class="q">${html}</p><div class="opts" id="o">${opts.map((o,k)=>`<button class="opt" data-o="${o}"><span class="k">${"ABCD"[k]}</span>${o}</button>`).join("")}</div><div id="fb"></div></section>`;
+ $("#o").onclick=e=>{const b=e.target.closest(".opt");if(!b||b.disabled)return;const ok=b.dataset.o===x.w;hit(x.w,ok);if(ok){SA.ok++;SA.combo++;}else SA.combo=0;
+  document.querySelectorAll(".opt").forEach(y=>{y.disabled=true;if(y.dataset.o===x.w)y.classList.add("ok");});if(!ok)b.classList.add("no");
+  $("#fb").innerHTML=`<div class="fb ${ok?"ok":"no"}"><b>${ok?R(PRAISE):"It's “"+x.w+"”."}</b> ${x.w} means ${x.d}. ${type==="syn"?`“${bold}” means the same thing.`:`“${bold}” is the opposite.`}</div><div class="row" style="margin-top:10px"><button class="btn" id="nb">Next</button></div>`;
+  $("#nb").onclick=()=>{SA.i++;synStep();};$("#nb").focus();};}
+
+// ===== COMPLETE THE SENTENCE (typed, spelling) =====
+let CP=null;
+function compStart(){CP={list:weakOrder(W).slice(0,10),i:0,ok:0,combo:0,bank:true};compStep();}
+function lev(a,b){const m=a.length,n=b.length,d=Array.from({length:m+1},(_,i)=>[i,...Array(n).fill(0)]);for(let j=1;j<=n;j++)d[0][j]=j;for(let i=1;i<=m;i++)for(let j=1;j<=n;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return d[m][n];}
+function compStep(){if(CP.i>=CP.list.length){best("comp",Math.round(CP.ok/CP.list.length*100));return finish("Complete the Sentence",CP.ok,CP.list.length,"compStart()");}
+ const x=CP.list[CP.i],[s,ans]=x.comp;const [pre,post]=s.split("___");
+ $("#app").innerHTML=`<section class="panel">${hud(CP.i,CP.list.length,CP.ok,CP.combo)}<p class="q">${esc(pre)}<span class="blank">?</span>${esc(post)}</p>
+ <div class="row"><input class="inp" id="in" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Type the word" placeholder="Type the word"><button class="btn" id="go">Check</button></div>
+ <label class="row" style="gap:6px"><input type="checkbox" id="bk" ${CP.bank?"checked":""}> Show word bank (turn off for a challenge!)</label>
+ <div class="chips" id="bank" style="${CP.bank?"":"display:none"}">${W.map(y=>`<span class="chip">${y.w}</span>`).join("")}</div><div id="fb"></div></section>`;
+ $("#in").focus();$("#bk").onchange=e=>{CP.bank=e.target.checked;$("#bank").style.display=CP.bank?"":"none";};
+ const go=()=>{if(CP.lock)return;const t=$("#in").value.trim().toLowerCase();if(!t)return;CP.lock=true;const ok=t===ans||x.f.includes(t)&&lev(t,ans)<=3;const close=!ok&&lev(t,ans)<=2;
+  hit(x.w,ok);if(ok){CP.ok++;CP.combo++;}else CP.combo=0;$("#in").classList.add(ok?"ok":"no");$("#in").readOnly=true;$(".blank").textContent=ans;
+  $("#fb").innerHTML=`<div class="fb ${ok?"ok":close?"warn":"no"}"><b>${ok?R(PRAISE):close?"So close! Check the spelling: “"+ans+"”":"The answer is “"+ans+"”."}</b> ${x.w} = ${x.d}.</div><div class="row" style="margin-top:10px"><button class="btn" id="nb">Next</button></div>`;
+  $("#nb").onclick=()=>{CP.lock=false;CP.i++;compStep();};setTimeout(()=>{const n=$("#nb");n&&n.focus();},250);};
+ $("#go").onclick=go;$("#in").onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();go();}};}
+
+// ===== SPEED ROUND =====
+let SP=null;
+function speedStart(){clearInterval(TM);
+ $("#app").innerHTML=`<section class="panel" style="text-align:center;justify-items:center"><h2>⚡ Speed Round</h2><p>60 seconds. You'll see a meaning: tap the word. Every right answer is a point. Record: <b>${S.best.speed||0}</b></p><button class="btn" style="font-size:22px;padding:16px 30px" onclick="speedGo()">START ⚡</button></section>`;}
+function speedGo(){SP={left:60,score:0,miss:[]};
+ $("#app").innerHTML=`<section class="panel"><div class="timer" id="tm">60</div><div class="hud"><span>Points: <span id="sc">0</span></span><span>Record: ${S.best.speed||0}</span></div><p class="q" id="q"></p><div class="opts" id="o"></div><div id="fb" style="min-height:44px"></div></section>`;
+ const next=()=>{const x=R(W);const opts=shuffle([x,...shuffle(W.filter(y=>y!==x)).slice(0,3)]);const useSyn=Math.random()<.4&&x.s.length;
+  $("#q").innerHTML=useSyn?`Synonym: <b>${R(x.s)}</b>`:x.d;$("#o").innerHTML=opts.map((y,k)=>`<button class="opt" data-o="${y.w}"><span class="k">${"ABCD"[k]}</span>${y.w}</button>`).join("");
+  $("#o").onclick=e=>{const b=e.target.closest(".opt");if(!b)return;const ok=b.dataset.o===x.w;hit(x.w,ok);if(ok){SP.score++;$("#sc").textContent=SP.score;$("#fb").innerHTML=`<div class="fb ok">✅ ${x.w}</div>`;}else{SP.miss.push(x.w);$("#fb").innerHTML=`<div class="fb no">It was <b>${x.w}</b></div>`;}next();};};
+ next();
+ TM=setInterval(()=>{SP.left--;$("#tm").textContent=SP.left;if(SP.left<=0){clearInterval(TM);const rec=SP.score>(S.best.speed||0);best("speed",SP.score);if(rec)confetti(70);
+  $("#app").innerHTML=`<section class="panel" style="text-align:center;justify-items:center"><h2>${rec?"🏆 NEW RECORD!":"Time's up!"}</h2><div class="score">${SP.score}</div>${SP.miss.length?`<div class="tip">Practice: ${[...new Set(SP.miss)].join(" · ")}</div>`:""}<div class="row"><button class="btn" onclick="speedGo()">Again</button><button class="btn ghost" onclick="nav('home')">Home</button></div></section>`;}},1000);}
+
+// ===== POP QUIZ (20 mixed) =====
+let PQ=null;
+function popStart(){const ws=shuffle(W);const types=["def","def","def","def","def","choose","choose","choose","choose","choose","syn","syn","syn","ant","ant","ant","comp","comp","comp","context"];
+ const withAnt=shuffle(W.filter(x=>x.aq));let ai=0;
+ PQ={qs:types.map((t,i)=>{if(t==="ant"){return {t,x:withAnt[ai++%withAnt.length]};}return {t,x:ws[i]};}),i:0,ok:0,miss:[]};PQ.qs=shuffle(PQ.qs);popStep();}
+function popStep(){if(PQ.i>=PQ.qs.length){const p=Math.round(PQ.ok/PQ.qs.length*100);best("pop",p);
+  return finish("Pop Quiz results",PQ.ok,PQ.qs.length,"popStart()",PQ.miss.length?`<div class="tip" style="text-align:left"><b>Review these:</b><br>${[...new Set(PQ.miss)].map(w=>{const x=W.find(y=>y.w===w);return `<b>${w}</b>: ${x.d}`;}).join("<br>")}</div>`:"");}
+ const {t,x}=PQ.qs[PQ.i];let html="",opts=null,ans=x.w;
+ if(t==="def"){html=`Which word means: <b>${x.d}</b>?`;opts=shuffle([x.w,...shuffle(W.filter(y=>y!==x)).slice(0,3).map(y=>y.w)]);}
+ if(t==="choose"){const [s,a,o]=x.ch;ans=a;html="Choose the right word:<br>"+s.replace(/\(([^)]+)\)/,'<span class="blank">?</span>');opts=shuffle([a,o]);}
+ if(t==="syn"){html=`Which word is a SYNONYM for the bold word?<br>${esc(x.sq[0]).replace(esc(x.sq[1]),"<b>"+esc(x.sq[1])+"</b>")}`;opts=shuffle([x.w,...shuffle(W.filter(y=>y!==x)).slice(0,3).map(y=>y.w)]);}
+ if(t==="ant"){html=`Which word is an ANTONYM (opposite) of the bold word?<br>${esc(x.aq[0]).replace(esc(x.aq[1]),"<b>"+esc(x.aq[1])+"</b>")}`;opts=shuffle([x.w,...shuffle(W.filter(y=>y!==x)).slice(0,3).map(y=>y.w)]);}
+ if(t==="context"){const wrong=shuffle(W.filter(y=>y!==x)).slice(0,3).map(y=>y.d);html=`If something is described as <b>${x.w}</b>, it is…`;ans=x.d;opts=shuffle([x.d,...wrong]);}
+ if(t==="comp"){const [s,a]=x.comp;ans=a;const [pre,post]=s.split("___");html=`Type the missing word:<br>${esc(pre)}<span class="blank">?</span>${esc(post)}`;}
+ $("#app").innerHTML=`<section class="panel">${hud(PQ.i,PQ.qs.length,PQ.ok,0)}<p class="q">${html}</p>
+ ${opts?`<div class="opts" id="o">${opts.map((o,k)=>`<button class="opt" data-o="${esc(o)}"><span class="k">${"ABCD"[k]}</span>${esc(o)}</button>`).join("")}</div>`:`<div class="row"><input class="inp" id="in" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Type the word"><button class="btn" id="go">Check</button></div>`}<div id="fb"></div></section>`;
+ const after=ok=>{hit(x.w,ok);if(ok)PQ.ok++;else PQ.miss.push(x.w);$("#fb").innerHTML=`<div class="fb ${ok?"ok":"no"}"><b>${ok?R(PRAISE):"Answer: "+esc(t==="context"?x.w+" = "+x.d:ans)}</b></div><div class="row" style="margin-top:10px"><button class="btn" id="nb">Next</button></div>`;
+  $("#nb").onclick=()=>{PQ.lock=false;PQ.i++;popStep();};setTimeout(()=>{const n=$("#nb");n&&n.focus();},250);};
+ if(opts)$("#o").onclick=e=>{const b=e.target.closest(".opt");if(!b||b.disabled)return;const ok=b.dataset.o===ans;document.querySelectorAll(".opt").forEach(y=>{y.disabled=true;if(y.dataset.o===ans)y.classList.add("ok");});if(!ok)b.classList.add("no");after(ok);};
+ else{$("#in").focus();const go=()=>{if(PQ.lock)return;const v=$("#in").value.trim().toLowerCase();if(!v)return;PQ.lock=true;const ok=v===ans;$("#in").classList.add(ok?"ok":"no");$("#in").readOnly=true;after(ok);};$("#go").onclick=go;$("#in").onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();go();}};}}
+
+nav("home");
+</script></body></html>
