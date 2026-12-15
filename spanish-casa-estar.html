@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La Casa: Estar, Hay y Preposiciones 🏠</title>
+<style>
+:root{--bg:#f5f3fb;--paper:#fff;--ink:#231f35;--muted:#666179;--line:#e2ddf0;--a:#c2410c;--a-soft:#ffedd5;--b:#0e7490;--b-soft:#dff4f8;--c:#6d28d9;--c-soft:#ede5fd;--m:#2563eb;--f:#db2777;--good:#15803d;--good-soft:#e1f5e7;--bad:#c02637;--bad-soft:#fde4e7;--gold:#d99a00}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Avenir Next",ui-rounded,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+header.top{background:linear-gradient(115deg,#c2410c,#6d28d9 55%,#0e7490);color:#fff;padding:18px 16px 24px}
+header.top .in{max-width:980px;margin:0 auto}header a{color:#fff;text-decoration:none;font-weight:700;opacity:.9}
+h1{font-size:clamp(28px,5vw,42px);margin:6px 0 2px;line-height:1.1}h2{font-size:24px;margin:0 0 4px}h3{margin:6px 0 2px}
+.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.tabs .in{max-width:980px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;padding:8px 12px}
+.tab{flex:none;border:1px solid var(--line);background:#fff;border-radius:99px;padding:8px 13px;font:700 15px inherit;font-family:inherit;color:var(--ink);cursor:pointer}
+.tab[aria-current="true"]{background:var(--c);color:#fff;border-color:var(--c)}
+main{max-width:980px;margin:0 auto;padding:18px 14px 70px;display:grid;gap:16px}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:clamp(14px,3vw,24px);display:grid;gap:12px}
+.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.mode{border:0;border-radius:16px;padding:15px;text-align:left;cursor:pointer;font:inherit;color:#fff;display:grid;gap:3px;box-shadow:0 5px 0 rgba(0,0,0,.18)}
+.mode:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.18)}.mode .t{font-weight:800;font-size:18px}.mode .s{font-size:14px;opacity:.95}
+.btn{border:0;border-radius:12px;padding:11px 16px;font:800 16px inherit;font-family:inherit;cursor:pointer;background:var(--c);color:#fff}
+.btn.ghost{background:var(--c-soft);color:var(--c)}.btn:disabled{opacity:.5;cursor:default}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.calm{background:#e9f6ef;border:1px solid #c6e7d3;border-radius:14px;padding:12px 14px}
+.tip{background:#fff6dd;border:1px dashed #e6be55;border-radius:14px;padding:12px 14px}
+.pill{display:inline-block;padding:3px 10px;border-radius:99px;background:var(--c-soft);color:var(--c);font-weight:700;font-size:13px}
+table.t{width:100%;border-collapse:collapse;font-size:16px}table.t th,table.t td{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}table.t th{background:var(--c-soft);font-size:13px;text-transform:uppercase;letter-spacing:.05em}
+.m{color:var(--m);font-weight:700}.f{color:var(--f);font-weight:700}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.v{border:1px solid var(--line);border-radius:12px;background:#fff;padding:8px 10px;display:grid;gap:2px;text-align:left;cursor:pointer;font:inherit;color:inherit}
+.v .e{font-size:26px}.v small{color:var(--muted)}
+.fb{border-radius:12px;padding:10px 14px}.fb.ok{background:var(--good-soft);color:#14532d}.fb.no{background:var(--bad-soft);color:#86182a}.fb.warn{background:#fff3d6;color:#6b4e00}
+.opts{display:grid;gap:8px}
+.opt{display:flex;gap:10px;text-align:left;border:2px solid var(--line);border-radius:12px;background:#fff;padding:12px 14px;font:inherit;color:inherit;cursor:pointer}
+.opt:hover{border-color:var(--c)}.opt.ok{background:var(--good-soft);border-color:var(--good)}.opt.no{background:var(--bad-soft);border-color:var(--bad)}.opt .k{font-weight:800;color:var(--c)}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.three button,.bigbtn{border:0;border-radius:14px;padding:16px 8px;font:800 20px inherit;font-family:inherit;color:#fff;cursor:pointer}
+.q{font-size:21px;font-weight:700}
+.blank{display:inline-block;min-width:110px;border-bottom:3px solid var(--c);text-align:center;font-weight:800;color:var(--c)}
+.inp{font:700 19px inherit;font-family:inherit;padding:10px 12px;border:2px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);width:100%;max-width:420px}
+.inp.sm{max-width:180px}.inp:focus{outline:none;border-color:var(--c)}.inp.ok{border-color:var(--good);background:var(--good-soft)}.inp.no{border-color:var(--bad);background:var(--bad-soft)}.inp.warn{border-color:var(--gold);background:#fff3d6}
+.acc{display:flex;gap:6px;flex-wrap:wrap}.acc button{width:42px;height:40px;border-radius:10px;border:2px solid var(--line);background:#fff;font:800 18px inherit;font-family:inherit;cursor:pointer;color:var(--ink)}
+.bar{height:10px;border-radius:99px;background:#ebe6f6;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--a),var(--c));transition:width .3s}
+.hud{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-weight:800;color:var(--muted)}.combo{color:var(--f)}
+.flash{min-height:200px;border-radius:20px;border:2px solid var(--line);background:#fff;display:grid;place-items:center;text-align:center;padding:20px;cursor:pointer;font:inherit;color:inherit;font-size:20px}
+.flash .term{font-size:36px;font-weight:800}
+.match{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mcol{display:grid;gap:8px;align-content:start}
+.mitem{border:2px solid var(--line);border-radius:12px;background:#fff;padding:10px 12px;font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%}
+.mitem.sel{border-color:var(--gold);background:#fff6dd}.mitem.done{border-color:var(--good);background:var(--good-soft);opacity:.7;cursor:default}.mitem.no{animation:sh .35s;border-color:var(--bad)}
+@keyframes sh{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.rooms{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.rooms button{border:2px solid var(--line);background:#fff;border-radius:14px;padding:12px 6px;font:800 16px inherit;font-family:inherit;cursor:pointer;color:var(--ink);display:grid;gap:2px;justify-items:center}
+.rooms button span{font-size:28px}.rooms button.ok{background:var(--good-soft);border-color:var(--good)}.rooms button.no{background:var(--bad-soft);border-color:var(--bad)}
+.tiles{display:flex;flex-wrap:wrap;gap:8px}.tile{border:0;border-radius:10px;padding:9px 13px;font:800 18px inherit;font-family:inherit;cursor:pointer;background:var(--c-soft);color:var(--ink);box-shadow:0 3px 0 #d5c8f5}
+.tile:disabled{opacity:.25;cursor:default}
+.built{min-height:56px;border:2px dashed var(--line);border-radius:12px;padding:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:20px;font-weight:800}
+.built.ok{border-color:var(--good);background:var(--good-soft)}.built.no{border-color:var(--bad);background:var(--bad-soft)}
+svg.scene{width:100%;max-width:440px;height:auto;display:block;margin:0 auto;background:#fdfbf6;border-radius:16px;border:1px solid var(--line)}
+.score{font-size:52px;font-weight:900;color:var(--c)}
+.speak{border:0;background:var(--b-soft);color:var(--b);border-radius:99px;padding:3px 10px;cursor:pointer;font-weight:700}
+.chant{font-size:22px;font-weight:800;min-height:40px;text-align:center;color:var(--c)}
+.confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:9}.confetti i{position:absolute;top:-20px;width:10px;height:14px;border-radius:2px;animation:fall 1.6s linear forwards}@keyframes fall{to{transform:translateY(105vh) rotate(720deg)}}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (max-width:560px){.three button{font-size:17px}.rooms{grid-template-columns:repeat(2,1fr)}}
+</style></head><body>
+<header class="top"><div class="in"><a href="./">← Study Central</a><h1>La Casa 🏠 Estar, Hay y Preposiciones</h1><div>Español · Workbook pages 34–43 · follows the study guide A → G</div></div></header>
+<nav class="tabs"><div class="in" id="tabs"></div></nav>
+<main id="app"></main><div class="confetti" id="conf"></div>
+<script>
+// ================= DATA (from the teacher's study guide) =================
+const ROOMS=[["cocina","la","kitchen","🍳"],["comedor","el","dining room","🍽️"],["recámara","la","bedroom (also: el dormitorio)","🛏️"],["sala","la","living room","🛋️"],["baño","el","bathroom","🛁"],["garaje","el","garage","🚗"]];
+// [word, article, english, emoji, rooms where it belongs]
+const OBJ=[["refrigerador","el","refrigerator","🧊",["cocina"]],["estufa","la","stove","🔥",["cocina"]],["gabinetes","los","cabinets","🗄️",["cocina"]],["cacerola","la","saucepan","🥘",["cocina"]],
+ ["tenedor","el","fork","🍴",["comedor","cocina"]],["cuchillo","el","knife","🔪",["comedor","cocina"]],["cuchara","la","spoon","🥄",["comedor","cocina"]],["plato","el","plate","🍽️",["comedor","cocina"]],["mesa","la","table","🪵",["comedor","cocina"]],["silla","la","chair","🪑",["comedor","cocina"]],["mantel","el","tablecloth","🧺",["comedor"]],
+ ["cama","la","bed","🛏️",["recámara"]],["cómoda","la","dresser","🗃️",["recámara"]],["ropero","el","wardrobe","🚪",["recámara"]],
+ ["sofá","el","sofa","🛋️",["sala"]],["sillón","el","armchair","💺",["sala"]],["alfombra","la","rug / carpet","🟫",["sala","recámara"]],["lámpara","la","lamp","💡",["sala","recámara"]],
+ ["bañera","la","bathtub","🛁",["baño"]],["ducha","la","shower","🚿",["baño"]],["lavamanos","el","bathroom sink","🚰",["baño"]],["váter","el","toilet","🚽",["baño"]],["espejo","el","mirror","🪞",["baño","recámara"]],
+ ["carro","el","car","🚗",["garaje"]],["herramientas","las","tools","🧰",["garaje"]],["segadora","la","lawn mower","🌱",["garaje"]]];
+const EXTRA=[["reloj","el","clock","🕰️"],["ventana","la","window","🪟"],["puerta","la","door","🚪"],["pupitre","el","desk","🧑‍🏫"],["computadora","la","computer","💻"],["libro","el","book","📕"],["lápiz","el","pencil","✏️"],["bolígrafo","el","pen","🖊️"],["papelera","la","wastebasket","🗑️"],["papel","el","paper","📄"],["luz","la","light","💡"],["camisa","la","shirt","👕"],["flores","las","flowers","🌸"],["perro","el","dog","🐶"],["gato","el","cat","🐱"]];
+const ALLV=[...ROOMS.map(r=>[r[0],r[1],r[2].replace(/ \(.*\)/,""),r[3]]),...OBJ.map(o=>o.slice(0,4)),...EXTRA];
+const ESTAR=[["Yo","estoy","I am"],["Tú","estás","you are"],["Él / Ella / Usted","está","he / she is, you (formal) are"],["Nosotros/as","estamos","we are"],["Vosotros/as","estáis","you all are (Spain)"],["Ellos / Ellas / Ustedes","están","they / you all are"]];
+// subjects for ESTAR drills: [subject, person index, hint pronoun]
+const SUBJ=[["Yo",0,"yo"],["Tú",1,"tú"],["Él",2,"él"],["Ella",2,"ella"],["Usted",2,"usted"],["Nosotros",3,"nosotros"],["Nosotras",3,"nosotras"],["Vosotros",4,"vosotros"],["Vosotras",4,"vosotras"],["Ellos",5,"ellos"],["Ellas",5,"ellas"],["Ustedes",5,"ustedes"],
+ ["Mi padre",2,"él"],["Mi hermano",2,"él"],["La profesora",2,"ella"],["El perro",2,"él"],["Isabella y Emma",5,"ellas"],["Pablo y Miguel",5,"ellos"],["Los gatos",5,"ellos"],["Las herramientas",5,"ellas"],["Mi madre y mi hermana",5,"ellas"],["Mi hermano y yo",3,"nosotros"],["Mi amiga y yo",3,"nosotras"],["Elena y tú (Spain)",4,"vosotras"],["Sofía y tú (Spain)",4,"vosotras"]];
+const EST=["estoy","estás","está","estamos","estáis","están"];
+const PLACES=["en la cocina","en el comedor","en la recámara","en la sala","en el baño","en el garaje","en el dormitorio","en la clase"];
+// Feelings: [masc, english]
+const ADJ=[["feliz","happy"],["triste","sad"],["cansado","tired"],["serio","serious"],["enojado","angry"],["nervioso","nervous"],["asustado","scared"],["enfermo","sick"],["aburrido","bored"]];
+function adjForm(a,g,pl){if(a==="feliz")return pl?"felices":"feliz";if(a.endsWith("e"))return pl?a+"s":a;const st=a.slice(0,-1);return st+(g==="f"?"a":"o")+(pl?"s":"");}
+// people for feelings: [spanish, gender, plural, person, english]
+const PEOPLE=[["Mi hermano","m",0,2,"My brother"],["Mi hermana","f",0,2,"My sister"],["Mi madre","f",0,2,"My mother"],["Mi padre","m",0,2,"My father"],["Los niños","m",1,5,"The boys"],["Las niñas","f",1,5,"The girls"],["Las estudiantes","f",1,5,"The students (female)"],["Los profesores","m",1,5,"The teachers"],["Ana y Elena","f",1,5,"Ana and Elena"],["Mis padres","m",1,5,"My parents"],["Nosotros","m",1,3,"We (masc.)"],["Nosotras","f",1,3,"We (fem.)"],["Yo (Olivia)","f",0,0,"I (Olivia)"],["Tú (Diego)","m",0,1,"You (Diego)"],["Tú (Sofía)","f",0,1,"You (Sofía)"],["La profesora","f",0,2,"The teacher (female)"]];
+// translation generator pieces: [english owner, poss base]
+const OWN=[["My","mi"],["Your","tu"],["His","su"],["Her","su"],["Our","nuestro"],["Their","su"]];
+const FAM=[["mother","madre","f",0],["father","padre","m",0],["brother","hermano","m",0],["sister","hermana","f",0],["brothers","hermanos","m",1],["sisters","hermanas","f",1],["parents","padres","m",1],["teacher (female)","profesora","f",0],["teacher (male)","profesor","m",0],["dog","perro","m",0],["cats","gatos","m",1]];
+function poss(base,g,pl){if(base==="nuestro")return "nuestr"+(g==="f"?"a":"o")+(pl?"s":"");return base+(pl?"s":"");}
+// HAY / ESTÁ / ESTÁN items [sentence with ___, answer]
+const HAYQ=[["En el dormitorio ___ una cómoda.","hay"],["Las cucharas ___ sobre la mesa.","están"],["El gato ___ debajo del sofá.","está"],["En la sala ___ unos sillones.","hay"],["La ducha ___ en el baño.","está"],["En el comedor ___ una mesa.","hay"],["Los cuchillos ___ en la cocina.","están"],["En el garaje ___ una segadora.","hay"],["El espejo ___ encima de la cómoda.","está"],["Las camisas ___ dentro del ropero.","están"],
+ ["En el baño ___ un espejo.","hay"],["Los bolígrafos ___ al lado de la computadora.","están"],["La alfombra ___ enfrente del sillón.","está"],["En la cocina ___ unas cacerolas.","hay"],["Las ventanas ___ detrás del pupitre.","están"],["En la recámara ___ un ropero.","hay"],["El reloj ___ entre las ventanas.","está"],["En el comedor ___ unas flores.","hay"],["La papelera ___ al lado de la puerta.","está"],["Los carros ___ en el garaje.","están"],
+ ["___ un perro en la sala.","hay"],["El perro ___ en la sala.","está"],["___ unos platos en la mesa.","hay"],["Los platos ___ en la mesa.","están"],["El refrigerador ___ a la derecha de la estufa.","está"],["En la cocina ___ unos gabinetes.","hay"],["Las herramientas ___ en el garaje.","están"],["¿Dónde ___ la lámpara?","está"],["¿Dónde ___ los libros?","están"],["En la sala ___ una lámpara y un sofá.","hay"]];
+// PREPOSITIONS [spanish, english, alternates]
+const PREP=[["encima de","above / over",[]],["abajo de","below / under",["debajo de"]],["al lado de","next to",[]],["a la izquierda de","to the left of",[]],["a la derecha de","to the right of",[]],["dentro de","inside",[]],["enfrente de","in front of",[]],["atrás de","behind",["detrás de"]],["sobre","on top of",[]],["entre","between",[]],["en el medio de","in the middle of",[]],["en","in / at",[]]];
+// Scene positions for the picture game: [answer key, english, exclude from options]
+const SCENES=[["sobre","on top of",["encima de"]],["encima de","above",["sobre"]],["abajo de","under",[]],["a la izquierda de","to the left of",["al lado de"]],["a la derecha de","to the right of",["al lado de"]],["dentro de","inside",[]],["enfrente de","in front of",[]],["atrás de","behind",[]],["entre","between",["al lado de"]],["en el medio de","in the middle of",["sobre"]]];
+// Prepositions fill (F1 style) [sentence with ___ , english hint, answers[]]
+const PFILL=[["El perro está ___ la silla.","under",["debajo de","abajo de"]],["La cómoda está ___ la cama.","next to",["al lado de"]],["La lámpara está ___ los sillones.","between",["entre"]],["Las herramientas están ___ garaje.","inside",["dentro del"]],["Los cuchillos están ___ la mesa.","on top of",["sobre"]],["El sillón está ___ sofá.","to the right of",["a la derecha del"]],["La estufa está ___ refrigerador.","to the left of",["a la izquierda del"]],["El niño está ___ la puerta.","in front of",["enfrente de"]],["El gato está ___ sillón.","behind",["atrás del","detrás del"]],["Las flores están ___ la mesa.","in the middle of",["en el medio de"]],["El reloj está ___ la puerta.","above",["encima de"]],["Los libros están ___ ropero.","inside",["dentro del"]],
+ ["La papelera está ___ pupitre.","to the left of",["a la izquierda del"]],["El carro está ___ garaje.","in",["en el"]],["Las sillas están ___ la ventana.","in front of",["enfrente de"]],["El espejo está ___ lavamanos.","above",["encima del"]]];
+// DEL drill [before blank, noun w/o article, correct]
+const DELQ=[["al lado","sofá","del"],["al lado","cama","de la"],["al lado","libros","de los"],["al lado","ventanas","de las"],["encima","pupitre","del"],["dentro","ropero","del"],["atrás","carro","del"],["a la derecha","refrigerador","del"],["debajo","mesa","de la"],["enfrente","sillón","del"],["a la izquierda","estufa","de la"],["dentro","gabinetes","de los"],["encima","cómoda","de la"],["al lado","herramientas","de las"],["debajo","váter","del"]];
+// ¿Dónde? items: [english, noun phrase, place phrase (Spanish)]
+const DONDE=[["The stove (in the kitchen)","la estufa","en la cocina"],["The chairs (in the dining room)","las sillas","en el comedor"],["The bed (in the bedroom)","la cama","en la recámara"],["The spoons (on the table)","las cucharas","sobre la mesa"],["The lamp (next to the armchair)","la lámpara","al lado del sillón"],["The shirts (inside the wardrobe)","las camisas","dentro del ropero"],["The lawn mower (in the garage)","la segadora","en el garaje"],["The flowers (in the middle of the table)","las flores","en el medio de la mesa"],["The wastebasket (behind the desk)","la papelera","atrás del pupitre"],["The books (under the computer)","los libros","debajo de la computadora"],["The bathtub (to the left of the shower)","la bañera","a la izquierda de la ducha"],["The cabinets (above the stove)","los gabinetes","encima de la estufa"],["The mirror (above the dresser)","el espejo","encima de la cómoda"],["The dog (under the table)","el perro","debajo de la mesa"],["The car (in the garage)","el carro","en el garaje"]];
+
+// ================= STATE / HELPERS =================
+const KEY="sp-casa-estar";let S={best:{}};try{const x=localStorage.getItem(KEY);if(x)S=Object.assign(S,JSON.parse(x));}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}};const best=(k,v)=>{if(!(S.best[k]>=v)){S.best[k]=v;save();}};
+const $=s=>document.querySelector(s);const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const R=a=>a[Math.floor(Math.random()*a.length)];const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+const clean=s=>String(s).toLowerCase().replace(/[¿?¡!.,;:"“”]/g," ").replace(/\s+/g," ").trim();
+const noAcc=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"");
+// alternates: recámara/dormitorio, debajo/abajo, detrás/atrás, de el->del handled by answer list
+function variants(a){a=clean(a);const out=new Set([a]);const sw=[["la recámara","el dormitorio"],["la recamara","el dormitorio"],["las recámaras","los dormitorios"],["debajo de","abajo de"],["detrás de","atrás de"],["detras de","atras de"]];
+ let changed=true;while(changed){changed=false;for(const v of [...out])for(const [x,y] of sw){for(const [p,q] of [[x,y],[y,x]]){if(v.includes(p)){const n=v.split(p).join(q);if(!out.has(n)){out.add(n);changed=true;}}}}}
+ return [...out];}
+function grade(typed,answers){const t=clean(typed);if(!t)return "no";const all=answers.flatMap(variants);if(all.includes(t))return "ok";if(all.some(a=>noAcc(a)===noAcc(t)))return "accent";return "no";}
+let VOICE=null;function pv(){try{const v=speechSynthesis.getVoices().filter(v=>/^es/i.test(v.lang));VOICE=v.find(x=>/es-(MX|US|419)/i.test(x.lang))||v[0]||null;}catch(e){}}try{pv();speechSynthesis.onvoiceschanged=pv;}catch(e){}
+function say(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=VOICE?VOICE.lang:"es-MX";if(VOICE)u.voice=VOICE;u.rate=.85;speechSynthesis.speak(u);}catch(e){}}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-say]");if(b)say(b.dataset.say);});
+const sb=t=>`<button class="speak" data-say="${esc(t)}" aria-label="Escuchar">🔊</button>`;
+let LAST=null;document.addEventListener("focusin",e=>{if(e.target.classList&&e.target.classList.contains("inp"))LAST=e.target;});
+document.addEventListener("mousedown",e=>{if(e.target.closest("[data-acc]"))e.preventDefault();});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-acc]");if(!b||!LAST)return;const i=LAST.selectionStart??LAST.value.length;LAST.value=LAST.value.slice(0,i)+b.dataset.acc+LAST.value.slice(LAST.selectionEnd??i);LAST.focus();LAST.setSelectionRange(i+1,i+1);});
+const accBar=()=>`<div class="acc">${["á","é","í","ó","ú","ñ","¿"].map(c=>`<button type="button" data-acc="${c}">${c}</button>`).join("")}</div>`;
+const PRAISE=["¡Bien!","¡Muy bien!","¡Perfecto!","¡Excelente!","¡Genial!","¡Súper!"];
+function confetti(n){const c=$("#conf"),cols=["#c2410c","#6d28d9","#0e7490","#db2777","#d99a00"];for(let i=0;i<n;i++){const e=document.createElement("i");e.style.left=Math.random()*100+"vw";e.style.background=R(cols);e.style.animationDelay=Math.random()*.4+"s";c.appendChild(e);setTimeout(()=>e.remove(),2400);}}
+const hud=(i,n,ok,combo)=>`<div class="hud"><span>${i+1} / ${n}</span><span>✅ ${ok}</span><span class="combo">${combo>=3?`🔥 ${combo} seguidas`:""}</span></div><div class="bar"><i style="width:${i/n*100}%"></i></div>`;
+function finish(name,ok,n,again,extra){const p=ok/n;if(p===1)confetti(60);
+ $("#app").innerHTML=`<section class="panel" style="text-align:center;justify-items:center"><h2>${name}</h2><div class="score">${ok} / ${n}</div><p style="font-size:18px">${p===1?"💯 ¡Perfecto!":p>=.8?"🌟 ¡Muy bien! Once more for 100%.":"💪 Good practice. Try again, it gets easier!"}</p>${extra||""}<div class="row" style="justify-content:center"><button class="btn" onclick="${again}">Play again</button><button class="btn ghost" onclick="nav('home')">Home</button></div></section>`;}
+// generic step runner for typed or choice questions
+function nextBtn(cb){return ()=>{const fb=$("#fb");fb.insertAdjacentHTML("beforeend",`<div class="row" style="margin-top:10px"><button class="btn" id="nb">Next</button></div>`);$("#nb").onclick=cb;setTimeout(()=>{const n=$("#nb");n&&n.focus();},250);};}
+
+// ================= NAV =================
+const VIEWS=[["home","🏠 Start"],["vocab","A · Vocabulario"],["estar","B · Estar"],["feel","C · ¿Cómo están?"],["hay","D–E · Hay o Estar"],["prep","F · Preposiciones"],["donde","G · ¿Dónde?"],["test","📝 Practice Test"]];
+let view="home",TM=null;
+function nav(v){view=v;clearInterval(TM);try{speechSynthesis.cancel();}catch(e){}
+ $("#tabs").innerHTML=VIEWS.map(([k,l])=>`<button class="tab" aria-current="${k===view}" onclick="nav('${k}')">${l}</button>`).join("");
+ ({home,vocab,estar,feel,hay:hayHome,prep:prepHome,donde:dondeHome,test:testStart})[v]();window.scrollTo(0,0);}
+const mode=(fn,t,s,c,b)=>`<button class="mode" style="background:${c}" onclick="${fn}"><span class="t">${t}</span><span class="s">${s}</span>${b!=null?`<span class="s">⭐ Best: ${b}%</span>`:""}</button>`;
+
+function home(){
+ $("#app").innerHTML=`<section class="panel"><div class="calm">💜 <b>Hola, Olivia!</b> This page follows your study guide in order, A to G. Do one section at a time. Each one has a short lesson, then a game.</div>
+ <div class="grid">
+  ${mode("nav('vocab')","A · Vocabulario 🏠","Rooms & 40 household words. Flashcards, matching, “Which room?”","#c2410c",S.best.match)}
+  ${mode("nav('estar')","B · El verbo ESTAR","estoy, estás, está… Who's the subject?","#6d28d9",S.best.estar)}
+  ${mode("nav('feel')","C · ¿Cómo están?","Feelings and making adjectives match (-o, -a, -os, -as)","#db2777",S.best.feel)}
+  ${mode("nav('hay')","D–E · Hay o Estar","Hay (there is) vs. está/están (location)","#0e7490",S.best.hay)}
+  ${mode("nav('prep')","F · Preposiciones","Where is the cat? Plus de + el = del","#15803d",S.best.prep)}
+  ${mode("nav('donde')","G · ¿Dónde está?","Build the question and the answer","#b45309",S.best.donde)}
+  ${mode("nav('test')","📝 Practice Test","All sections, like the real test","#1f2937",S.best.test)}
+ </div></section>
+ <section class="panel"><h2>⭐ The whole test on one card</h2><table class="t">
+ <tr><td><b>HAY</b></td><td>there is / there are (never changes)</td><td>Hay una cama.</td></tr>
+ <tr><td><b>ESTÁ</b></td><td>where ONE specific thing or person is</td><td>La cama está en la recámara.</td></tr>
+ <tr><td><b>ESTÁN</b></td><td>where SEVERAL specific things are</td><td>Las sillas están en el comedor.</td></tr>
+ <tr><td><b>ESTAR + feeling</b></td><td>the adjective matches the person</td><td>Las niñas están cansadas.</td></tr>
+ <tr><td><b>un, una, unos, unas</b></td><td>use with HAY</td><td>Hay unas herramientas.</td></tr>
+ <tr><td><b>de + el = del</b></td><td>only with “el”</td><td>al lado del sofá</td></tr>
+ <tr><td><b>¿Dónde está / están?</b></td><td>one thing / several things</td><td>¿Dónde están los libros?</td></tr></table></section>`;}
+
+// ================= A. VOCAB =================
+function vocab(){
+ const vc=(w,a,e,em)=>`<button class="v" data-say="${a} ${w}"><span class="e">${em}</span><b class="${a==="el"||a==="los"?"m":"f"}">${a} ${w}</b><small>${e}</small></button>`;
+ $("#app").innerHTML=`<section class="panel"><h2>A · El Vocabulario</h2><div class="tip">Learn each word WITH its article. <span class="m">Blue = el/los</span> · <span class="f">Pink = la/las</span>. Tap a word to hear it.</div>
+ <div class="row"><button class="btn" onclick="flashStart()">🃏 Flashcards</button><button class="btn" onclick="matchGame()">🧩 Matching</button><button class="btn" onclick="roomGame()">🏠 Which room?</button><button class="btn" onclick="spellGame()">✍️ Spell it</button></div></section>
+ <section class="panel"><h3>Los cuartos de la casa</h3><div class="vgrid">${ROOMS.map(r=>vc(r[0],r[1],r[2],r[3])).join("")}</div><p class="muted">la recámara = el dormitorio (both mean bedroom)</p></section>
+ ${ROOMS.map(r=>`<section class="panel"><h3>${r[3]} ${cap(r[1])} ${r[0]}</h3><div class="vgrid">${OBJ.filter(o=>o[4][0]===r[0]).map(o=>vc(o[0],o[1],o[2],o[3])).join("")}</div></section>`).join("")}
+ <section class="panel"><h3>Extra words in the exercises</h3><div class="vgrid">${EXTRA.map(o=>vc(o[0],o[1],o[2],o[3])).join("")}</div></section>`;}
+let FL=null;
+function flashStart(){FL={q:shuffle(ALLV),rev:false,total:ALLV.length};flashStep();}
+function flashStep(){if(!FL.q.length)return finish("Flashcards done!",FL.total,FL.total,"flashStart()");const x=FL.q[0];let side=0;
+ const sp=`<span class="term ${x[1]==="el"||x[1]==="los"?"m":"f"}">${x[3]} ${x[1]} ${x[0]}</span>`,en=`<span class="term">${x[3]} the ${x[2]}</span>`;
+ $("#app").innerHTML=`<section class="panel"><div class="hud"><span>Cards left: ${FL.q.length}</span><label><input type="checkbox" id="rv" ${FL.rev?"checked":""}> English first</label><button class="btn ghost" onclick="nav('vocab')">← Vocab</button></div>
+ <button class="flash" id="fc">${FL.rev?en:sp}</button><div class="row" style="justify-content:center" id="ctl"><button class="btn ghost" id="fl">Flip 🔄</button></div></section>`;
+ $("#rv").onchange=e=>{FL.rev=e.target.checked;flashStep();};
+ const flip=()=>{side=1-side;$("#fc").innerHTML=side?(FL.rev?sp:en):(FL.rev?en:sp);if(side){say(x[1]+" "+x[0]);$("#ctl").innerHTML=`<button class="btn" style="background:var(--good)" id="y">✅ Lo sé</button><button class="btn" style="background:var(--bad)" id="n">🔁 Otra vez</button>`;$("#y").onclick=()=>{FL.q.shift();flashStep();};$("#n").onclick=()=>{FL.q.push(FL.q.shift());flashStep();};}};
+ $("#fc").onclick=flip;$("#fl").onclick=flip;}
+let MG=null;
+function matchGame(){const pick=shuffle(OBJ).slice(0,6);MG={sel:null,done:0,miss:0};
+ $("#app").innerHTML=`<section class="panel"><div class="row" style="justify-content:space-between"><h2>🧩 Matching</h2><button class="btn ghost" onclick="nav('vocab')">← Vocab</button></div><p class="muted">Tap the Spanish word, then its English meaning.</p>
+ <div class="match"><div class="mcol" id="L">${pick.map((x,i)=>`<button class="mitem" data-i="${i}"><b>${x[1]} ${x[0]}</b></button>`).join("")}</div><div class="mcol" id="Rt">${shuffle(pick.map((x,i)=>[x,i])).map(([x,i])=>`<button class="mitem" data-i="${i}">the ${x[2]}</button>`).join("")}</div></div><div id="fb"></div></section>`;
+ document.querySelectorAll("#L .mitem").forEach(b=>b.onclick=()=>{if(b.classList.contains("done"))return;MG.sel=+b.dataset.i;document.querySelectorAll("#L .mitem").forEach(x=>x.classList.toggle("sel",x===b));say(pick[MG.sel][1]+" "+pick[MG.sel][0]);});
+ document.querySelectorAll("#Rt .mitem").forEach(b=>b.onclick=()=>{if(b.classList.contains("done")||MG.sel===null)return;
+  if(+b.dataset.i===MG.sel){[b,document.querySelector(`#L .mitem[data-i="${MG.sel}"]`)].forEach(x=>{x.classList.add("done");x.classList.remove("sel");});MG.sel=null;MG.done++;
+   if(MG.done===6){best("match",Math.round(6/(6+MG.miss)*100));if(!MG.miss)confetti(40);$("#fb").innerHTML=`<div class="fb ok">🎉 ¡Todo! ${MG.miss} mistake${MG.miss===1?"":"s"}.</div><div class="row" style="margin-top:10px"><button class="btn" onclick="matchGame()">New set</button></div>`;}}
+  else{MG.miss++;b.classList.add("no");setTimeout(()=>b.classList.remove("no"),400);}});}
+let RG=null;
+function roomGame(){RG={list:shuffle(OBJ).slice(0,12),i:0,ok:0,combo:0};roomStep();}
+function roomStep(){if(RG.i>=RG.list.length){best("room",Math.round(RG.ok/RG.list.length*100));return finish("Which room?",RG.ok,RG.list.length,"roomGame()");}
+ const x=RG.list[RG.i];let done=false;
+ $("#app").innerHTML=`<section class="panel">${hud(RG.i,RG.list.length,RG.ok,RG.combo)}<p class="q" style="text-align:center;font-size:30px">${x[3]} ${x[1]} ${x[0]} ${sb(x[1]+" "+x[0])}</p><p class="muted" style="text-align:center">Which room does it go in?</p>
+ <div class="rooms">${ROOMS.map(r=>`<button data-r="${r[0]}"><span>${r[3]}</span>${r[1]} ${r[0]}</button>`).join("")}</div><div id="fb"></div></section>`;
+ document.querySelectorAll(".rooms button").forEach(b=>b.onclick=()=>{if(done)return;done=true;const ok=x[4].includes(b.dataset.r);if(ok){RG.ok++;RG.combo++;}else RG.combo=0;b.classList.add(ok?"ok":"no");document.querySelectorAll(".rooms button").forEach(y=>{if(x[4].includes(y.dataset.r))y.classList.add("ok");});
+  $("#fb").innerHTML=`<div class="fb ${ok?"ok":"no"}"><b>${ok?R(PRAISE):"Not quite."}</b> ${cap(x[1])} ${x[0]} = the ${x[2]}. ${ok?"":`Hay ${x[1]==="la"||x[1]==="las"?(x[1]==="la"?"una":"unas"):(x[1]==="el"?"un":"unos")} ${x[0]} en ${x[4].map(r=>{const o=ROOMS.find(z=>z[0]===r);return (o[1]==="el"?"el":"la")+" "+r;}).join(" / ")}.`}</div>`;
+  nextBtn(()=>{RG.i++;roomStep();})();});}
+let SG=null;
+function spellGame(){SG={list:shuffle(ALLV).slice(0,10),i:0,ok:0};spellStep();}
+function spellStep(){if(SG.i>=SG.list.length){best("spell",Math.round(SG.ok/SG.list.length*100));return finish("Spell it",SG.ok,SG.list.length,"spellGame()");}
+ const x=SG.list[SG.i];const ans=x[1]+" "+x[0];
+ $("#app").innerHTML=`<section class="panel">${hud(SG.i,SG.list.length,SG.ok,0)}<p class="q">${x[3]} the ${x[2]}</p><p class="muted">Type it in Spanish WITH the article (el, la, los, las).</p>
+ <div class="row"><input class="inp" id="in" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Spanish word"><button class="btn" id="go">Check</button></div>${accBar()}<div id="fb"></div></section>`;$("#in").focus();
+ let lock=false;const go=()=>{if(lock)return;const g=grade($("#in").value,[ans]);lock=true;if(g==="ok")SG.ok++;$("#in").classList.add(g==="ok"?"ok":g==="accent"?"warn":"no");$("#in").readOnly=true;say(ans);
+  $("#fb").innerHTML=`<div class="fb ${g==="ok"?"ok":g==="accent"?"warn":"no"}"><b>${g==="ok"?R(PRAISE):g==="accent"?"Almost! Check the accent:":"Answer:"}</b> ${ans}</div>`;nextBtn(()=>{SG.i++;spellStep();})();};
+ $("#go").onclick=go;$("#in").onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();go();}};}
+
+// ================= B. ESTAR =================
+function estar(){
+ $("#app").innerHTML=`<section class="panel"><h2>B · El verbo ESTAR (to be)</h2><p>ESTAR is <b>irregular</b>, so you have to memorize it. Remember the accents on <b>estás, está, estáis, están</b>.</p>
+ <table class="t"><tr><th>Subject</th><th>ESTAR</th><th>English</th></tr>${ESTAR.map(r=>`<tr><td>${r[0]}</td><td><b style="font-size:20px;color:var(--c)">${r[1]}</b> ${sb(r[0].split(" / ")[0]+" "+r[1])}</td><td>${r[2]}</td></tr>`).join("")}</table>
+ <div class="row"><button class="btn" id="ch">🎵 Chant it</button></div><div class="chant" id="kar"></div></section>
+ <section class="panel"><h3>When do we use ESTAR?</h3><table class="t"><tr><td><b>1. Location</b></td><td>Estoy en la cocina. · Los libros están sobre la mesa.</td></tr><tr><td><b>2. Feelings</b></td><td>Estoy triste. · Ella está nerviosa.</td></tr><tr><td><b>3. Physical conditions</b></td><td>Mi madre está enferma. · Los niños están cansados.</td></tr></table>
+ <div class="tip">🧠 <b>Find the subject first:</b> Mi hermano = él → <b>está</b> · Ana y María = ellas → <b>están</b> · Mi madre y yo = nosotros → <b>estamos</b> · Sofía y tú = vosotros → <b>estáis</b> (Spain)</div>
+ <div class="row"><button class="btn" onclick="estarDrill()">Start the ESTAR drill</button></div></section>`;
+ $("#ch").onclick=()=>{try{speechSynthesis.cancel();["yo estoy","tú estás","él está","nosotros estamos","vosotros estáis","ellos están"].forEach(t=>{const u=new SpeechSynthesisUtterance(t);u.lang=VOICE?VOICE.lang:"es-MX";if(VOICE)u.voice=VOICE;u.rate=.8;u.onstart=()=>{$("#kar").textContent=t;};speechSynthesis.speak(u);});}catch(e){}};}
+let ED=null;
+function estarDrill(){ED={list:shuffle(SUBJ).slice(0,12),i:0,ok:0,combo:0};estarStep();}
+function estarStep(){if(ED.i>=ED.list.length){best("estar",Math.round(ED.ok/ED.list.length*100));return finish("ESTAR drill",ED.ok,ED.list.length,"estarDrill()");}
+ const [s,p,h]=ED.list[ED.i];const place=R(PLACES);const ans=EST[p];
+ $("#app").innerHTML=`<section class="panel">${hud(ED.i,ED.list.length,ED.ok,ED.combo)}<p class="q">${s} <span class="blank">?</span> ${place}.</p>
+ <div class="row"><input class="inp sm" id="in" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Form of estar"><button class="btn" id="go">Check</button></div>${accBar()}<div id="fb"></div></section>`;$("#in").focus();
+ let lock=false;const go=()=>{if(lock||!$("#in").value.trim())return;lock=true;const g=grade($("#in").value,[ans]);if(g==="ok"){ED.ok++;ED.combo++;}else ED.combo=0;$("#in").classList.add(g==="ok"?"ok":g==="accent"?"warn":"no");$("#in").readOnly=true;$(".blank").textContent=ans;say(`${s.replace(/\(.*\)/,"")} ${ans} ${place}`);
+  $("#fb").innerHTML=`<div class="fb ${g==="ok"?"ok":g==="accent"?"warn":"no"}"><b>${g==="ok"?R(PRAISE):g==="accent"?"Almost! Don't forget the accent:":"Answer:"}</b> ${s} = ${h} → <b>${ans}</b></div>`;nextBtn(()=>{ED.i++;estarStep();})();};
+ $("#go").onclick=go;$("#in").onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();go();}};}
+
+// ================= C. FEELINGS =================
+function feel(){
+ $("#app").innerHTML=`<section class="panel"><h2>C · ¿Cómo están? Feelings</h2>
+ <table class="t"><tr><th>Masculine</th><th>Feminine</th><th>English</th></tr>${ADJ.map(([a,e])=>`<tr><td class="m">${a} ${sb(a)}</td><td class="f">${adjForm(a,"f",0)}</td><td>${e}</td></tr>`).join("")}</table></section>
+ <section class="panel"><h3>The adjective MATCHES the person</h3><table class="t"><tr><th></th><th>one boy</th><th>one girl</th><th>boys / mixed</th><th>girls</th></tr>
+ ${["cansado","nervioso","triste","feliz"].map(a=>`<tr><td><b>${a}</b></td><td>${adjForm(a,"m",0)}</td><td>${adjForm(a,"f",0)}</td><td>${adjForm(a,"m",1)}</td><td>${adjForm(a,"f",1)}</td></tr>`).join("")}</table>
+ <div class="tip">🧠 <b>-o</b> words: change to -a for girls, add -s for more than one. <b>-e</b> words (triste): same for boys and girls, just add -s. <b>feliz</b>: z → c + es = <b>felices</b>.</div>
+ <h3>Possessive adjectives (review)</h3><table class="t"><tr><th>English</th><th>one</th><th>more than one</th></tr><tr><td>my</td><td>mi</td><td>mis</td></tr><tr><td>your (informal)</td><td>tu</td><td>tus</td></tr><tr><td>his / her / your (formal) / their</td><td>su</td><td>sus</td></tr><tr><td>our</td><td>nuestro / nuestra</td><td>nuestros / nuestras</td></tr><tr><td>your (Spain, plural)</td><td>vuestro / vuestra</td><td>vuestros / vuestras</td></tr></table>
+ <div class="row"><button class="btn" onclick="feelDrill()">🎯 Estar + feeling drill</button><button class="btn" onclick="transDrill()">✍️ Translate sentences</button></div></section>`;}
+let FD=null;
+function feelDrill(){FD={i:0,n:10,ok:0,combo:0};feelStep();}
+function feelStep(){if(FD.i>=FD.n){best("feel",Math.round(FD.ok/FD.n*100));return finish("Estar + feelings",FD.ok,FD.n,"feelDrill()");}
+ const [s,g,pl,p,en]=R(PEOPLE),[a,ae]=R(ADJ);const v=EST[p],adj=adjForm(a,g,pl);
+ $("#app").innerHTML=`<section class="panel">${hud(FD.i,FD.n,FD.ok,FD.combo)}<p class="q">${s} <span class="blank">?</span> <span class="blank">?</span>. <span class="muted">(${a} = ${ae})</span></p>
+ <div class="row"><input class="inp sm" id="v" placeholder="estar" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="estar form"><input class="inp sm" id="a" placeholder="adjective" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="adjective"><button class="btn" id="go">Check</button></div>${accBar()}<div id="fb"></div></section>`;$("#v").focus();
+ let lock=false;const go=()=>{if(lock)return;lock=true;const g1=grade($("#v").value,[v]),g2=grade($("#a").value,[adj]);const ok=g1==="ok"&&g2==="ok";if(ok){FD.ok++;FD.combo++;}else FD.combo=0;
+  $("#v").classList.add(g1==="ok"?"ok":g1==="accent"?"warn":"no");$("#a").classList.add(g2==="ok"?"ok":"no");const full=`${s.replace(/ \(.*\)/,"")} ${v} ${adj}.`;say(full);
+  $("#fb").innerHTML=`<div class="fb ${ok?"ok":"no"}"><b>${ok?R(PRAISE):"Answer:"}</b> ${esc(full)} <span class="muted">(${pl?"more than one":"one"} · ${g==="f"?"feminine":"masculine"})</span></div>`;nextBtn(()=>{FD.i++;feelStep();})();};
+ $("#go").onclick=go;$("#a").onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();go();}};}
+let TD=null;
+function makeTrans(){const [eo,base]=R(OWN),[fe,fs,g,pl]=R(FAM),[a,ae]=R(ADJ);const p=pl?5:2;
+ const es=`${poss(base,g,pl)} ${fs} ${EST[p]} ${adjForm(a,g,pl)}`;const en=`${eo} ${fe} ${pl?"are":"is"} ${ae}.`;return {en,es:cap(es)+"."};}
+function transDrill(){TD={i:0,n:8,ok:0};transStep();}
+function transStep(){if(TD.i>=TD.n){best("trans",Math.round(TD.ok/TD.n*100));return finish("Translations",TD.ok,TD.n,"transDrill()");}
+ const t=makeTrans();
+ $("#app").innerHTML=`<section class="panel">${hud(TD.i,TD.n,TD.ok,0)}<p class="q">Translate: ${esc(t.en)}</p>
+ <input class="inp" id="in" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Spanish sentence"><div class="row"><button class="btn" id="go">Check</button></div>${accBar()}<div id="fb"></div></section>`;$("#in").focus();
+ let lock=false;const go=()=>{if(lock||!$("#in").value.trim())return;lock=true;const g=grade($("#in").value,[t.es]);if(g==="ok")TD.ok++;$("#in").classList.add(g==="ok"?"ok":g==="accent"?"warn":"no");say(t.es);
+  $("#fb").innerHTML=`<div class="fb ${g==="ok"?"ok":g==="accent"?"warn":"no"}"><b>${g==="ok"?R(PRAISE):g==="accent"?"Almost! Check the accents:":"Answer:"}</b> ${esc(t.es)}</div>`;nextBtn(()=>{TD.i++;transStep();})();};
+ $("#go").onclick=go;$("#in").onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();go();}};}
+
+// ================= D–E. HAY vs ESTAR =================
+const indef=a=>({el:"un",la:"una",los:"unos",las:"unas"})[a];
+function hayHome(){
+ $("#app").innerHTML=`<section class="panel"><h2>D · HAY = there is / there are</h2><p><b>Hay never changes.</b> Hay una cama. Hay unas camas.</p>
+ <table class="t"><tr><th></th><th>one</th><th>more than one</th></tr><tr><td class="m">masculine</td><td>un</td><td>unos</td></tr><tr><td class="f">feminine</td><td>una</td><td>unas</td></tr></table>
+ <p><b>Pattern:</b> En + room + hay + un/una/unos/unas + object<br><i>En la sala hay un sillón y una lámpara.</i> ${sb("En la sala hay un sillón y una lámpara.")}</p>
+ <div class="row"><button class="btn" onclick="artDrill()">🎯 el → un drill</button></div></section>
+ <section class="panel"><h2>E · HAY or ESTÁ / ESTÁN?</h2><table class="t"><tr><th>HAY: something EXISTS</th><th>ESTÁ / ESTÁN: WHERE a specific thing is</th></tr>
+ <tr><td>Hay un perro.</td><td>El perro está en la sala.</td></tr><tr><td>Hay unos cuchillos.</td><td>Los cuchillos están en la cocina.</td></tr><tr><td>Hay unas flores.</td><td>Las flores están sobre la mesa.</td></tr></table>
+ <div class="tip">🧠 <b>Clue words:</b> <b>un, una, unos, unas</b> after the blank → <b>HAY</b>. <b>el, la, los, las</b> + noun BEFORE the blank → <b>ESTÁ</b> (one) or <b>ESTÁN</b> (several).</div>
+ <table class="t"><tr><th>❌ Incorrect</th><th>✅ Correct</th></tr><tr><td>En la cocina están una estufa.</td><td>En la cocina hay una estufa.</td></tr><tr><td>El sofá hay en la sala.</td><td>El sofá está en la sala.</td></tr><tr><td>Las sillas está en el comedor.</td><td>Las sillas están en el comedor.</td></tr><tr><td>En el baño hays dos espejos.</td><td>En el baño hay dos espejos.</td></tr></table>
+ <div class="row"><button class="btn" onclick="hayGame()">🎯 Play: Hay, Está o Están?</button><button class="btn" onclick="roomSent()">✍️ Describe the rooms (D1)</button></div></section>`;}
+let AD=null;
+function artDrill(){AD={list:shuffle(OBJ).slice(0,10),i:0,ok:0};artStep();}
+function artStep(){if(AD.i>=AD.list.length){best("art",Math.round(AD.ok/AD.list.length*100));return finish("el → un",AD.ok,AD.list.length,"artDrill()");}
+ const x=AD.list[AD.i],ans=indef(x[1]);let done=false;
+ $("#app").innerHTML=`<section class="panel">${hud(AD.i,AD.list.length,AD.ok,0)}<p class="q">${x[1]} ${x[0]} → Hay <span class="blank">?</span> ${x[0]}. <span class="muted">(${x[2]})</span></p>
+ <div class="three" style="grid-template-columns:repeat(4,1fr)">${["un","una","unos","unas"].map((o,k)=>`<button style="background:${["#2563eb","#db2777","#1d4ed8","#be185d"][k]}" data-o="${o}">${o}</button>`).join("")}</div><div id="fb"></div></section>`;
+ document.querySelectorAll(".three button").forEach(b=>b.onclick=()=>{if(done)return;done=true;const ok=b.dataset.o===ans;if(ok)AD.ok++;document.querySelectorAll(".three button").forEach(y=>y.style.opacity=y.dataset.o===ans?1:.3);$(".blank").textContent=ans;say(`Hay ${ans} ${x[0]}`);
+  $("#fb").innerHTML=`<div class="fb ${ok?"ok":"no"}"><b>${ok?R(PRAISE):"Answer:"}</b> ${x[1]} → ${ans}: Hay ${ans} ${x[0]}.</div>`;nextBtn(()=>{AD.i++;artStep();})();});}
+let HG=null;
+function hayGame(){HG={list:shuffle(HAYQ).slice(0,12),i:0,ok:0,combo:0};hayStep();}
+function hayStep(){if(HG.i>=HG.list.length){best("hay",Math.round(HG.ok/HG.list.length*100));return finish("Hay, Está o Están",HG.ok,HG.list.length,"hayGame()");}
+ const [s,ans]=HG.list[HG.i];let done=false;const [pre,post]=s.split("___");
+ $("#app").innerHTML=`<section class="panel">${hud(HG.i,HG.list.length,HG.ok,HG.combo)}<p class="q">${esc(pre)}<span class="blank">?</span>${esc(post)}</p>
+ <div class="three"><button style="background:#0e7490" data-o="hay">hay</button><button style="background:#6d28d9" data-o="está">está</button><button style="background:#c2410c" data-o="están">están</button></div><div id="fb"></div></section>`;
+ document.querySelectorAll(".three button").forEach(b=>b.onclick=()=>{if(done)return;done=true;const ok=b.dataset.o===ans;if(ok){HG.ok++;HG.combo++;}else HG.combo=0;document.querySelectorAll(".three button").forEach(y=>y.style.opacity=y.dataset.o===ans?1:.3);$(".blank").textContent=ans;const full=s.replace("___",ans);say(full);
+  const why=ans==="hay"?"It says something EXISTS (look for un/una/unos/unas).":ans==="está"?"It says WHERE one specific thing is.":"It says WHERE several specific things are.";
+  $("#fb").innerHTML=`<div class="fb ${ok?"ok":"no"}"><b>${ok?R(PRAISE):"Answer: "+ans}</b> ${why}</div>`;nextBtn(()=>{HG.i++;hayStep();})();});}
+const D1=[["la cocina",["cacerola","gabinetes"]],["el comedor",["tenedor","mantel"]],["la recámara",["lámpara","cómoda"]],["la sala",["sillón","alfombra"]],["el baño",["espejo","váter"]],["el garaje",["segadora","herramientas"]],["la cocina",["estufa","refrigerador"]],["el comedor",["silla","plato"]],["el baño",["ducha","lavamanos"]]];
+let RS=null;
+function roomSent(){RS={list:shuffle(D1).slice(0,6),i:0,ok:0};rsStep();}
+function rsStep(){if(RS.i>=RS.list.length){best("d1",Math.round(RS.ok/RS.list.length*100));return finish("Describe the rooms",RS.ok,RS.list.length,"roomSent()");}
+ const [room,objs]=RS.list[RS.i];const o=objs.map(w=>OBJ.find(x=>x[0]===w));
+ const ans=`En ${room} hay ${o.map(x=>indef(x[1])+" "+x[0]).join(" y ")}`;
+ $("#app").innerHTML=`<section class="panel">${hud(RS.i,RS.list.length,RS.ok,0)}<p class="q">${cap(room)}: ${o.map(x=>x[1]+" "+x[0]).join(" / ")}</p><p class="muted">Write: En + room + hay + un/una/unos/unas + object y …</p>
+ <input class="inp" id="in" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Sentence"><div class="row"><button class="btn" id="go">Check</button></div>${accBar()}<div id="fb"></div></section>`;$("#in").focus();
+ const alt=`En ${room} hay ${o.slice().reverse().map(x=>indef(x[1])+" "+x[0]).join(" y ")}`;
+ let lock=false;const go=()=>{if(lock||!$("#in").value.trim())return;lock=true;const g=grade($("#in").value,[ans,alt]);if(g==="ok")RS.ok++;$("#in").classList.add(g==="ok"?"ok":g==="accent"?"warn":"no");say(ans);
+  $("#fb").innerHTML=`<div class="fb ${g==="ok"?"ok":g==="accent"?"warn":"no"}"><b>${g==="ok"?R(PRAISE):g==="accent"?"Almost! Check accents:":"Answer:"}</b> ${esc(ans)}.</div>`;nextBtn(()=>{RS.i++;rsStep();})();};
+ $("#go").onclick=go;$("#in").onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();go();}};}
+
+// ================= F. PREPOSITIONS =================
+function sceneSVG(pos){ // box = the sofa; cat emoji placed by preposition
+ const box=`<rect x="160" y="120" width="120" height="70" rx="12" fill="#a78bfa"/><rect x="150" y="105" width="140" height="22" rx="10" fill="#8b5cf6"/><text x="220" y="165" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">el sofá</text>`;
+ const floor=`<line x1="20" y1="192" x2="420" y2="192" stroke="#d6cfe8" stroke-width="3"/>`;
+ const cat=(x,y,s,op)=>`<text x="${x}" y="${y}" font-size="${s||46}" text-anchor="middle" ${op?`opacity="${op}"`:""}>🐱</text>`;
+ const P={"sobre":floor+box+cat(220,104),"encima de":floor+box+cat(220,58),"abajo de":`<line x1="20" y1="232" x2="420" y2="232" stroke="#d6cfe8" stroke-width="3"/><rect x="160" y="120" width="120" height="50" rx="12" fill="#a78bfa"/><rect x="150" y="105" width="140" height="22" rx="10" fill="#8b5cf6"/><rect x="165" y="170" width="10" height="62" fill="#8b5cf6"/><rect x="265" y="170" width="10" height="62" fill="#8b5cf6"/><text x="220" y="150" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">el sofá</text>`+cat(220,224,40),
+  "a la izquierda de":floor+box+cat(110,188),"a la derecha de":floor+box+cat(330,188),
+  "dentro de":`${floor}<rect x="160" y="100" width="120" height="90" rx="8" fill="#f4a261"/><text x="220" y="215" text-anchor="middle" font-size="15" font-weight="700" fill="#6f655b">la caja</text>${cat(220,150,40)}<rect x="160" y="150" width="120" height="40" fill="#e76f51"/>`,
+  "enfrente de":floor+box+cat(220,228,64),"atrás de":floor+cat(285,172,52,.9)+box+`<text x="220" y="240" text-anchor="middle" font-size="13" fill="#6f655b">(peeking out from behind)</text>`,
+  "entre":`${floor}<rect x="80" y="120" width="90" height="70" rx="10" fill="#a78bfa"/><text x="125" y="162" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">el sofá</text><rect x="270" y="120" width="90" height="70" rx="10" fill="#60a5fa"/><text x="315" y="162" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">el sillón</text>${cat(220,188)}`,
+  "en el medio de":`<ellipse cx="220" cy="170" rx="180" ry="45" fill="#f9c74f"/><text x="370" y="225" text-anchor="end" font-size="15" font-weight="700" fill="#6f655b">la alfombra</text>${cat(220,185)}`};
+ return `<svg class="scene" viewBox="0 0 440 250" role="img" aria-label="A cat and furniture">${P[pos]}</svg>`;}
+function prepHome(){
+ $("#app").innerHTML=`<section class="panel"><h2>F · Las preposiciones</h2><table class="t"><tr><th>Español</th><th>English</th></tr>${PREP.map(p=>`<tr><td><b>${p[0]}</b>${p[2].length?` <span class="muted">(or ${p[2].join(", ")})</span>`:""} ${sb(p[0])}</td><td>${p[1]}</td></tr>`).join("")}</table></section>
+ <section class="panel"><h2>de + el = <span style="color:var(--c)">del</span></h2><table class="t"><tr><th>❌ Incorrect</th><th>✅ Correct</th></tr><tr><td>al lado de el sofá</td><td>al lado <b>del</b> sofá</td></tr><tr><td>dentro de el ropero</td><td>dentro <b>del</b> ropero</td></tr></table>
+ <div class="tip">🧠 <b>Only with “el”!</b> de la cama · de los libros · de las ventanas (no change). And <b>sobre, entre, en</b> never take “de”: sobre la mesa, entre las ventanas, en la cocina.</div>
+ <div class="row"><button class="btn" onclick="sceneGame()">🐱 Where's the cat?</button><button class="btn" onclick="delGame()">🧩 del or de la?</button><button class="btn" onclick="pfill()">✍️ Fill in the preposition (F1)</button></div></section>`;}
+let SC=null;
+function sceneGame(){SC={list:shuffle(SCENES),i:0,ok:0};sceneStep();}
+function sceneStep(){if(SC.i>=SC.list.length){best("prep",Math.round(SC.ok/SC.list.length*100));return finish("Where's the cat?",SC.ok,SC.list.length,"sceneGame()");}
+ const [ans,en,excl]=SC.list[SC.i];const pool=PREP.map(p=>p[0]).filter(p=>p!==ans&&!excl.includes(p)&&p!=="en");const opts=shuffle([ans,...shuffle(pool).slice(0,3)]);
+ const obj=ans==="dentro de"?"la caja":ans==="en el medio de"?"la alfombra":ans==="entre"?"el sofá y el sillón":"el sofá";
+ const full=`El gato está ${ans} ${obj}`.replace("de el ","del ");
+ $("#app").innerHTML=`<section class="panel">${hud(SC.i,SC.list.length,SC.ok,0)}<p class="q">¿Dónde está el gato?</p>${sceneSVG(ans)}
+ <div class="opts" id="o">${opts.map((o,k)=>`<button class="opt" data-o="${o}"><span class="k">${"ABCD"[k]}</span>El gato está ${o} …</button>`).join("")}</div><div id="fb"></div></section>`;
+ $("#o").onclick=e=>{const b=e.target.closest(".opt");if(!b||b.disabled)return;const ok=b.dataset.o===ans;if(ok)SC.ok++;document.querySelectorAll(".opt").forEach(y=>{y.disabled=true;if(y.dataset.o===ans)y.classList.add("ok");});if(!ok)b.classList.add("no");say(full);
+  $("#fb").innerHTML=`<div class="fb ${ok?"ok":"no"}"><b>${ok?R(PRAISE):"Answer:"}</b> ${esc(full)}. (${en})</div>`;nextBtn(()=>{SC.i++;sceneStep();})();};}
+let DG=null;
+function delGame(){DG={list:shuffle(DELQ).slice(0,10),i:0,ok:0};delStep();}
+function delStep(){if(DG.i>=DG.list.length){best("del",Math.round(DG.ok/DG.list.length*100));return finish("del or de la?",DG.ok,DG.list.length,"delGame()");}
+ const [pre,noun,ans]=DG.list[DG.i];let done=false;
+ $("#app").innerHTML=`<section class="panel">${hud(DG.i,DG.list.length,DG.ok,0)}<p class="q">La lámpara está ${pre} <span class="blank">?</span> ${noun}.</p>
+ <div class="three" style="grid-template-columns:repeat(4,1fr)">${["del","de la","de los","de las"].map((o,k)=>`<button style="background:${["#6d28d9","#db2777","#2563eb","#be185d"][k]}" data-o="${o}">${o}</button>`).join("")}</div><div id="fb"></div></section>`;
+ document.querySelectorAll(".three button").forEach(b=>b.onclick=()=>{if(done)return;done=true;const ok=b.dataset.o===ans;if(ok)DG.ok++;document.querySelectorAll(".three button").forEach(y=>y.style.opacity=y.dataset.o===ans?1:.3);$(".blank").textContent=ans;
+  const art=ans==="del"?"el":ans.slice(3);$("#fb").innerHTML=`<div class="fb ${ok?"ok":"no"}"><b>${ok?R(PRAISE):"Answer: "+ans}</b> It's <b>${art} ${noun}</b>${ans==="del"?", so de + el = del.":", so there's no contraction."}</div>`;nextBtn(()=>{DG.i++;delStep();})();});}
+let PF=null;
+function pfill(){PF={list:shuffle(PFILL).slice(0,10),i:0,ok:0};pfStep();}
+function pfStep(){if(PF.i>=PF.list.length){best("pfill",Math.round(PF.ok/PF.list.length*100));return finish("Fill in the preposition",PF.ok,PF.list.length,"pfill()");}
+ const [s,en,ans]=PF.list[PF.i];const [pre,post]=s.split("___");
+ $("#app").innerHTML=`<section class="panel">${hud(PF.i,PF.list.length,PF.ok,0)}<p class="q">${esc(pre)}<span class="blank">?</span>${esc(post)} <span class="muted">(${en})</span></p><p class="muted">Make the contraction (del) if you need to.</p>
+ <div class="row"><input class="inp" id="in" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Preposition"><button class="btn" id="go">Check</button></div>${accBar()}<div id="fb"></div></section>`;$("#in").focus();
+ let lock=false;const go=()=>{if(lock||!$("#in").value.trim())return;lock=true;const g=grade($("#in").value,ans);if(g==="ok")PF.ok++;$("#in").classList.add(g==="ok"?"ok":g==="accent"?"warn":"no");const full=s.replace("___",ans[0]);say(full);
+  const t=clean($("#in").value);const hint=t.endsWith(" de el")||t.includes("de el")?" Remember: de + el = del!":"";
+  $("#fb").innerHTML=`<div class="fb ${g==="ok"?"ok":g==="accent"?"warn":"no"}"><b>${g==="ok"?R(PRAISE):"Answer:"}</b> ${esc(full)}${hint}</div>`;nextBtn(()=>{PF.i++;pfStep();})();};
+ $("#go").onclick=go;$("#in").onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();go();}};}
+
+// ================= G. ¿DÓNDE? =================
+const isPl=np=>/^(los|las) /.test(np);
+function dq(np){return `¿Dónde ${isPl(np)?"están":"está"} ${np}?`;}
+function da(np,place){return `${cap(np)} ${isPl(np)?"están":"está"} ${place}.`;}
+function dondeHome(){
+ $("#app").innerHTML=`<section class="panel"><h2>G · ¿Dónde está? / ¿Dónde están?</h2>
+ <table class="t"><tr><th>Question</th><th>Answer</th></tr><tr><td>¿Dónde <b>está</b> la ducha?</td><td>La ducha <b>está</b> en el baño.</td></tr><tr><td>¿Dónde <b>están</b> las sillas?</td><td>Las sillas <b>están</b> en el comedor.</td></tr></table>
+ <p><b>Question:</b> ¿Dónde + está/están + el/la/los/las + noun?<br><b>Answer:</b> Subject + está/están + location. (You can also just say <i>Está en la sala.</i>)</p>
+ <div class="tip">🧠 Don't forget: the accent on <b>Dónde</b>, both question marks <b>¿ ?</b>, and <b>está</b> for one thing, <b>están</b> for more than one.</div>
+ <div class="row"><button class="btn" onclick="buildGame()">🧱 Build it with tiles</button><button class="btn" onclick="writeDonde()">✍️ Write question + answer</button></div></section>`;}
+let BG=null;
+function buildGame(){BG={list:shuffle(DONDE).slice(0,8),i:0,ok:0,phase:0};buildStep();}
+function buildStep(){if(BG.i>=BG.list.length){best("donde",Math.round(BG.ok/(BG.list.length*2)*100));return finish("Build it",BG.ok,BG.list.length*2,"buildGame()");}
+ const [en,np,place]=BG.list[BG.i];const target=BG.phase===0?dq(np):da(np,place);
+ const words=target.replace(/[¿?.]/g," ").split(" ").filter(Boolean);
+ const extra=BG.phase===0?[isPl(np)?"está":"están","Qué"]:[isPl(np)?"está":"están",place.includes("del ")?"de el":"hay"];
+ const tiles=shuffle([...words,...extra]);let built=[];
+ $("#app").innerHTML=`<section class="panel">${hud(BG.i,BG.list.length,BG.ok,0)}<p class="q">${esc(en)}</p><p><span class="pill">${BG.phase===0?"Step 1: the QUESTION":"Step 2: the ANSWER"}</span>${BG.phase===1?` <span class="muted">${esc(dq(np))}</span>`:""}</p>
+ <div class="built" id="bt"></div><div class="tiles" id="tl">${tiles.map((w,k)=>`<button class="tile" data-k="${k}">${esc(cap(w)===w&&k?w:w)}</button>`).join("")}</div>
+ <div class="row"><button class="btn ghost" id="undo">↩ Undo</button><button class="btn" id="go">Check</button></div><div id="fb"></div></section>`;
+ const draw=()=>{$("#bt").innerHTML=(BG.phase===0?"¿":"")+built.map(k=>esc(tiles[k])).join(" ")+(built.length&&BG.phase===0?"?":built.length?".":"");};
+ document.querySelectorAll(".tile").forEach(b=>b.onclick=()=>{built.push(+b.dataset.k);b.disabled=true;draw();});
+ $("#undo").onclick=()=>{const k=built.pop();if(k!=null)document.querySelector(`.tile[data-k="${k}"]`).disabled=false;draw();};
+ let lock=false;$("#go").onclick=()=>{if(lock)return;lock=true;const made=(BG.phase===0?"¿":"")+built.map(k=>tiles[k]).join(" ")+(BG.phase===0?"?":".");const ok=clean(made)===clean(target);if(ok)BG.ok++;$("#bt").classList.add(ok?"ok":"no");say(target);
+  $("#fb").innerHTML=`<div class="fb ${ok?"ok":"no"}"><b>${ok?R(PRAISE):"Answer:"}</b> ${esc(target)}</div>`;nextBtn(()=>{if(BG.phase===0)BG.phase=1;else{BG.phase=0;BG.i++;}buildStep();})();};}
+let WD=null;
+function writeDonde(){WD={list:shuffle(DONDE).slice(0,6),i:0,ok:0};wdStep();}
+function wdStep(){if(WD.i>=WD.list.length){best("dondew",Math.round(WD.ok/(WD.list.length*2)*100));return finish("Question + answer",WD.ok,WD.list.length*2,"writeDonde()");}
+ const [en,np,place]=WD.list[WD.i];const q=dq(np),a=da(np,place),a2=`${isPl(np)?"Están":"Está"} ${place}.`;
+ $("#app").innerHTML=`<section class="panel">${hud(WD.i,WD.list.length,WD.ok,0)}<p class="q">${esc(en)}</p>
+ <label>Pregunta<br><input class="inp" id="q" autocomplete="off" autocapitalize="off" spellcheck="false"></label><label>Respuesta<br><input class="inp" id="a" autocomplete="off" autocapitalize="off" spellcheck="false"></label>
+ <div class="row"><button class="btn" id="go">Check</button></div>${accBar()}<div id="fb"></div></section>`;$("#q").focus();
+ let lock=false;const go=()=>{if(lock)return;lock=true;const g1=grade($("#q").value,[q]),g2=grade($("#a").value,[a,a2]);WD.ok+=(g1==="ok")+(g2==="ok");
+  $("#q").classList.add(g1==="ok"?"ok":g1==="accent"?"warn":"no");$("#a").classList.add(g2==="ok"?"ok":g2==="accent"?"warn":"no");say(q+" "+a);
+  $("#fb").innerHTML=`<div class="fb ${g1==="ok"&&g2==="ok"?"ok":"no"}"><b>${g1==="ok"&&g2==="ok"?R(PRAISE):"Answer:"}</b><br>${esc(q)}<br>${esc(a)} <span class="muted">(or: ${esc(a2)})</span>${g1==="accent"||g2==="accent"?"<br>⚠️ Check the accents (Dónde, está, están).":""}</div>`;nextBtn(()=>{WD.i++;wdStep();})();};
+ $("#go").onclick=go;$("#a").onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();go();}};}
+
+// ================= PRACTICE TEST =================
+let T=null;
+function testStart(){
+ const m=shuffle(OBJ).slice(0,8),defs=shuffle(m.map((x,i)=>[x,i]));const L="ABCDEFGH";
+ const es=shuffle(SUBJ).slice(0,6).map(s=>[s,R(PLACES)]);
+ const fe=Array.from({length:4},()=>{const p=R(PEOPLE),a=R(ADJ);return [p,a];});
+ const tr=Array.from({length:3},makeTrans);
+ const hy=shuffle(HAYQ).slice(0,6);const pf=shuffle(PFILL).slice(0,5);const dn=shuffle(DONDE).slice(0,3);
+ T={m,defs,es,fe,tr,hy,pf,dn};
+ $("#app").innerHTML=`<section class="panel"><h2>📝 Practice Test</h2><div class="calm">Take your time. Answer everything, then press <b>Grade my test</b> at the bottom. Accents count!</div>${accBar()}</section>
+ <section class="panel"><h3>A · Matching</h3>${defs.map(([x],k)=>`<div><b>${L[k]}.</b> the ${x[2]}</div>`).join("")}<div class="grid">${m.map((x,i)=>`<label class="row"><select class="inp" style="max-width:80px" data-i="${i}"><option value="">–</option>${defs.map((_,k)=>`<option value="${k}">${L[k]}</option>`).join("")}</select><b>${x[1]} ${x[0]}</b></label>`).join("")}</div></section>
+ <section class="panel"><h3>B · Complete with ESTAR</h3>${es.map(([s,pl],i)=>`<div class="row">${s[0]} <input class="inp sm tb" data-i="${i}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="estar"> ${pl}.</div>`).join("")}</section>
+ <section class="panel"><h3>C · ESTAR + the correct form of the adjective</h3>${fe.map(([p,a],i)=>`<div class="row">${p[0]} <input class="inp sm tc" data-i="${i}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="estar + adjective" style="max-width:260px"> <span class="muted">(${a[0]})</span></div>`).join("")}
+ <h3>Translate into Spanish</h3>${tr.map((t,i)=>`<div>${i+1}. ${esc(t.en)}<br><input class="inp tt" data-i="${i}" autocomplete="off" autocapitalize="off" spellcheck="false"></div>`).join("")}</section>
+ <section class="panel"><h3>E · HAY, ESTÁ or ESTÁN</h3>${hy.map(([s],i)=>{const [a,b]=s.split("___");return `<div class="row">${esc(a)}<select class="inp th" style="max-width:120px" data-i="${i}"><option value="">–</option><option>hay</option><option>está</option><option>están</option></select>${esc(b)}</div>`;}).join("")}</section>
+ <section class="panel"><h3>F · Write the preposition (make contractions)</h3>${pf.map(([s,en],i)=>{const [a,b]=s.split("___");return `<div class="row">${esc(a)}<input class="inp tp" data-i="${i}" style="max-width:220px" autocomplete="off" autocapitalize="off" spellcheck="false">${esc(b)} <span class="muted">(${en})</span></div>`;}).join("")}</section>
+ <section class="panel"><h3>G · Write the question and the answer</h3>${dn.map(([en],i)=>`<div><b>${i+1}. ${esc(en)}</b><br>Pregunta: <input class="inp tq" data-i="${i}" autocomplete="off" autocapitalize="off" spellcheck="false"><br>Respuesta: <input class="inp ta" data-i="${i}" autocomplete="off" autocapitalize="off" spellcheck="false"></div>`).join("")}</section>
+ <div class="row"><button class="btn" id="gr">Grade my test</button></div><div id="res"></div>`;
+ $("#gr").onclick=gradeTest;}
+function mark(el,g,ans){el.classList.add(g==="ok"?"ok":g==="accent"?"warn":"no");if(g!=="ok"){const d=document.createElement("div");d.className="muted";d.style.fontSize="14px";d.textContent="✔ "+ans;el.after(d);}return g==="ok"?1:0;}
+function gradeTest(){let sc=0,n=0;
+ document.querySelectorAll("select[data-i]:not(.th)").forEach(s=>{n++;const i=+s.dataset.i,ok=s.value!==""&&T.defs[+s.value][1]===i;sc+=ok;s.classList.add(ok?"ok":"no");});
+ document.querySelectorAll(".tb").forEach(el=>{n++;const [s]=T.es[+el.dataset.i];sc+=mark(el,grade(el.value,[EST[s[1]]]),EST[s[1]]);});
+ document.querySelectorAll(".tc").forEach(el=>{n++;const [p,a]=T.fe[+el.dataset.i];const ans=EST[p[3]]+" "+adjForm(a[0],p[1],p[2]);sc+=mark(el,grade(el.value,[ans]),ans);});
+ document.querySelectorAll(".tt").forEach(el=>{n++;const t=T.tr[+el.dataset.i];sc+=mark(el,grade(el.value,[t.es]),t.es);});
+ document.querySelectorAll(".th").forEach(el=>{n++;const a=T.hy[+el.dataset.i][1];const ok=el.value===a;sc+=ok;el.classList.add(ok?"ok":"no");if(!ok){const d=document.createElement("span");d.className="muted";d.textContent=" ✔ "+a;el.after(d);}});
+ document.querySelectorAll(".tp").forEach(el=>{n++;const a=T.pf[+el.dataset.i][2];sc+=mark(el,grade(el.value,a),a.join(" / "));});
+ document.querySelectorAll(".tq").forEach(el=>{n++;const [,np]=T.dn[+el.dataset.i];sc+=mark(el,grade(el.value,[dq(np)]),dq(np));});
+ document.querySelectorAll(".ta").forEach(el=>{n++;const [,np,pl]=T.dn[+el.dataset.i];const a=da(np,pl),a2=`${isPl(np)?"Están":"Está"} ${pl}.`;sc+=mark(el,grade(el.value,[a,a2]),a);});
+ const p=Math.round(sc/n*100);best("test",p);$("#gr").disabled=true;if(p===100)confetti(80);
+ $("#res").innerHTML=`<section class="panel" style="text-align:center;justify-items:center"><h2>Your score</h2><div class="score">${sc} / ${n}</div><p style="font-size:20px"><b>${p}%</b>. ${p>=90?"🌟 ¡Excelente! You're ready.":"Look at the corrections above (✔), then go back to that section."}</p><p class="muted">Yellow boxes = right word, but check the accent.</p><button class="btn" onclick="nav('test')">New practice test</button></section>`;
+ $("#res").scrollIntoView({behavior:"smooth"});}
+
+nav("home");
+</script></body></html>
