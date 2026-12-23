@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Science Midterm Study Guide 🔬 (Ch 1, 2, 5, 6)</title>
+<style>
+:root{--bg:#f4f6f9;--paper:#fff;--ink:#1f2433;--muted:#5f6678;--line:#dfe4ee;--c:#1d4ed8;--c-soft:#e0e9ff;--good:#15803d;--good-soft:#e1f5e7;--bad:#c02637;--bad-soft:#fde4e7;--gold:#e3a008;
+--c1:#2563eb;--c2:#7c3aed;--c5:#ea580c;--c6:#0f766e}
+*{box-sizing:border-box}body{margin:0;font-family:"Avenir Next",ui-rounded,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+header.top{background:linear-gradient(115deg,#1d4ed8,#7c3aed 50%,#ea580c 80%,#0f766e);color:#fff;padding:18px 16px 24px}header.top .in{max-width:940px;margin:0 auto}header a{color:#fff;text-decoration:none;font-weight:700;opacity:.9}
+h1{font-size:clamp(26px,5vw,40px);margin:6px 0 2px;line-height:1.1}h2{font-size:23px;margin:0 0 4px}h3{margin:8px 0 2px}
+.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}.tabs .in{max-width:940px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;padding:8px 12px}
+.tab{flex:none;border:1px solid var(--line);background:#fff;border-radius:99px;padding:8px 13px;font:700 15px inherit;font-family:inherit;color:var(--ink);cursor:pointer}.tab[aria-current="true"]{background:var(--c);color:#fff;border-color:var(--c)}
+main{max-width:940px;margin:0 auto;padding:18px 14px 70px;display:grid;gap:16px}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:clamp(12px,3vw,22px);display:grid;gap:12px}
+.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.mode{border:0;border-radius:16px;padding:15px;text-align:left;cursor:pointer;font:inherit;color:#fff;display:grid;gap:3px;box-shadow:0 5px 0 rgba(0,0,0,.18)}.mode .t{font-weight:800;font-size:18px}.mode .s{font-size:14px;opacity:.95}
+.btn{border:0;border-radius:12px;padding:11px 16px;font:800 16px inherit;font-family:inherit;cursor:pointer;background:var(--c);color:#fff}.btn.ghost{background:var(--c-soft);color:var(--c)}.btn.red{background:var(--bad)}.btn.green{background:var(--good)}.btn:disabled{opacity:.5}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.calm{background:#e8f6ef;border:1px solid #c5e6d3;border-radius:14px;padding:12px 14px}.tip{background:#fff6dd;border:1px dashed #e6be55;border-radius:14px;padding:12px 14px}.fix{background:#fdecef;border:1px solid #f5c2cb;border-radius:12px;padding:8px 12px;font-size:14px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}.chip{border:2px solid var(--line);background:#fff;border-radius:99px;padding:6px 12px;font:800 14px inherit;font-family:inherit;cursor:pointer;color:var(--ink)}.chip.on{color:#fff}
+.lesson{border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:grid;gap:8px}
+.eq{border-left:4px solid var(--c);padding:6px 10px;background:#f7f9fc;border-radius:0 10px 10px 0}.eq b{display:block}
+.vocab{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px}.vc{border:1px solid var(--line);border-radius:12px;padding:8px 10px;background:#fff}.vc b{color:var(--c)}
+.flash{min-height:230px;border-radius:20px;border:2px solid var(--line);display:grid;place-items:center;text-align:center;padding:22px;cursor:pointer;background:#fff;font-size:22px;font-weight:700;user-select:none}.flash.back{background:var(--c-soft);font-size:19px;font-weight:600}
+.q{font-size:20px;font-weight:700;margin:0}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px}.opt{border:2px solid var(--line);background:#fff;border-radius:12px;padding:12px;font:600 16px inherit;font-family:inherit;cursor:pointer;color:var(--ink);text-align:left}.opt.ok{border-color:var(--good);background:var(--good-soft)}.opt.no{border-color:var(--bad);background:var(--bad-soft)}.opt.sel{border-color:var(--c);background:var(--c-soft)}.opt.gone{visibility:hidden}
+input.ans,textarea.ans{font:600 18px inherit;font-family:inherit;padding:10px 12px;border:2px solid var(--line);border-radius:12px;width:100%;max-width:560px}textarea.ans{max-width:100%;min-height:120px;font-size:17px}input.ans:focus,textarea.ans:focus{border-color:var(--c);outline:none}
+.fb{border-radius:12px;padding:10px 14px}.fb.ok{background:var(--good-soft);color:#14532d}.fb.no{background:var(--bad-soft);color:#86182a}.fb.warn{background:#fff3d6;color:#6b4e00}
+.hud{display:flex;justify-content:space-between;font-weight:800;color:var(--muted)}.bar{height:10px;border-radius:99px;background:#e5e9f1;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#1d4ed8,#7c3aed)}
+.score{font-size:50px;font-weight:900;color:var(--c)}
+.keys{display:flex;flex-wrap:wrap;gap:6px}.key{padding:3px 10px;border-radius:99px;font-size:13px;font-weight:700;background:#eef1f6}.key.hit{background:var(--good-soft);color:var(--good)}.key.miss{background:var(--bad-soft);color:var(--bad)}
+.steps{background:#f7f9fc;border-radius:12px;padding:10px 14px;font-family:ui-monospace,Menlo,monospace;font-size:15px;white-space:pre-wrap}
+.formula{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px}.formula div{border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}.formula b{display:block;font-size:20px;color:var(--c)}
+.chart{display:flex;align-items:flex-end;gap:6px;height:150px;border-bottom:2px solid var(--line);padding-top:10px;overflow-x:auto}.chart .b{flex:none;width:34px;display:grid;justify-items:center;gap:2px;font-size:11px;font-weight:700;color:var(--muted)}.chart .b i{display:block;width:100%;border-radius:6px 6px 0 0}
+table.t{width:100%;border-collapse:collapse}table.t td,table.t th{border-bottom:1px solid var(--line);padding:7px 8px;vertical-align:top;text-align:left}
+.plan{display:grid;gap:6px}.plan label{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:12px;padding:8px 12px;background:#fff;cursor:pointer}.plan input{width:20px;height:20px;margin-top:2px}
+.breath{width:150px;height:150px;border-radius:50%;background:radial-gradient(circle,#a7f3d0,#0f766e);margin:10px auto;transition:transform 4s ease-in-out}.breath.big{transform:scale(1.35)}
+.speak{border:0;background:#e0e9ff;color:#1d4ed8;border-radius:99px;padding:3px 10px;cursor:pointer;font-weight:700}
+select.m{font:600 16px inherit;font-family:inherit;padding:8px;border-radius:10px;border:2px solid var(--line);max-width:100%}
+.confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:9}.confetti i{position:absolute;top:-20px;width:10px;height:14px;border-radius:2px;animation:fall 1.6s linear forwards}@keyframes fall{to{transform:translateY(105vh) rotate(720deg)}}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media print{.tabs,header a,.noprint{display:none}.panel{break-inside:avoid}}
+</style></head><body>
+<header class="top"><div class="in"><a href="./">← Study Central</a><h1>Science Midterm 🔬</h1><div>Thursday, January 21 · Chapters 1, 2, 5 and 6 (Lessons 1–2) · 100 points</div></div></header>
+<nav class="tabs"><div class="in" id="tabs"></div></nav>
+<main id="app"></main><div class="confetti" id="conf"></div>
+<script>
+// ================= CONTENT =================
+// eq: [question, model answer, keyword groups (any word in a group counts)]
+const CH=[
+{n:1,title:"Describing Motion",color:"#2563eb",pages:"pp. 6–39 · Review pp. 38–39",lessons:[
+ {t:"Lesson 1 · Position and Motion",eq:[
+  ["How does the description of an object's position depend on a reference point?","An object's position is its distance and direction from a reference point. If you change the reference point, the description of the position changes too.",[["reference point"],["distance"],["direction"]]],
+  ["How can you describe the position of an object in two dimensions?","Choose a reference point and two reference directions (like north and east). Then state the distance along each reference direction.",[["reference point"],["two"],["direction"]]],
+  ["What is the difference between distance and displacement?","Distance is the total length of the path an object travels. Displacement is the difference between its initial (starting) position and its final position, and it includes direction.",[["length","path"],["initial","starting","start"],["final","end"]]]],
+  v:[["reference point","The starting point you use to describe the motion or the position of an object."],["position","An object's distance and direction from a reference point."],["motion","The process of changing position."],["distance","The total length of the path an object travels."],["displacement","The difference between the initial (starting) position and the final position of an object that has moved."]]},
+ {t:"Lesson 2 · Speed and Velocity",eq:[
+  ["What is speed?","Speed is the distance an object moves per unit of time (speed = distance ÷ time).",[["distance"],["time"]]],
+  ["How can you use a distance-time graph to calculate average speed?","Divide the total distance the object travels by the total time it takes. On a distance-time graph, a steeper line means a faster speed and a flat line means the object is stopped.",[["divide","divided","dividing"],["distance"],["time"]]],
+  ["What are ways velocity can change?","Velocity changes when the speed changes, the direction changes, or both the speed and direction change.",[["speed"],["direction"],["both"]]]],
+  v:[["speed","The distance an object travels per unit of time."],["constant speed","Rate of change of position in which the same distance is traveled each second."],["instantaneous speed","Speed at a specific instant in time."],["average speed","Total distance traveled divided by the total time."],["velocity","The speed and direction of a moving object."]]},
+ {t:"Lesson 3 · Acceleration",eq:[
+  ["What are three ways an object can accelerate?","An object accelerates when it speeds up, slows down, or changes direction.",[["speed","speeding"],["slow","slowing"],["direction"]]],
+  ["What does a speed-time graph indicate about an object's motion?","A speed-time graph shows how speed changes over time. A line going up means speeding up, a flat line means constant speed (no acceleration), and a line going down means slowing down.",[["speed"],["time"],["accelerat","speeding up","slowing"]]]],
+  v:[["acceleration","A measure of the change in velocity during a period of time."]]}]},
+{n:2,title:"The Laws of Motion",color:"#7c3aed",pages:"pp. 42–81 · Review pp. 80–81",lessons:[
+ {t:"Lesson 1 · Gravity and Friction",eq:[
+  ["What are some contact forces and some non-contact forces?","Contact forces happen when objects touch, like friction or a push from your hand. Non-contact forces act from a distance without touching, like gravity, magnetic force and electric force.",[["touch","contact"],["friction","push","pull"],["gravity","magnet"]]],
+  ["What is the law of universal gravitation?","All objects are attracted to each other by a gravitational force. The strength depends on the masses of the objects (more mass = stronger) and the distance between them (farther apart = weaker).",[["all objects","every"],["mass"],["distance"]]],
+  ["How does friction affect the motion of two objects sliding past each other?","Friction acts in the direction opposite to the motion, so it slows down or stops objects sliding past each other. Rougher surfaces make more friction.",[["opposite"],["slow","stop"],["rough","surface"]]]],
+  v:[["force","A push or a pull on an object."],["contact force","A push or a pull on one object by another object that is touching it."],["noncontact force","A force that one object applies to another object without touching it."],["gravity","An attractive force that exists between all objects that have mass."],["mass","The amount of matter in an object."],["weight","The gravitational force exerted on an object."],["friction","A contact force that resists the sliding motion of two surfaces that are touching."]],
+  fix:"Your sheet listed “your hands” as a contact force. A push from your hand is the force, and friction is another good example. For friction, use the full textbook definition above."},
+ {t:"Lesson 2 · Newton's First Law",eq:[
+  ["What is Newton's first law of motion?","An object at rest stays at rest, and an object in motion stays in motion at a constant velocity, unless an unbalanced force acts on it.",[["rest"],["motion","moving"],["unbalanced"]]],
+  ["How is motion related to balanced and unbalanced forces?","Balanced forces (net force of zero) do not change an object's motion. Unbalanced forces (net force not zero) always change an object's motion.",[["balanced"],["unbalanced"],["net force","zero","change"]]],
+  ["What effect does inertia have on the motion of an object?","Inertia is the tendency of an object to resist a change in its motion. A still object stays still and a moving object keeps moving, unless a force acts on it. More mass means more inertia.",[["resist"],["change"],["motion","velocity"]]]],
+  v:[["net force","The combination of all the forces acting on an object."],["balanced forces","Forces acting on an object that combine and form a net force of zero."],["unbalanced forces","Forces acting on an object that combine and form a net force that is not zero."],["Newton's first law of motion","An object at rest stays at rest and an object in motion stays in motion at constant velocity unless acted on by an unbalanced force."],["inertia","The tendency of an object to resist a change in its motion."]]},
+ {t:"Lesson 3 · Newton's Second Law",eq:[
+  ["What is Newton's second law of motion?","The acceleration of an object equals the net force on it divided by its mass (a = F ÷ m). More force means more acceleration, and more mass means less acceleration.",[["acceleration"],["force"],["mass"]]]],
+  v:[["Newton's second law of motion","The acceleration of an object equals the net force exerted on the object divided by the object's mass (a = F ÷ m)."]]},
+ {t:"Lesson 4 · Newton's Third Law",eq:[
+  ["What is Newton's third law of motion?","When one object exerts a force on a second object, the second object exerts a force of the same size in the opposite direction on the first object. (For every action there is an equal and opposite reaction.)",[["equal","same size"],["opposite"],["force","reaction"]]],
+  ["Why don't the forces in a force pair cancel each other?","The forces in a force pair act on two different objects, so they cannot cancel. Forces only cancel when they act on the same object.",[["different"],["object"],["cancel"]]],
+  ["What is the law of conservation of momentum?","The total momentum of a group of objects stays the same unless outside forces act on the objects. In a collision, momentum is transferred from one object to another, but the total stays the same.",[["total"],["same","constant"],["outside","external"]]]],
+  v:[["Newton's third law of motion","When one object exerts a force on a second object, the second object exerts a force of the same size in the opposite direction on the first object."],["force pair","The forces two objects apply to each other."],["momentum","A measure of how hard it is to stop a moving object; mass × velocity."],["law of conservation of momentum","The total momentum of a group of objects stays the same unless outside forces act on the objects."]],
+  fix:"Newton's third law was blank on your sheet, so it's filled in here."}]},
+{n:5,title:"Thermal Energy",color:"#ea580c",pages:"Review pp. 192–193",lessons:[
+ {t:"Lesson 1 · Thermal Energy, Temperature and Heat",eq:[
+  ["How are temperature and kinetic energy related?","Temperature is a measure of the average kinetic energy of the particles in a material. When particles move faster, kinetic energy and temperature go up.",[["average"],["kinetic"],["particles"]]],
+  ["How do heat and thermal energy differ?","Thermal energy is the total kinetic and potential energy of the particles in an object. Heat is the movement of thermal energy from a warmer object to a cooler object.",[["sum","total","kinetic"],["movement","transfer","moves"],["warm","hot","high"]]]],
+  v:[["thermal energy","The sum of the kinetic energy and potential energy of the particles that make up an object."],["temperature","The measure of the average kinetic energy of the particles in a material."],["heat","The movement of thermal energy from a region of higher temperature to a region of lower temperature."],["kinetic energy","Energy due to motion."]]},
+ {t:"Lesson 2 · Thermal Energy Transfers",eq:[
+  ["In what ways can thermal energy be transferred?","Thermal energy can be transferred by conduction (particles colliding), convection (a fluid moving) and radiation (electromagnetic waves).",[["conduction"],["convection"],["radiation"]]],
+  ["What happens if an object has low specific heat?","An object with a low specific heat heats up and cools down quickly, because it takes only a little thermal energy to change its temperature.",[["quick","fast"],["little","less","small"],["temperature"]]],
+  ["What happens to a material as it is heated?","When a material is heated, its particles gain thermal energy, move faster and spread farther apart. This makes the material expand (thermal expansion).",[["faster"],["apart","spread"],["expan"]]]],
+  v:[["radiation","The transfer of energy by electromagnetic waves."],["conduction","The transfer of thermal energy due to collisions between particles."],["convection","The transfer of thermal energy by the movement of particles from one part of a material to another."],["convection current","The movement of fluids in a cycle because of convection."],["thermal conductor","A material through which thermal energy flows quickly."],["thermal insulator","A material through which thermal energy flows slowly."],["specific heat","The amount of thermal energy it takes to increase the temperature of 1 kg of a material by 1°C."],["thermal expansion","An increase in a material's volume when its temperature increases."],["thermal contraction","A decrease in a material's volume when its temperature decreases."]]},
+ {t:"Lesson 3 · Using Thermal Energy",eq:[
+  ["How does a thermostat work?","A thermostat has a bimetallic coil made of two metals that expand and contract at different rates. As the temperature changes, the coil curls or uncurls, which turns the heater or air conditioner on or off.",[["two metals","bimetallic"],["expand","contract"],["on","off","switch"]]],
+  ["How does a refrigerator keep food cold?","A coolant inside the refrigerator absorbs thermal energy from the food and the inside of the fridge. A compressor pumps that thermal energy out through the coils on the back, where it is released into the kitchen.",[["coolant","absorb"],["remov","pump","out"],["kitchen","outside","coils"]]]],
+  v:[["heating appliance","A device that converts electric energy into thermal energy."],["thermostat","A device that regulates the temperature of a system."],["refrigerator","A device that uses electric energy to pump thermal energy from a cooler location to a warmer location."]]}]},
+{n:6,title:"States of Matter",color:"#0f766e",pages:"Review pp. 228–229 · Lessons 1–2 only",lessons:[
+ {t:"Lesson 1 · Solids, Liquids and Gases",eq:[
+  ["How do particles move in solids, liquids and gases?","All particles are always moving. In a solid they vibrate in place. In a liquid they slide past each other. In a gas they move fast and spread out freely to fill their container.",[["vibrat"],["slide","past"],["spread","freely","fast"]]],
+  ["How are the forces between particles different in solids, liquids and gases?","The attractive forces between particles are strongest in solids, weaker in liquids and weakest in gases.",[["strong"],["weak"],["attract"]]]],
+  v:[["solid","Matter that has a definite shape and a definite volume."],["liquid","Matter with a definite volume but no definite shape."],["viscosity","A measurement of a liquid's resistance to flow. (Honey has high viscosity; water has low viscosity.)"],["surface tension","The uneven forces acting on the particles on the surface of a liquid."],["gas","Matter that has no definite shape and no definite volume."],["vapor","The gas state of a substance that is normally a solid or a liquid at room temperature."]],
+  fix:"Your sheet says “Velocosity: the speed and direction of a moving object.” The word is probably <b>viscosity</b>, a liquid's resistance to flow. Speed and direction is velocity, from Chapter 1. Ask the teacher to confirm."},
+ {t:"Lesson 2 · Changes in State",eq:[
+  ["How is temperature related to particle motion?","Temperature is a measure of the average kinetic energy of the particles. The higher the temperature, the faster the particles move.",[["average"],["kinetic"],["faster","speed"]]],
+  ["What happens to thermal energy when matter changes from one state to another?","Thermal energy is absorbed (melting, vaporization, sublimation) or released (freezing, condensation, deposition). During the change, the temperature stays the same, because the energy changes the distance between particles (potential energy), not how fast they move.",[["absorb"],["releas"],["same","constant","doesn't change","does not change"]]]],
+  v:[["melting","The change of state from a solid to a liquid."],["freezing","The change of state from a liquid to a solid."],["vaporization","The change in state from a liquid to a gas."],["evaporation","Vaporization that happens only at the surface of a liquid."],["condensation","The change of state from a gas to a liquid."],["sublimation","The change of state from a solid directly to a gas."],["deposition","The change of state from a gas directly to a solid."]],
+  fix:"Your sheet's answer says the energy “changes how fast the particles move.” During a change of state the speed (kinetic energy) stays the same. The energy changes the spacing between particles. That's why the temperature stays flat."}]}];
+
+// flatten
+const CARDS=[],EQS=[];
+CH.forEach(c=>c.lessons.forEach((l,li)=>{l.v.forEach(([t,d])=>CARDS.push({id:c.n+":"+t,ch:c.n,lesson:li,t,d}));l.eq.forEach(([q,a,k],qi)=>EQS.push({id:c.n+"-"+li+"-"+qi,ch:c.n,q,a,k}));}));
+const CHC=Object.fromEntries(CH.map(c=>[c.n,c]));
+
+// ================= STATE =================
+const KEY="sci-midterm";let S={box:{},hist:[],stat:{},chs:[1,2,5,6],plan:{},best:{}};try{const x=localStorage.getItem(KEY);if(x)S=Object.assign(S,JSON.parse(x));}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}};
+const stat=(ch,ok)=>{const s=S.stat[ch]||(S.stat[ch]=[0,0]);s[1]++;if(ok)s[0]++;save();};
+const best=(k,v)=>{if(!(S.best[k]>=v)){S.best[k]=v;save();}};
+const $=s=>document.querySelector(s);const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const R=a=>a[Math.floor(Math.random()*a.length)];const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+const norm=s=>String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[’']/g,"'").replace(/[^a-z0-9' ]/g," ").replace(/\s+/g," ").trim();
+function lev(a,b){const m=a.length,n=b.length;const d=Array.from({length:m+1},(_,i)=>[i]);for(let j=1;j<=n;j++)d[0][j]=j;for(let i=1;i<=m;i++)for(let j=1;j<=n;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return d[m][n];}
+let VOICE=null;function pv(){try{const v=speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang));VOICE=v.find(x=>/en-US/i.test(x.lang))||v[0]||null;}catch(e){}}try{pv();speechSynthesis.onvoiceschanged=pv;}catch(e){}
+function say(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang="en-US";if(VOICE)u.voice=VOICE;u.rate=.95;speechSynthesis.speak(u);}catch(e){}}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-say]");if(b)say(b.dataset.say);});
+const sb=t=>`<button class="speak" data-say="${esc(t)}" aria-label="Read aloud">🔊</button>`;
+const PRAISE=["Nice!","Great job!","Exactly!","You got it!","Perfect!"];
+function confetti(n){const c=$("#conf"),cols=["#2563eb","#7c3aed","#ea580c","#0f766e","#e3a008"];for(let i=0;i<n;i++){const e=document.createElement("i");e.style.left=Math.random()*100+"vw";e.style.background=R(cols);e.style.animationDelay=Math.random()*.4+"s";c.appendChild(e);setTimeout(()=>e.remove(),2400);}}
+const hud=(i,n,ok)=>`<div class="hud"><span>${i+1} / ${n}</span><span>✅ ${ok}</span></div><div class="bar"><i style="width:${i/n*100}%"></i></div>`;
+const afterNext=()=>setTimeout(()=>{const n=$("#nb");n&&n.focus();},250);
+const pool=()=>CARDS.filter(c=>S.chs.includes(c.ch));const eqPool=()=>EQS.filter(e=>S.chs.includes(e.ch));
+const chipBar=again=>`<div class="chips noprint"><span class="muted" style="font-weight:700">Chapters:</span>${CH.map(c=>`<button class="chip ${S.chs.includes(c.n)?"on":""}" style="${S.chs.includes(c.n)?`background:${c.color};border-color:${c.color}`:""}" onclick="toggleCh(${c.n},'${again}')">Ch ${c.n}</button>`).join("")}</div>`;
+function toggleCh(n,again){const i=S.chs.indexOf(n);if(i>=0){if(S.chs.length>1)S.chs.splice(i,1);}else S.chs.push(n);S.chs.sort((a,b)=>a-b);save();eval(again);}
+const tag=ch=>`<span class="key" style="background:${CHC[ch].color};color:#fff">Ch ${ch}</span>`;
+
+// ================= NAV =================
+const VIEWS=[["home","🏠 Start"],["learn","1 · Learn"],["flash","2 · Flashcards"],["match","3 · Match"],["quiz","4 · Quiz"],["write","5 · Short answer"],["math","6 · Formulas & graphs"],["exam","📝 Practice Midterm"],["prog","📈 My Progress"]];
+let view="home";
+function nav(v){view=v;try{speechSynthesis.cancel();}catch(e){}
+ $("#tabs").innerHTML=VIEWS.map(([k,l])=>`<button class="tab" aria-current="${k===view}" onclick="nav('${k}')">${l}</button>`).join("");
+ ({home,learn,flash:flashStart,match:matchStart,quiz:quizStart,write:writeStart,math:mathHome,exam:examHome,prog})[v]();window.scrollTo(0,0);}
+const mode=(fn,t,s,c,b)=>`<button class="mode" style="background:${c}" onclick="${fn}"><span class="t">${t}</span><span class="s">${s}</span>${b!=null?`<span class="s">⭐ Best: ${b}%</span>`:""}</button>`;
+
+const PLAN=[["Dec 26–28","Chapter 1: Learn + Flashcards (Motion)"],["Dec 29–31","Chapter 1: formulas (speed, acceleration) + graphs"],["Jan 2–4","Chapter 2: Learn + Flashcards (Laws of Motion)"],["Jan 5–6","Chapter 2: F = m × a, momentum + Short answer"],["Jan 7–9","Chapter 5: Learn + Flashcards (Thermal Energy)"],["Jan 10–11","Chapter 6: Learn + Flashcards (States of Matter)"],["Jan 12–14","All chapters: Match + Quiz. Ask the teacher about anything confusing"],["Jan 15–17","Short answers: practice every essential question"],["Jan 18–19","Practice Midterm #1 and #2, then review the misses"],["Jan 20","Light review of flashcards only, then sleep early 😴"]];
+function daysLeft(){const d=new Date(2027,0,21,8,35)-new Date();return Math.max(0,Math.ceil(d/864e5));}
+function home(){const mastered=CARDS.filter(c=>(S.box[c.id]||0)>=2).length;
+ $("#app").innerHTML=`<section class="panel"><div class="calm">💙 <b>Hi Olivia!</b> The midterm is <b>${daysLeft()} days away</b>, which is plenty of time to go step by step. Do a little each day (about 20 minutes). You don't need to cram.</div>
+ <div class="row"><div class="key" style="font-size:15px">🧠 Flashcards mastered: <b>${mastered} / ${CARDS.length}</b></div>${S.hist.filter(h=>h.kind==="exam").length?`<div class="key" style="font-size:15px">📝 Last practice midterm: <b>${S.hist.filter(h=>h.kind==="exam").slice(-1)[0].pct}%</b></div>`:""}</div>
+ <div class="tip"><b>The test:</b> multiple choice, fill in the blank, matching, and short answer/essay. For short answers, write <b>complete sentences</b> and use the <b>vocabulary words</b>. The more points a question is worth, the more you should explain.</div></section>
+ <section class="panel"><h2>Step by step</h2><div class="grid">
+ ${mode("nav('learn')","1 · Learn 📖","Every lesson: vocab + essential questions","#1d4ed8")}
+ ${mode("nav('flash')","2 · Flashcards 🧠","Flip, then sort into Got it / Again","#7c3aed")}
+ ${mode("nav('match')","3 · Match 🧩","Terms ↔ definitions","#db2777",S.best.match)}
+ ${mode("nav('quiz')","4 · Quiz ✅","Multiple choice + fill in the blank","#ea580c",S.best.quiz)}
+ ${mode("nav('write')","5 · Short answer ✍️","Write it, then check your key ideas","#0f766e")}
+ ${mode("nav('math')","6 · Formulas & graphs 📈","Speed, acceleration, F = ma, momentum","#0891b2",S.best.math)}
+ ${mode("nav('exam')","📝 Practice Midterm","All sections. Scores are saved","#1f2937",S.best.exam)}
+ ${mode("nav('prog')","📈 My Progress","Scores, chapters, study plan","#475569")}</div></section>
+ <section class="panel"><h2>🗓️ Study plan <span class="muted" style="font-size:15px">(check off as you go)</span></h2><div class="plan">${PLAN.map(([d,t],i)=>`<label><input type="checkbox" ${S.plan[i]?"checked":""} onchange="S.plan[${i}]=this.checked;save()"><span><b>${d}</b> · ${t}</span></label>`).join("")}</div></section>
+ <section class="panel"><h2>😮‍💨 Nervous? Breathe first</h2><p class="muted">Use this before studying or right before the test: breathe in for 4, out for 4.</p><div class="breath" id="br"></div><div class="row" style="justify-content:center"><button class="btn green" id="bb">Start 1 minute of breathing</button></div><p id="bt" style="text-align:center;font-weight:800;font-size:20px"></p></section>`;
+ $("#bb").onclick=()=>{let n=0;$("#bb").disabled=true;const step=()=>{if(view!=="home")return;if(n>=15){$("#bt").textContent="Nice. You're ready 💙";$("#bb").disabled=false;$("#br").classList.remove("big");return;}const inn=n%2===0;$("#br").classList.toggle("big",inn);$("#bt").textContent=inn?"Breathe in… 1, 2, 3, 4":"Breathe out… 1, 2, 3, 4";n++;setTimeout(step,4000);};step();};}
+
+// ================= 1. LEARN =================
+let LCH=1;
+function learn(n){if(n)LCH=n;const c=CHC[LCH];
+ $("#app").innerHTML=`<section class="panel"><div class="chips">${CH.map(x=>`<button class="chip ${x.n===LCH?"on":""}" style="${x.n===LCH?`background:${x.color};border-color:${x.color}`:""}" onclick="learn(${x.n})">Ch ${x.n}: ${x.title}</button>`).join("")}</div>
+ <h2 style="color:${c.color}">Chapter ${c.n}: ${c.title}</h2><p class="muted">${c.pages}</p>
+ ${c.lessons.map(l=>`<div class="lesson"><h3>${l.t}</h3>${l.fix?`<div class="fix">✏️ <b>Fixed from your sheet:</b> ${l.fix}</div>`:""}
+  <div><b>Essential questions</b></div>${l.eq.map(([q,a])=>`<div class="eq" style="border-color:${c.color}"><b>${esc(q)}</b>${esc(a)} ${sb(q+" "+a)}</div>`).join("")}
+  <div><b>Vocabulary</b></div><div class="vocab">${l.v.map(([t,d])=>`<div class="vc"><b style="color:${c.color}">${esc(t)}</b>: ${esc(d)} ${sb(t+". "+d)}</div>`).join("")}</div></div>`).join("")}
+ <div class="row noprint"><button class="btn ghost" onclick="window.print()">🖨️ Print this chapter</button><button class="btn" onclick="S.chs=[${LCH}];save();nav('flash')">🧠 Flashcards for Ch ${LCH}</button></div></section>`;}
+
+// ================= 2. FLASHCARDS (Leitner) =================
+let FC=null;
+function flashStart(){const p=pool();const deck=shuffle(p).sort((a,b)=>(S.box[a.id]||0)-(S.box[b.id]||0)).slice(0,15);FC={deck,i:0,got:0,rev:false};fcStep();}
+function fcStep(){const p=pool();const mastered=p.filter(c=>(S.box[c.id]||0)>=2).length;
+ if(FC.i>=FC.deck.length){$("#app").innerHTML=`<section class="panel" style="text-align:center;justify-items:center"><h2>Round done!</h2><div class="score">${FC.got} / ${FC.deck.length}</div><p>Mastered so far: <b>${mastered} / ${p.length}</b> cards in these chapters.</p><div class="row" style="justify-content:center"><button class="btn" onclick="flashStart()">Another round</button><button class="btn ghost" onclick="nav('home')">Home</button></div></section>`;if(FC.got===FC.deck.length)confetti(40);return;}
+ const c=FC.deck[FC.i];const front=FC.rev?c.d:c.t,back=FC.rev?c.t:c.d;
+ $("#app").innerHTML=`<section class="panel">${chipBar("flashStart()")}<div class="row" style="justify-content:space-between"><span class="muted">Mastered (Got it 2×): <b>${mastered}/${p.length}</b> · ${tag(c.ch)}</span><label class="muted"><input type="checkbox" id="rv" ${FC.rev?"checked":""}> Show definition first</label></div>${hud(FC.i,FC.deck.length,FC.got)}
+ <div class="flash" id="card" tabindex="0" role="button" aria-label="Flip card">${esc(front)}<div class="muted" style="font-size:14px;margin-top:10px;font-weight:600">tap to flip</div></div>
+ <div class="row" id="grade" style="display:none"><button class="btn red" id="ag">🔁 Again</button><button class="btn green" id="gi">✅ Got it</button>${sb(c.t+". "+c.d)}</div></section>`;
+ const flip=()=>{const el=$("#card");el.classList.add("back");el.innerHTML=`<div><div class="muted" style="font-size:15px">${esc(front)}</div><div style="margin-top:8px">${esc(back)}</div></div>`;$("#grade").style.display="";};
+ $("#card").onclick=flip;$("#card").onkeydown=e=>{if(e.key===" "||e.key==="Enter"){e.preventDefault();flip();}};
+ $("#rv").onchange=e=>{FC.rev=e.target.checked;fcStep();};
+ $("#gi").onclick=()=>{S.box[c.id]=Math.min(3,(S.box[c.id]||0)+1);save();FC.got++;FC.i++;fcStep();};
+ $("#ag").onclick=()=>{S.box[c.id]=0;save();FC.deck.push(c);FC.i++;fcStep();};}
+
+// ================= 3. MATCH =================
+let MT=null;
+function matchStart(){const p=shuffle(pool()).slice(0,12);MT={rounds:[p.slice(0,6),p.slice(6,12)].filter(r=>r.length),r:0,miss:0,total:p.length};mtRound();}
+function mtRound(){if(MT.r>=MT.rounds.length){const ok=Math.max(0,MT.total-MT.miss);best("match",Math.round(ok/MT.total*100));return done("Match",ok,MT.total,"matchStart()","Mistakes: "+MT.miss);}
+ const ps=MT.rounds[MT.r];let sel=null,left=ps.length;
+ $("#app").innerHTML=`<section class="panel">${chipBar("matchStart()")}<h2>Match · round ${MT.r+1} of ${MT.rounds.length}</h2><p class="muted">Tap a term, then its definition.</p>
+ <div class="row" style="align-items:flex-start;gap:12px"><div class="opts" style="flex:1;min-width:150px;grid-template-columns:1fr">${shuffle(ps).map(c=>`<button class="opt" data-s="${esc(c.id)}"><b>${esc(c.t)}</b></button>`).join("")}</div>
+ <div class="opts" style="flex:2;min-width:200px;grid-template-columns:1fr">${shuffle(ps).map(c=>`<button class="opt" data-e="${esc(c.id)}" style="font-size:14px">${esc(c.d)}</button>`).join("")}</div></div><div id="fb"></div></section>`;
+ document.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-s]").forEach(x=>x.classList.remove("sel"));b.classList.add("sel");sel=b;});
+ document.querySelectorAll("[data-e]").forEach(b=>b.onclick=()=>{if(!sel){$("#fb").innerHTML=`<div class="fb warn">Tap a term first.</div>`;return;}const c=CARDS.find(x=>x.id===b.dataset.e);
+  if(sel.dataset.s===b.dataset.e){stat(c.ch,true);sel.classList.add("gone");b.classList.add("gone");sel=null;left--;$("#fb").innerHTML="";if(!left){MT.r++;setTimeout(mtRound,400);}}
+  else{MT.miss++;stat(c.ch,false);b.classList.add("no");setTimeout(()=>b.classList.remove("no"),500);$("#fb").innerHTML=`<div class="fb no">Not a match. Try again!</div>`;}});}
+function done(name,ok,n,again,extra){const p=ok/n;if(p===1)confetti(60);
+ $("#app").innerHTML=`<section class="panel" style="text-align:center;justify-items:center"><h2>${name}</h2><div class="score">${ok} / ${n}</div>${extra?`<p class="muted">${extra}</p>`:""}<p style="font-size:18px">${p===1?"💯 Perfect!":p>=.8?"🌟 Great work!":"💪 Good practice. Go again!"}</p><div class="row" style="justify-content:center"><button class="btn" onclick="${again}">Play again</button><button class="btn ghost" onclick="nav('home')">Home</button></div></section>`;}
+
+// ================= QUESTION MAKERS =================
+function mcItem(c,rev){const same=CARDS.filter(x=>x.t!==c.t&&x.ch===c.ch);const others=shuffle(same.length>=3?same:CARDS.filter(x=>x.t!==c.t)).slice(0,3);
+ return rev?{t:"mc",ch:c.ch,q:`Which term matches: “${c.d}”`,opts:shuffle([c,...others]).map(x=>x.t),ans:c.t,why:`${c.t}: ${c.d}`}
+  :{t:"mc",ch:c.ch,q:`What is ${/^[A-Z]/.test(c.t)?c.t:"the "+c.t}?`.replace("the Newton's","Newton's"),opts:shuffle([c,...others]).map(x=>x.d),ans:c.d,why:`${c.t}: ${c.d}`};}
+function fillItem(c){return {t:"fill",ch:c.ch,q:`Fill in the term: ________ = ${c.d}`,ans:c.t,why:`${c.t}: ${c.d}`};}
+function checkFill(it,raw){const a=norm(raw),t=norm(it.ans);if(!a)return "no";if(a===t||a===t.replace(/^newton's /,"newtons "))return "ok";const d=lev(a,t);return d<=(t.length>7?2:1)?"close":"no";}
+
+// ================= 4. QUIZ =================
+let QZ=null;
+function quizStart(){const p=shuffle(pool()).slice(0,15);QZ={items:p.map((c,i)=>i%3===2?fillItem(c):mcItem(c,i%3===1)),i:0,ok:0};qzStep();}
+function qzStep(){const n=QZ.items.length;if(QZ.i>=n){best("quiz",Math.round(QZ.ok/n*100));S.hist.push({kind:"quiz",date:new Date().toISOString(),pct:Math.round(QZ.ok/n*100),score:QZ.ok,total:n});save();return done("Quiz",QZ.ok,n,"quizStart()");}
+ const it=QZ.items[QZ.i];
+ $("#app").innerHTML=`<section class="panel">${chipBar("quizStart()")}${hud(QZ.i,n,QZ.ok)}<div>${tag(it.ch)}</div><p class="q">${esc(it.q)}</p>
+ ${it.t==="mc"?`<div class="opts" style="grid-template-columns:1fr">${it.opts.map(o=>`<button class="opt" data-o="${esc(o)}">${esc(o)}</button>`).join("")}</div>`:`<input class="ans" id="a" autocomplete="off" spellcheck="false" placeholder="type the term…"><div class="row"><button class="btn" id="go">Check</button></div>`}<div id="fb"></div></section>`;
+ const fin=(res)=>{const ok=res==="ok"||res==="close";if(ok)QZ.ok++;stat(it.ch,ok);
+  $("#fb").innerHTML=`<div class="fb ${res==="ok"?"ok":res==="close"?"warn":"no"}">${res==="ok"?R(PRAISE):res==="close"?"Counts! Watch the spelling:":"Not quite."} <b>${esc(it.why)}</b></div><div class="row" style="margin-top:8px"><button class="btn" id="nb">Next</button></div>`;$("#nb").onclick=()=>{QZ.i++;qzStep();};afterNext();};
+ if(it.t==="mc")document.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{const ok=b.dataset.o===it.ans;document.querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(x.dataset.o===it.ans)x.classList.add("ok");});if(!ok)b.classList.add("no");fin(ok?"ok":"no");});
+ else{const a=$("#a");a.focus();const go=()=>{if(!a.value.trim())return;a.disabled=true;$("#go").disabled=true;fin(checkFill(it,a.value));};$("#go").onclick=go;a.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();go();}};}}
+
+// ================= 5. SHORT ANSWER =================
+let WR=null;
+function kwCheck(e,txt){const n=" "+norm(txt)+" ";return e.k.map(g=>({g,hit:g.some(w=>norm(w)&&n.includes(" "+norm(w)))}));}
+function writeStart(){WR={list:shuffle(eqPool()),i:0};wrStep();}
+function wrStep(){if(WR.i>=WR.list.length)WR.i=0;const e=WR.list[WR.i];
+ $("#app").innerHTML=`<section class="panel">${chipBar("writeStart()")}<div class="row" style="justify-content:space-between"><span>${tag(e.ch)} <span class="muted">Question ${WR.i+1} of ${WR.list.length}</span></span></div>
+ <p class="q">${esc(e.q)} ${sb(e.q)}</p><div class="tip" style="font-size:15px">✍️ Answer in <b>complete sentences</b> and use vocabulary words. Try to cover 3 key ideas.</div>
+ <textarea class="ans" id="a" placeholder="Write your answer here…"></textarea><div class="row"><button class="btn" id="ck">Check my answer</button><button class="btn ghost" id="sk">Show the model answer</button></div><div id="fb"></div></section>`;
+ const show=(txt)=>{const r=txt?kwCheck(e,txt):null;const hits=r?r.filter(x=>x.hit).length:0;const sentence=txt&&/[.!?]\s*$/.test(txt.trim())&&txt.trim().split(/\s+/).length>=8;
+  $("#fb").innerHTML=`${r?`<p><b>Key ideas found:</b></p><div class="keys">${r.map(x=>`<span class="key ${x.hit?"hit":"miss"}">${x.hit?"✓":"✗"} ${esc(x.g[0])}</span>`).join("")}${txt?`<span class="key ${sentence?"hit":"miss"}">${sentence?"✓":"✗"} complete sentence</span>`:""}</div>`:""}
+  <div class="fb ok" style="margin-top:8px"><b>Model answer:</b> ${esc(e.a)} ${sb(e.a)}</div>
+  <p style="font-weight:700;margin-bottom:0">How did you do?</p><div class="row"><button class="btn red" data-g="0">Need practice</button><button class="btn ghost" data-g="1">Almost</button><button class="btn green" data-g="2">Nailed it</button></div>`;
+  document.querySelectorAll("[data-g]").forEach(b=>b.onclick=()=>{const g=+b.dataset.g;S.box["eq:"+e.id]=g;stat(e.ch,g===2);if(g===0)WR.list.push(e);WR.i++;wrStep();});};
+ $("#ck").onclick=()=>{const t=$("#a").value.trim();if(!t){$("#a").focus();return;}show(t);};$("#sk").onclick=()=>show("");}
+
+// ================= 6. FORMULAS & GRAPHS =================
+const ri=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+function genMath(kind){kind=kind||R(["speed","speed","avg","acc","acc","fma","fma2","mom","mom2","temp"]);let q,ans,unit,steps,ch;
+ if(kind==="speed"){const v=ri(2,25),t=ri(2,12),d=v*t;ch=1;q=`A cyclist travels ${d} m in ${t} s. What is her average speed?`;ans=v;unit="m/s";steps=`speed = distance ÷ time\nspeed = ${d} m ÷ ${t} s\nspeed = ${v} m/s`;}
+ if(kind==="avg"){const t1=ri(1,4),t2=ri(1,4),v=ri(20,60),d=v*(t1+t2),d1=ri(1,d-1);ch=1;q=`A car drives ${d1} km in the first ${t1} h and ${d-d1} km in the next ${t2} h. What is its average speed?`;ans=v;unit="km/h";steps=`average speed = total distance ÷ total time\n= (${d1} + ${d-d1}) km ÷ (${t1} + ${t2}) h\n= ${d} km ÷ ${t1+t2} h = ${v} km/h`;}
+ if(kind==="acc"){const t=ri(2,8),a=ri(1,6)*(Math.random()<.3?-1:1),vi=a<0?ri(-a*t,-a*t+20):ri(0,10),vf=vi+a*t;ch=1;q=`A skateboard goes from ${vi} m/s to ${vf} m/s in ${t} s. What is its acceleration?`;ans=a;unit="m/s²";steps=`acceleration = (final speed − initial speed) ÷ time\n= (${vf} − ${vi}) m/s ÷ ${t} s\n= ${vf-vi} ÷ ${t} = ${a} m/s²${a<0?"\n(negative = slowing down)":""}`;}
+ if(kind==="fma"){const m=ri(2,60),a=ri(1,9),F=m*a;ch=2;q=`What net force is needed to accelerate a ${m} kg object at ${a} m/s²?`;ans=F;unit="N";steps=`F = m × a\nF = ${m} kg × ${a} m/s²\nF = ${F} N`;}
+ if(kind==="fma2"){const m=ri(2,40),a=ri(1,9),F=m*a;ch=2;q=`A ${F} N net force pushes a ${m} kg cart. What is its acceleration?`;ans=a;unit="m/s²";steps=`a = F ÷ m\na = ${F} N ÷ ${m} kg\na = ${a} m/s²`;}
+ if(kind==="mom"){const m=ri(2,80),v=ri(1,12),p=m*v;ch=2;q=`What is the momentum of a ${m} kg object moving at ${v} m/s?`;ans=p;unit="kg·m/s";steps=`momentum = mass × velocity\np = ${m} kg × ${v} m/s\np = ${p} kg·m/s`;}
+ if(kind==="mom2"){const m=ri(2,50),v=ri(1,12),p=m*v;ch=2;q=`A ${m} kg ball has a momentum of ${p} kg·m/s. What is its velocity?`;ans=v;unit="m/s";steps=`velocity = momentum ÷ mass\nv = ${p} ÷ ${m}\nv = ${v} m/s`;}
+ if(kind==="temp"){const c=ri(-2,10)*5,f=c*1.8+32;ch=5;q=`Convert ${c}°C to °F.`;ans=f;unit="°F";steps=`°F = (°C × 1.8) + 32\n= (${c} × 1.8) + 32\n= ${c*1.8} + 32 = ${f}°F`;}
+ return {t:"math",ch,q,ans,unit,steps};}
+// graphs: [type, svg-builder, question, options, answer, why]
+function gsvg(type,lines){const ax=`<line x1="40" y1="10" x2="40" y2="150" stroke="#475569" stroke-width="2"/><line x1="40" y1="150" x2="290" y2="150" stroke="#475569" stroke-width="2"/><text x="165" y="175" font-size="13" text-anchor="middle" fill="#475569">Time</text><text x="14" y="85" font-size="13" text-anchor="middle" fill="#475569" transform="rotate(-90 14 85)">${type==="dt"?"Distance":"Speed"}</text>`;
+ return `<svg viewBox="0 0 300 185" style="max-width:420px;width:100%;background:#f8fafc;border-radius:12px" role="img" aria-label="${type==="dt"?"distance-time":"speed-time"} graph">${ax}${lines.map(([pts,col,lab])=>`<polyline points="${pts}" fill="none" stroke="${col}" stroke-width="4" stroke-linejoin="round"/>${lab?`<text x="${pts.split(" ").pop().split(",")[0]-8}" y="${+pts.split(" ").pop().split(",")[1]-8}" font-size="15" font-weight="800" fill="${col}">${lab}</text>`:""}`).join("")}</svg>`;}
+const GRAPHS=[
+ ()=>({svg:gsvg("dt",[["40,150 280,40","#2563eb"]]),q:"What does this distance-time graph show?",opts:["Moving at a constant speed","Stopped","Speeding up","Slowing down"],ans:"Moving at a constant speed",why:"A straight, slanted line on a distance-time graph = constant speed."}),
+ ()=>({svg:gsvg("dt",[["40,150 140,70 280,70","#2563eb"]]),q:"On this distance-time graph, what is the object doing in the flat part?",opts:["Stopped (not moving)","Moving at constant speed","Speeding up","Going backward"],ans:"Stopped (not moving)",why:"A flat line on a distance-time graph means the distance isn't changing, so the object is stopped."}),
+ ()=>({svg:gsvg("dt",[["40,150 140,20","#dc2626","A"],["40,150 280,90","#2563eb","B"]]),q:"Which object is moving faster?",opts:["A","B","They are the same","Neither is moving"],ans:"A",why:"The steeper line on a distance-time graph = the faster speed. A is steeper."}),
+ ()=>({svg:gsvg("st",[["40,140 280,30","#0f766e"]]),q:"What does this speed-time graph show?",opts:["Speeding up (accelerating)","Constant speed","Slowing down","Stopped"],ans:"Speeding up (accelerating)",why:"On a speed-time graph, a line going up = speed is increasing = accelerating."}),
+ ()=>({svg:gsvg("st",[["40,70 280,70","#0f766e"]]),q:"What does this speed-time graph show?",opts:["Constant speed (no acceleration)","Stopped","Speeding up","Slowing down"],ans:"Constant speed (no acceleration)",why:"A flat line on a speed-time graph = the speed isn't changing, so there's no acceleration."}),
+ ()=>({svg:gsvg("st",[["40,30 280,145","#0f766e"]]),q:"What does this speed-time graph show?",opts:["Slowing down","Speeding up","Constant speed","Moving backward"],ans:"Slowing down",why:"A line going down on a speed-time graph = speed is decreasing = slowing down (that's acceleration too!)."}),
+ ()=>{const d=ri(2,8)*10,t=ri(2,5);return {svg:gsvg("dt",[["40,150 280,40","#2563eb"]]).replace("</svg>",`<text x="270" y="35" font-size="13" text-anchor="end" fill="#1e3a8a" font-weight="700">${d} m at ${t*2} s</text></svg>`),q:`The graph reaches ${d} m at ${t*2} s. What is the average speed?`,opts:shuffle([`${d/(t*2)} m/s`,`${d*t*2} m/s`,`${d} m/s`,`${t*2} m/s`]).filter((v,i,a)=>a.indexOf(v)===i),ans:`${d/(t*2)} m/s`,why:`Average speed = distance ÷ time = ${d} m ÷ ${t*2} s = ${d/(t*2)} m/s.`};}];
+function genGraph(){const g=R(GRAPHS)();return {t:"graph",ch:1,...g};}
+let MA=null;
+function mathHome(){$("#app").innerHTML=`<section class="panel"><h2>📐 Formulas to know</h2><div class="formula">
+ <div>Speed (Ch 1)<b>v = d ÷ t</b>distance ÷ time</div><div>Acceleration (Ch 1)<b>a = (v<sub>f</sub> − v<sub>i</sub>) ÷ t</b>change in speed ÷ time</div>
+ <div>Newton's 2nd law (Ch 2)<b>F = m × a</b>a = F ÷ m</div><div>Momentum (Ch 2)<b>p = m × v</b>mass × velocity</div><div>Temperature (Ch 5)<b>°F = (°C × 1.8) + 32</b></div></div>
+ <div class="tip">🔑 <b>Units:</b> speed m/s or km/h · acceleration m/s² · force N (newtons) · mass kg · momentum kg·m/s</div>
+ <h2>📈 Reading graphs</h2><table class="t"><tr><th></th><th>Distance-time</th><th>Speed-time</th></tr><tr><td><b>Flat line</b></td><td>Stopped</td><td>Constant speed</td></tr><tr><td><b>Line going up</b></td><td>Moving (steeper = faster)</td><td>Speeding up</td></tr><tr><td><b>Line going down</b></td><td>Coming back toward the start</td><td>Slowing down</td></tr></table>
+ <div class="row"><button class="btn" onclick="mathStart()">Practice 10 problems</button></div></section>`;}
+function mathStart(){MA={items:shuffle([...Array(6)].map(()=>genMath()).concat([...Array(4)].map(()=>genGraph()))),i:0,ok:0};maStep();}
+function numOk(raw,ans){const v=parseFloat(String(raw).replace(/,/g,"").replace(/[^\d.\-]/g,""));return !isNaN(v)&&Math.abs(v-ans)<0.051;}
+function maStep(){const n=MA.items.length;if(MA.i>=n){best("math",Math.round(MA.ok/n*100));return done("Formulas & graphs",MA.ok,n,"mathStart()");}
+ const it=MA.items[MA.i];
+ $("#app").innerHTML=`<section class="panel">${hud(MA.i,n,MA.ok)}<div>${tag(it.ch)}</div>${it.svg||""}<p class="q">${esc(it.q)}</p>
+ ${it.t==="math"?`<div class="row"><input class="ans" id="a" inputmode="decimal" autocomplete="off" style="max-width:200px" placeholder="number"><b>${esc(it.unit)}</b><button class="btn" id="go">Check</button></div><button class="btn ghost" id="hint" style="justify-self:start">💡 Which formula?</button>`:`<div class="opts">${it.opts.map(o=>`<button class="opt" data-o="${esc(o)}">${esc(o)}</button>`).join("")}</div>`}<div id="fb"></div></section>`;
+ const fin=ok=>{if(ok)MA.ok++;stat(it.ch,ok);$("#fb").innerHTML=`<div class="fb ${ok?"ok":"no"}">${ok?R(PRAISE):"Not quite."} ${it.t==="math"?`Answer: <b>${it.ans} ${esc(it.unit)}</b><div class="steps">${esc(it.steps)}</div>`:esc(it.why)}</div><div class="row" style="margin-top:8px"><button class="btn" id="nb">Next</button></div>`;$("#nb").onclick=()=>{MA.i++;maStep();};afterNext();};
+ if(it.t==="math"){const a=$("#a");a.focus();const go=()=>{if(!a.value.trim())return;a.disabled=true;$("#go").disabled=true;fin(numOk(a.value,it.ans));};$("#go").onclick=go;a.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();go();}};$("#hint").onclick=()=>{$("#hint").textContent=it.steps.split("\n")[0];};}
+ else document.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{const ok=b.dataset.o===it.ans;document.querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(x.dataset.o===it.ans)x.classList.add("ok");});if(!ok)b.classList.add("no");fin(ok);});}
+
+// ================= PRACTICE MIDTERM =================
+let EX=null;
+function examHome(){$("#app").innerHTML=`<section class="panel"><h2>📝 Practice Midterm</h2>
+ <div class="calm">It's built like the real test: <b>10 multiple choice · 6 fill in the blank · 6 matching · 4 math/graph · 2 short answer</b>, with a mix of all 4 chapters. Take your time. Answers and corrections come at the end, and your score is saved in 📈 My Progress.</div>
+ <div class="tip">Before you start: take 3 slow breaths. Read each question twice. Skip a hard one and come back to it (use ← Back).</div>
+ <div class="row"><button class="btn" onclick="examStart()">Start the practice midterm</button></div></section>`;}
+function examStart(){const all=shuffle(CARDS);const byCh=n=>all.filter(c=>c.ch===n);
+ const pick=(k)=>{const out=[];let i=0;while(out.length<k){const n=CH[i%4].n;const c=byCh(n).find(x=>!used.has(x.id));if(c){used.add(c.id);out.push(c);}i++;if(i>200)break;}return out;};const used=new Set();
+ const mc=pick(10).map((c,i)=>mcItem(c,i%2===0)),fill=pick(6).map(fillItem),mt=pick(6);
+ const math=[genMath(),genMath(),genGraph(),genGraph()];const eqs=shuffle(EQS).slice(0,2);
+ EX={items:[...mc,...fill,{t:"match",cards:mt,ch:0},...math,...eqs.map(e=>({t:"essay",ch:e.ch,e}))],i:0,ans:[]};exStep();}
+function exStep(){const n=EX.items.length;if(EX.i>=n)return exFinish();const it=EX.items[EX.i];const prev=EX.ans[EX.i];
+ let body="";const sec=it.t==="mc"?"Part 1 · Multiple choice":it.t==="fill"?"Part 2 · Fill in the blank":it.t==="match"?"Part 3 · Matching":it.t==="essay"?"Part 5 · Short answer (write 2–4 sentences)":"Part 4 · Math & graphs";
+ if(it.t==="mc")body=`<p class="q">${esc(it.q)}</p><div class="opts" style="grid-template-columns:1fr">${it.opts.map(o=>`<button class="opt ${prev===o?"sel":""}" data-o="${esc(o)}">${esc(o)}</button>`).join("")}</div>`;
+ if(it.t==="graph")body=`${it.svg}<p class="q">${esc(it.q)}</p><div class="opts">${it.opts.map(o=>`<button class="opt ${prev===o?"sel":""}" data-o="${esc(o)}">${esc(o)}</button>`).join("")}</div>`;
+ if(it.t==="fill")body=`<p class="q">${esc(it.q)}</p><input class="ans" id="a" autocomplete="off" spellcheck="false" value="${esc(prev||"")}">`;
+ if(it.t==="math")body=`<p class="q">${esc(it.q)}</p><div class="row"><input class="ans" id="a" inputmode="decimal" style="max-width:200px" value="${esc(prev||"")}"><b>${esc(it.unit)}</b></div>`;
+ if(it.t==="match"){const defs=it.dorder||(it.dorder=shuffle(it.cards));const letters="ABCDEF";body=`<p class="muted">Pick the letter of the matching definition for each term.</p><div style="display:grid;gap:6px">${defs.map((c,j)=>`<div><b>${letters[j]}.</b> ${esc(c.d)}</div>`).join("")}</div><table class="t">${it.cards.map((c,j)=>`<tr><td><b>${esc(c.t)}</b></td><td><select class="m" data-j="${j}"><option value="">–</option>${defs.map((d,k)=>`<option value="${k}" ${prev&&prev[j]==k?"selected":""}>${letters[k]}</option>`).join("")}</select></td></tr>`).join("")}</table>`;}
+ if(it.t==="essay")body=`<p class="q">${esc(it.e.q)}</p><textarea class="ans" id="a" placeholder="Write in complete sentences…">${esc(prev||"")}</textarea>`;
+ $("#app").innerHTML=`<section class="panel">${hud(EX.i,n,"–")}<div class="row"><b>${sec}</b>${it.ch?tag(it.ch):""}</div>${body}
+ <div class="row"><button class="btn ghost" id="bk" ${EX.i?"":"disabled"}>← Back</button><button class="btn" id="nx">${EX.i===n-1?"Finish ✔":"Next →"}</button></div></section>`;
+ document.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{EX.ans[EX.i]=b.dataset.o;document.querySelectorAll(".opt").forEach(x=>x.classList.toggle("sel",x===b));});
+ const grab=()=>{if(it.t==="fill"||it.t==="math"||it.t==="essay")EX.ans[EX.i]=$("#a").value;if(it.t==="match")EX.ans[EX.i]=[...document.querySelectorAll("select.m")].map(s=>s.value);};
+ $("#nx").onclick=()=>{grab();EX.i++;exStep();};$("#bk").onclick=()=>{grab();EX.i--;exStep();};
+ const a=$("#a");if(a&&it.t!=="essay"){a.focus();a.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();grab();EX.i++;exStep();}};}}
+function exFinish(){let pts=0,tot=0;const rows=[];const chs={};const add=(ch,ok,w)=>{const s=chs[ch]||(chs[ch]=[0,0]);s[1]+=w;if(ok)s[0]+=w;};
+ EX.items.forEach((it,i)=>{const a=EX.ans[i];
+  if(it.t==="mc"||it.t==="graph"){const ok=a===it.ans;tot+=2;if(ok)pts+=2;add(it.ch,ok,2);stat(it.ch,ok);rows.push([i+1,it.q,a||"(blank)",ok,it.ans]);}
+  if(it.t==="fill"){const r=checkFill(it,a||"");const ok=r!=="no";tot+=2;if(ok)pts+=2;add(it.ch,ok,2);stat(it.ch,ok);rows.push([i+1,it.q,(a||"(blank)")+(r==="close"?" (spelling!)":""),ok,it.ans]);}
+  if(it.t==="math"){const ok=numOk(a||"",it.ans);tot+=3;if(ok)pts+=3;add(it.ch,ok,3);stat(it.ch,ok);rows.push([i+1,it.q,(a||"(blank)")+" "+it.unit,ok,it.ans+" "+it.unit+" — "+it.steps.split("\n")[0]]);}
+  if(it.t==="match"){it.cards.forEach((c,j)=>{const ok=a&&a[j]!==""&&it.dorder[+a[j]]===c;tot+=1;if(ok)pts+=1;add(c.ch,ok,1);stat(c.ch,ok);rows.push([i+1+"."+(j+1),"Match: "+c.t,a&&a[j]!==""?"ABCDEF"[+a[j]]:"(blank)",ok,"ABCDEF"[it.dorder.indexOf(c)]+". "+c.d]);});}
+ });
+ const essays=EX.items.map((it,i)=>({it,i,a:EX.ans[i]||""})).filter(x=>x.it.t==="essay");
+ EX.auto={pts,tot,chs};
+ $("#app").innerHTML=`<section class="panel"><h2>Almost done: check your short answers</h2><p class="muted">Compare your answer to the model answer, then score yourself honestly (0–5 points each).</p>
+ ${essays.map(x=>{const r=kwCheck(x.it.e,x.a);return `<div class="lesson">${tag(x.it.ch)}<b>${esc(x.it.e.q)}</b><div><i>You wrote:</i> ${esc(x.a)||"<span class='muted'>(blank)</span>"}</div><div class="keys">${r.map(k=>`<span class="key ${k.hit?"hit":"miss"}">${k.hit?"✓":"✗"} ${esc(k.g[0])}</span>`).join("")}</div><div class="fb ok"><b>Model:</b> ${esc(x.it.e.a)}</div>
+ <div class="row">Your score: ${[0,1,2,3,4,5].map(p=>`<label><input type="radio" name="e${x.i}" value="${p}" ${p===Math.min(5,r.filter(k=>k.hit).length+(x.a.trim().split(/\s+/).length>=12?2:x.a.trim()?1:0))?"checked":""}> ${p}</label>`).join(" ")}</div></div>`;}).join("")}
+ <div class="row"><button class="btn" id="fin">See my score</button></div></section>`;
+ $("#fin").onclick=()=>{let p=EX.auto.pts,t=EX.auto.tot;const chs=EX.auto.chs;essays.forEach(x=>{const v=+(document.querySelector(`input[name="e${x.i}"]:checked`)||{value:0}).value;p+=v;t+=5;const s=chs[x.it.ch]||(chs[x.it.ch]=[0,0]);s[0]+=v;s[1]+=5;stat(x.it.ch,v>=4);});
+  const pct=Math.round(p/t*100);S.hist.push({kind:"exam",date:new Date().toISOString(),pct,score:p,total:t,chs});save();best("exam",pct);if(pct>=90)confetti(80);
+  $("#app").innerHTML=`<section class="panel" style="text-align:center;justify-items:center"><h2>Practice Midterm</h2><div class="score">${pct}%</div><p>${p} / ${t} points · ✅ saved to My Progress</p><p style="font-size:18px">${pct>=90?"🌟 Amazing! You're ready.":pct>=75?"💪 Solid! Review the misses below.":"📖 Good start. Study the chapters marked below, then try again."}</p>
+  <div class="keys" style="justify-content:center">${Object.entries(chs).filter(([c])=>+c).map(([c,[a,b]])=>`<span class="key" style="background:${CHC[c].color};color:#fff">Ch ${c}: ${Math.round(a/b*100)}%</span>`).join("")}</div></section>
+  <section class="panel"><h2>Review</h2><table class="t"><tr><th>#</th><th>Question</th><th>You</th><th>Correct</th></tr>${rows.map(r=>`<tr style="background:${r[3]?"#f0fbf3":"#fff1f2"}"><td>${r[0]}</td><td style="font-size:14px">${esc(r[1])}</td><td>${r[3]?"✅":"❌"} ${esc(r[2])}</td><td style="font-size:14px"><b>${esc(r[4])}</b></td></tr>`).join("")}</table>
+  <div class="row"><button class="btn" onclick="examStart()">Take another</button><button class="btn ghost" onclick="nav('prog')">📈 My Progress</button></div></section>`;window.scrollTo(0,0);};}
+
+// ================= PROGRESS =================
+let resetArm=false;
+function prog(){const E=S.hist.filter(h=>h.kind==="exam"),Q=S.hist.filter(h=>h.kind==="quiz");
+ const chBox=n=>{const cs=CARDS.filter(c=>c.ch===n);return [cs.filter(c=>(S.box[c.id]||0)>=2).length,cs.length];};
+ const bars=(H)=>`<div class="chart">${H.slice(-20).map((h,i)=>`<div class="b"><span>${h.pct}%</span><i style="height:${Math.max(4,h.pct*1.1)}px;background:${h.pct>=90?"#15803d":h.pct>=75?"#1d4ed8":h.pct>=60?"#e3a008":"#c02637"}"></i><span>#${H.length-Math.min(20,H.length)+i+1}</span></div>`).join("")}</div>`;
+ const planDone=PLAN.filter((_,i)=>S.plan[i]).length;
+ $("#app").innerHTML=`<section class="panel"><h2>📈 My Progress</h2>
+ <div class="row"><span class="key" style="font-size:15px">⏳ ${daysLeft()} days to the midterm</span><span class="key" style="font-size:15px">🗓️ Study plan: ${planDone}/${PLAN.length} done</span></div>
+ <h3>By chapter</h3><table class="t"><tr><th>Chapter</th><th>Flashcards mastered</th><th>Accuracy (all games)</th></tr>${CH.map(c=>{const [m,t]=chBox(c.n);const s=S.stat[c.n];const pc=s?Math.round(s[0]/s[1]*100):null;return `<tr><td><b style="color:${c.color}">Ch ${c.n}</b> ${c.title}</td><td><div class="bar" style="max-width:160px"><i style="width:${m/t*100}%;background:${c.color}"></i></div>${m}/${t}</td><td>${pc==null?"<span class='muted'>not yet</span>":`<b style="color:${pc>=85?"#15803d":pc>=70?"#b45309":"#c02637"}">${pc}%</b>`}</td></tr>`;}).join("")}</table>
+ ${E.length?`<h3>Practice Midterm scores</h3>${bars(E)}<table class="t"><tr><th>#</th><th>Date</th><th>Score</th><th>By chapter</th></tr>${E.map((h,i)=>({h,i})).reverse().map(({h,i})=>`<tr><td>${i+1}</td><td>${new Date(h.date).toLocaleString([], {month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})}</td><td><b>${h.pct}%</b> <span class="muted">(${h.score}/${h.total})</span></td><td>${Object.entries(h.chs||{}).filter(([c])=>+c).map(([c,[a,b]])=>`Ch ${c}: ${Math.round(a/b*100)}%`).join(" · ")}</td></tr>`).join("")}</table>`:`<div class="tip">Take a 📝 Practice Midterm to see your scores here.</div>`}
+ ${Q.length?`<h3>Quiz scores</h3>${bars(Q)}`:""}
+ <div class="row noprint"><button class="btn ghost" id="cp">📋 Copy summary (text to Mom)</button><button class="btn ghost" onclick="window.print()">🖨️ Print</button><button class="btn ${resetArm?"red":"ghost"}" id="rs">${resetArm?"Tap again to erase everything":"Reset progress"}</button></div><div id="cpm" class="muted"></div>
+ <p class="muted" style="font-size:13px">Progress is saved in this browser on this device. Use the same device and browser each time.</p></section>`;
+ $("#cp").onclick=()=>{const txt=`Olivia, science midterm prep: Practice midterms: ${E.map(h=>h.pct+"%").join(", ")||"none yet"}. Flashcards mastered: ${CH.map(c=>"Ch"+c.n+" "+chBox(c.n).join("/")).join(", ")}. Study plan ${planDone}/${PLAN.length}.`;
+  try{navigator.clipboard.writeText(txt).then(()=>$("#cpm").textContent="Copied! Paste it in a text.",()=>$("#cpm").textContent=txt);}catch(e){$("#cpm").textContent=txt;}};
+ $("#rs").onclick=()=>{if(!resetArm){resetArm=true;prog();setTimeout(()=>{if(resetArm){resetArm=false;if(view==="prog")prog();}},4000);return;}resetArm=false;S={box:{},hist:[],stat:{},chs:[1,2,5,6],plan:{},best:{}};save();prog();};}
+
+nav("home");
+</script></body></html>
