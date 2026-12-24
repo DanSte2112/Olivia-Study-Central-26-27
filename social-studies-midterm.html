@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Social Studies Midterm Study Guide 🗽 (Civil War → Imperialism)</title>
+<style>
+:root{--bg:#f4f6f9;--paper:#fff;--ink:#1f2433;--muted:#5f6678;--line:#dfe4ee;--c:#1d4ed8;--c-soft:#e0e9ff;--good:#15803d;--good-soft:#e1f5e7;--bad:#c02637;--bad-soft:#fde4e7;--gold:#e3a008;
+--c1:#2563eb;--c2:#7c3aed;--c5:#ea580c;--c6:#0f766e}
+*{box-sizing:border-box}body{margin:0;font-family:"Avenir Next",ui-rounded,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+header.top{background:linear-gradient(115deg,#1d4ed8,#7c3aed 50%,#ea580c 80%,#0f766e);color:#fff;padding:18px 16px 24px}header.top .in{max-width:940px;margin:0 auto}header a{color:#fff;text-decoration:none;font-weight:700;opacity:.9}
+h1{font-size:clamp(26px,5vw,40px);margin:6px 0 2px;line-height:1.1}h2{font-size:23px;margin:0 0 4px}h3{margin:8px 0 2px}
+.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}.tabs .in{max-width:940px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;padding:8px 12px}
+.tab{flex:none;border:1px solid var(--line);background:#fff;border-radius:99px;padding:8px 13px;font:700 15px inherit;font-family:inherit;color:var(--ink);cursor:pointer}.tab[aria-current="true"]{background:var(--c);color:#fff;border-color:var(--c)}
+main{max-width:940px;margin:0 auto;padding:18px 14px 70px;display:grid;gap:16px}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:clamp(12px,3vw,22px);display:grid;gap:12px}
+.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.mode{border:0;border-radius:16px;padding:15px;text-align:left;cursor:pointer;font:inherit;color:#fff;display:grid;gap:3px;box-shadow:0 5px 0 rgba(0,0,0,.18)}.mode .t{font-weight:800;font-size:18px}.mode .s{font-size:14px;opacity:.95}
+.btn{border:0;border-radius:12px;padding:11px 16px;font:800 16px inherit;font-family:inherit;cursor:pointer;background:var(--c);color:#fff}.btn.ghost{background:var(--c-soft);color:var(--c)}.btn.red{background:var(--bad)}.btn.green{background:var(--good)}.btn:disabled{opacity:.5}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.calm{background:#e8f6ef;border:1px solid #c5e6d3;border-radius:14px;padding:12px 14px}.tip{background:#fff6dd;border:1px dashed #e6be55;border-radius:14px;padding:12px 14px}.fix{background:#fdecef;border:1px solid #f5c2cb;border-radius:12px;padding:8px 12px;font-size:14px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}.chip{border:2px solid var(--line);background:#fff;border-radius:99px;padding:6px 12px;font:800 14px inherit;font-family:inherit;cursor:pointer;color:var(--ink)}.chip.on{color:#fff}
+.lesson{border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:grid;gap:8px}
+.eq{border-left:4px solid var(--c);padding:6px 10px;background:#f7f9fc;border-radius:0 10px 10px 0}.eq b{display:block}
+.vocab{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px}.vc{border:1px solid var(--line);border-radius:12px;padding:8px 10px;background:#fff}.vc b{color:var(--c)}
+.flash{min-height:230px;border-radius:20px;border:2px solid var(--line);display:grid;place-items:center;text-align:center;padding:22px;cursor:pointer;background:#fff;font-size:22px;font-weight:700;user-select:none}.flash.back{background:var(--c-soft);font-size:19px;font-weight:600}
+.q{font-size:20px;font-weight:700;margin:0}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px}.opt{border:2px solid var(--line);background:#fff;border-radius:12px;padding:12px;font:600 16px inherit;font-family:inherit;cursor:pointer;color:var(--ink);text-align:left}.opt.ok{border-color:var(--good);background:var(--good-soft)}.opt.no{border-color:var(--bad);background:var(--bad-soft)}.opt.sel{border-color:var(--c);background:var(--c-soft)}.opt.gone{visibility:hidden}
+input.ans,textarea.ans{font:600 18px inherit;font-family:inherit;padding:10px 12px;border:2px solid var(--line);border-radius:12px;width:100%;max-width:560px}textarea.ans{max-width:100%;min-height:120px;font-size:17px}input.ans:focus,textarea.ans:focus{border-color:var(--c);outline:none}
+.fb{border-radius:12px;padding:10px 14px}.fb.ok{background:var(--good-soft);color:#14532d}.fb.no{background:var(--bad-soft);color:#86182a}.fb.warn{background:#fff3d6;color:#6b4e00}
+.hud{display:flex;justify-content:space-between;font-weight:800;color:var(--muted)}.bar{height:10px;border-radius:99px;background:#e5e9f1;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#1d4ed8,#7c3aed)}
+.score{font-size:50px;font-weight:900;color:var(--c)}
+.keys{display:flex;flex-wrap:wrap;gap:6px}.key{padding:3px 10px;border-radius:99px;font-size:13px;font-weight:700;background:#eef1f6}.key.hit{background:var(--good-soft);color:var(--good)}.key.miss{background:var(--bad-soft);color:var(--bad)}
+.steps{background:#f7f9fc;border-radius:12px;padding:10px 14px;font-family:ui-monospace,Menlo,monospace;font-size:15px;white-space:pre-wrap}
+.formula{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px}.formula div{border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}.formula b{display:block;font-size:20px;color:var(--c)}
+.chart{display:flex;align-items:flex-end;gap:6px;height:150px;border-bottom:2px solid var(--line);padding-top:10px;overflow-x:auto}.chart .b{flex:none;width:34px;display:grid;justify-items:center;gap:2px;font-size:11px;font-weight:700;color:var(--muted)}.chart .b i{display:block;width:100%;border-radius:6px 6px 0 0}
+table.t{width:100%;border-collapse:collapse}table.t td,table.t th{border-bottom:1px solid var(--line);padding:7px 8px;vertical-align:top;text-align:left}
+.plan{display:grid;gap:6px}.plan label{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:12px;padding:8px 12px;background:#fff;cursor:pointer}.plan input{width:20px;height:20px;margin-top:2px}
+.breath{width:150px;height:150px;border-radius:50%;background:radial-gradient(circle,#a7f3d0,#0f766e);margin:10px auto;transition:transform 4s ease-in-out}.breath.big{transform:scale(1.35)}
+.speak{border:0;background:#e0e9ff;color:#1d4ed8;border-radius:99px;padding:3px 10px;cursor:pointer;font-weight:700}
+select.m{font:600 16px inherit;font-family:inherit;padding:8px;border-radius:10px;border:2px solid var(--line);max-width:100%}
+.confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:9}.confetti i{position:absolute;top:-20px;width:10px;height:14px;border-radius:2px;animation:fall 1.6s linear forwards}@keyframes fall{to{transform:translateY(105vh) rotate(720deg)}}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media print{.tabs,header a,.noprint{display:none}.panel{break-inside:avoid}}
+</style></head><body>
+<header class="top" style="background:linear-gradient(115deg,#2563eb,#7c3aed 35%,#ea580c 65%,#b45309)"><div class="in"><a href="./">← Study Central</a><h1>Social Studies Midterm 🗽</h1><div>Road to Civil War → Civil War → Reconstruction → 1865–1900 → Progressives & Imperialism</div></div></header>
+<nav class="tabs"><div class="in" id="tabs"></div></nav>
+<main id="app"></main><div class="confetti" id="conf"></div>
+<script>
+// ================= CONTENT =================
+const UNITS=[
+{n:1,title:"Road to Civil War (1840–1861)",short:"Road to War",color:"#2563eb",v:[
+ ["abolitionists","People who wanted to end slavery, like Frederick Douglass, Harriet Tubman, William Lloyd Garrison and Sojourner Truth."],
+ ["border states","Slave states that stayed in the Union: Delaware, Maryland, Kentucky and Missouri (later West Virginia)."],
+ ["Compromise of 1850","California joined as a free state, the rest of the Mexican Cession could decide by popular sovereignty, the slave trade (not slavery) was banned in Washington, D.C., and a stricter Fugitive Slave Act was passed."],
+ ["cotton gin","Eli Whitney's 1793 machine that quickly separated seeds from cotton. It made cotton very profitable and increased the South's demand for enslaved labor."],
+ ["Dred Scott decision","The 1857 Supreme Court ruling that enslaved people were not citizens and could not sue, and that Congress could not ban slavery in the territories. It angered the North."],
+ ["Election of 1860","Abraham Lincoln (Republican) won without any Southern electoral votes. The Democrats split, and South Carolina seceded soon after."],
+ ["interchangeable parts","Identical, machine-made parts that could replace each other. They made mass production and quick repairs possible and helped Northern factories grow."],
+ ["Lincoln-Douglas debates","The 1858 Illinois Senate debates about slavery spreading into the territories. Douglas supported popular sovereignty and Lincoln opposed slavery's spread. Lincoln lost the race but became nationally known."],
+ ["secede","To formally withdraw from the Union. Eleven Southern states seceded and formed the Confederacy."],
+ ["sectionalism","Loyalty to your own region (North, South, West) instead of the whole nation."],
+ ["slavery","The system of forced, unpaid labor of enslaved African Americans, mostly in the South. It was the main cause of the Civil War."],
+ ["states' rights","The idea that states have the right to reject federal laws they disagree with. The South used it to defend slavery and secession."],
+ ["Uncle Tom's Cabin","Harriet Beecher Stowe's 1852 novel showing the cruelty of slavery. It turned many Northerners against slavery."],
+ ["Fugitive Slave Act","Part of the Compromise of 1850: it required Northerners to help return people who escaped slavery, which made many Northerners angry."],
+ ["popular sovereignty","Letting the people of a territory vote on whether to allow slavery."]]},
+{n:2,title:"The Civil War (1861–1865)",short:"Civil War",color:"#7c3aed",v:[
+ ["Abraham Lincoln","16th president. He led the Union, issued the Emancipation Proclamation, gave the Gettysburg Address, and was assassinated in April 1865."],
+ ["Jefferson Davis","President of the Confederate States of America."],
+ ["Ulysses S. Grant","Top Union general who won at Vicksburg and accepted Lee's surrender at Appomattox."],
+ ["Robert E. Lee","Top Confederate general. He surrendered at Appomattox Court House."],
+ ["Anaconda Plan","The Union plan to squeeze the South: blockade Southern ports and take control of the Mississippi River to split the Confederacy."],
+ ["Bull Run","The first major battle (1861), a Confederate victory. It showed the war would not be short."],
+ ["Antietam","The 1862 battle that was the bloodiest single day of the war. The Union stopped Lee's invasion of the North, which gave Lincoln the chance to announce the Emancipation Proclamation."],
+ ["Emancipation Proclamation","Lincoln's order (January 1, 1863) freeing enslaved people in the Confederate states. It made ending slavery a goal of the war, let Black soldiers join the Union army, and kept Britain and France out."],
+ ["Gettysburg","The July 1863 battle in Pennsylvania that was the turning point of the war. The Union win ended Lee's invasion of the North. Lincoln later gave the Gettysburg Address there."],
+ ["William T. Sherman","Union general who captured Atlanta and led the March to the Sea."],
+ ["March to the Sea","Sherman's 1864 march from Atlanta to Savannah, destroying railroads, farms and supplies. It is an example of total war."],
+ ["total war","Destroying the enemy's resources and ability to fight, not just its army, including farms, factories and railroads."],
+ ["Appomattox Court House","Where Lee surrendered to Grant on April 9, 1865, ending the Civil War."]]},
+{n:3,title:"Reconstruction (1865–1877)",short:"Reconstruction",color:"#ea580c",v:[
+ ["13th Amendment","Abolished slavery in the United States (1865)."],
+ ["14th Amendment","Gave citizenship to everyone born in the U.S. and promised equal protection under the law (1868)."],
+ ["15th Amendment","Said the right to vote cannot be denied because of race (1870)."],
+ ["Andrew Johnson","Became president after Lincoln was assassinated. He was easy on the South, fought with Congress, and was impeached in 1868 (but not removed)."],
+ ["Johnson's Reconstruction Plan","Pardoned most Southerners who swore loyalty and required states to ratify the 13th Amendment. It let Southern states rejoin quickly and did little to protect freed people."],
+ ["Ten Percent Plan","Lincoln's plan: a state could rejoin when 10% of its voters swore loyalty to the Union."],
+ ["Wade-Davis Bill","Congress's stricter 1864 plan: a majority of a state's white men had to swear loyalty. Lincoln refused to sign it (pocket veto)."],
+ ["Radical Republicans","Members of Congress who wanted to punish the South and protect the rights of freed African Americans."],
+ ["Black codes","Southern laws that limited the rights and freedom of freed African Americans (where they could work, live, own land and travel)."],
+ ["Freedmen's Bureau","A federal agency that helped freed people and poor whites with food, clothing, medical care, jobs and especially schools."],
+ ["carpetbaggers","Northerners who moved to the South after the war, some to help and some to make money. The name came from their cheap carpet-bag luggage."],
+ ["scalawags","White Southerners who supported the Republicans and Reconstruction."],
+ ["KKK","The Ku Klux Klan, a secret group that used violence and terror to stop African Americans from voting and exercising their rights."],
+ ["sharecropping","Farmers rented land and paid with a share of their crop, which often trapped them in debt."],
+ ["end of Reconstruction","Causes: the North lost interest, the Panic of 1873 (an economic depression), KKK violence, Southern Democrats regaining power, and the Compromise of 1877, which removed federal troops from the South."]]},
+{n:4,title:"The U.S. 1865–1900",short:"1865–1900",color:"#0f766e",v:[
+ ["Homestead Act","The 1862 law giving 160 acres of free land to settlers who farmed it for 5 years. It encouraged settlement of the West."],
+ ["Transcontinental Railroad","Completed in 1869 at Promontory Point, Utah, and built largely by Chinese and Irish workers. It connected East and West, sped up settlement and trade, and hurt Native Americans and the buffalo."],
+ ["Treaty of Fort Laramie","Treaties (1851, 1868) setting land boundaries for Plains nations. The 1868 treaty promised the Black Hills to the Lakota, but it was broken when gold was found."],
+ ["Trail of Tears","The forced removal of the Cherokee (1838–39) from the Southeast to Indian Territory (Oklahoma). Thousands died."],
+ ["Long Walk","The 1864 forced march of the Navajo by the U.S. Army about 300 miles to Bosque Redondo in New Mexico. Many died."],
+ ["George Custer","U.S. Army officer killed with his troops at the Battle of Little Bighorn (1876)."],
+ ["Sitting Bull","Lakota leader who led resistance against the U.S. and the victory at Little Bighorn."],
+ ["assimilation","Absorbing a group into the main culture. Native American children were sent to boarding schools and forced to give up their language and traditions."],
+ ["Native American treatment","Forced onto reservations, broken treaties, the buffalo nearly wiped out, and forced assimilation (Dawes Act, 1887, which broke up reservation land)."],
+ ["Gilded Age","Late 1800s: a time that looked golden on the surface (wealth, industry, inventions) but hid poverty, corruption and harsh working conditions. Mark Twain named it."],
+ ["robber barons","Business leaders who got rich using ruthless methods (crushing competitors, low wages), like Rockefeller, Carnegie and Vanderbilt."],
+ ["John D. Rockefeller","Founder of Standard Oil, which controlled about 90% of the oil industry (a monopoly). Called a robber baron, but also a philanthropist."],
+ ["Jacob Riis","Journalist and photographer whose book How the Other Half Lives (1890) showed the terrible conditions in city tenements."],
+ ["old immigrants","Immigrants before about 1880, mostly from Northern and Western Europe (Britain, Ireland, Germany, Scandinavia)."],
+ ["new immigrants","Immigrants after about 1880, mostly from Southern and Eastern Europe (Italy, Poland, Russia, Greece). Many were Catholic or Jewish and poor."],
+ ["push factors","Reasons people LEAVE their home country, such as poverty, war, famine, religious persecution or no jobs."],
+ ["pull factors","Reasons people COME to a new country, such as jobs, freedom, land, opportunity or family already there."],
+ ["view of immigrants","Many Americans feared and resented immigrants for working for low wages and having different religions and languages. This led to nativism and laws like the Chinese Exclusion Act (1882)."],
+ ["living conditions in cities","Crowded tenements, poor sanitation, disease, fires, crime and pollution."],
+ ["urban problems","Overcrowding, disease, crime, fires, pollution, poor sanitation and corrupt political machines."],
+ ["working conditions","Long hours (12–16 a day), low pay, dangerous factories, child labor and no safety laws. Workers formed labor unions and went on strike."]]},
+{n:5,title:"Progressives & Imperialism (1900–1914)",short:"Progressives",color:"#b45309",v:[
+ ["Progressive reforms","Efforts to fix problems from industrialization: working conditions and child labor, food and drug safety, breaking up monopolies (trusts), women's suffrage, political corruption, conservation and city living."],
+ ["muckrakers","Journalists who exposed corruption and social problems, like Upton Sinclair, Ida Tarbell and Jacob Riis."],
+ ["Upton Sinclair","Muckraker who wrote The Jungle (1906), exposing filthy conditions in the meatpacking industry. It led to the Meat Inspection Act."],
+ ["Meat Inspection Act","The 1906 law requiring federal inspection of meat."],
+ ["Pure Food and Drug Act","The 1906 law banning unsafe or mislabeled food and medicine (it led to today's FDA)."],
+ ["Jane Addams","Founded Hull House (1889) in Chicago, a settlement house that helped immigrants with classes, childcare and services."],
+ ["Theodore Roosevelt","Progressive president (1901–1909) known as a “trust buster.” He created the Square Deal and protected millions of acres of land (conservation)."],
+ ["Square Deal","Theodore Roosevelt's program, the 3 C's: Conservation, Control of corporations and Consumer protection."],
+ ["William Howard Taft","Progressive president (1909–1913) who broke up even more trusts than Roosevelt and supported the 16th Amendment (income tax)."],
+ ["Woodrow Wilson","Progressive president (1913–1921). His “New Freedom” created the Federal Reserve and the Clayton Antitrust Act."],
+ ["Progressive presidents","Roosevelt, Taft and Wilson all used the power of the federal government to break up trusts, protect consumers and workers, and reform the economy."],
+ ["nativism","Favoring native-born Americans and opposing immigrants."],
+ ["propaganda","Information, often one-sided or misleading, spread to influence people's opinions."],
+ ["imperialism","When a stronger nation extends its control over weaker territories, politically, economically or militarily."],
+ ["sphere of influence","An area, like parts of China, where a foreign country controls trade and investment."],
+ ["yellow journalism","Sensational, exaggerated news stories used to sell newspapers (Hearst and Pulitzer). It pushed Americans toward war with Spain."],
+ ["Spanish-American War causes","The sinking of the USS Maine (1898), yellow journalism, American business interests in Cuba (sugar), sympathy for Cubans fighting Spanish rule, and the wish to become a world power."],
+ ["Spanish-American War results","The U.S. won in 1898 and gained Puerto Rico, Guam and the Philippines; Cuba became independent under U.S. influence. The U.S. became a world power."]]}];
+const FIXES={4:"✏️ <b>Spelling fixes from the sheet:</b> “Jocab Riis” = <b>Jacob Riis</b>, “Freedman's Burean” = <b>Freedmen's Bureau</b>, “Lincoln Douglass” = <b>Lincoln-Douglas</b> debates.",5:"✏️ <b>Heads up:</b> the sheet says “Sinclair Lewis,” but the muckraker who wrote <i>The Jungle</i> (and led to the Meat Inspection Act) is <b>Upton Sinclair</b>. Sinclair Lewis was a different author from the 1920s. “SPAM” most likely means the <b>Spanish-American War</b>. Confirm both with the teacher."};
+// sorting games
+const SORTS=[
+ {key:"ns",title:"North or South? (before & during the war)",a:"North",b:"South",items:[["Factories and industry","a"],["Most railroads","a"],["Larger population","a"],["Many immigrants","a"],["More banks and money","a"],["Strong navy","a"],["Plantations and cash crops (cotton)","b"],["Economy depended on enslaved labor","b"],["Mostly rural and agricultural","b"],["Experienced military leaders","b"],["Fighting to defend their homeland","b"],["Fewer factories and railroads","b"]]},
+ {key:"imm",title:"Old or New immigrants?",a:"Old (before 1880)",b:"New (after 1880)",items:[["Ireland","a"],["Germany","a"],["Britain","a"],["Scandinavia","a"],["Northern & Western Europe","a"],["Italy","b"],["Poland","b"],["Russia","b"],["Greece","b"],["Southern & Eastern Europe","b"],["Many were Jewish or Catholic and very poor","b"]]},
+ {key:"pp",title:"Push or Pull factor?",a:"Push (leave home)",b:"Pull (come to U.S.)",items:[["Famine","a"],["War","a"],["Religious persecution","a"],["Poverty","a"],["No jobs at home","a"],["Overcrowding at home","a"],["Factory jobs","b"],["Religious freedom","b"],["Free land (Homestead Act)","b"],["Opportunity / American Dream","b"],["Family already in America","b"],["Democracy and rights","b"]]},
+ {key:"amd",title:"Which amendment? (13th / 14th / 15th)",a:"13th / 14th",b:"15th",three:["13th","14th","15th"],items:[["Abolished slavery","13th"],["Citizenship for all born in the U.S.","14th"],["Equal protection under the law","14th"],["Voting can't be denied because of race","15th"],["Ratified in 1865","13th"],["Ratified in 1868","14th"],["Ratified in 1870","15th"]]},
+ {key:"pres",title:"Which Progressive president?",three:["T. Roosevelt","Taft","Wilson"],items:[["Square Deal","T. Roosevelt"],["“Trust buster” and conservation","T. Roosevelt"],["Meat Inspection Act & Pure Food and Drug Act","T. Roosevelt"],["Broke up even more trusts; 16th Amendment","Taft"],["New Freedom","Wilson"],["Federal Reserve","Wilson"],["Clayton Antitrust Act","Wilson"]]}];
+const TIMELINE=[["Cotton gin invented",1793],["Trail of Tears",1838],["Compromise of 1850",1850],["Uncle Tom's Cabin published",1852],["Dred Scott decision",1857],["Lincoln-Douglas debates",1858],["Lincoln elected president",1860],["Battle of Bull Run",1861],["Homestead Act",1862],["Battle of Antietam",1862],["Emancipation Proclamation",1863],["Battle of Gettysburg",1863],["Long Walk of the Navajo",1864],["Sherman's March to the Sea",1864],["Lee surrenders at Appomattox",1865],["13th Amendment",1865],["Transcontinental Railroad completed",1869],["Battle of Little Bighorn",1876],["Reconstruction ends",1877],["Chinese Exclusion Act",1882],["Hull House opens",1889],["How the Other Half Lives",1890],["Spanish-American War",1898],["The Jungle; Meat Inspection Act",1906]];
+const ESSAYS=[
+ {u:1,q:"Explain the major causes of the Civil War. Use at least three events or ideas from 1840–1861.",a:"The Civil War was caused mainly by disagreements over slavery and its spread. Sectionalism grew as the North built an industrial economy while the South depended on cotton and enslaved labor, especially after the cotton gin. Compromises like the Compromise of 1850 tried to keep peace, but its Fugitive Slave Act angered Northerners, and Uncle Tom's Cabin turned many more against slavery. The Dred Scott decision said Congress could not ban slavery in the territories, which upset the North even more. Finally, when Lincoln won the Election of 1860 without any Southern votes, Southern states used the idea of states' rights to secede, and the war began.",k:[["slavery"],["sectional"],["compromise","fugitive"],["dred scott"],["uncle tom"],["1860","lincoln"],["secede","states' rights","states rights"]]},
+ {u:2,q:"How did the Union win the Civil War? Describe strategies, battles and leaders.",a:"The Union won because of its advantages and strategy. The North had more people, factories and railroads. The Anaconda Plan blockaded Southern ports and took control of the Mississippi River to split the South. Key battles changed the war: Antietam stopped Lee's invasion and led to the Emancipation Proclamation, and Gettysburg was the turning point. Generals Grant and Sherman used total war, like Sherman's March to the Sea, to destroy the South's resources. Finally, Lee surrendered to Grant at Appomattox Court House in 1865.",k:[["anaconda"],["factor","railroad","population"],["antietam","gettysburg"],["grant","sherman"],["total war","march to the sea"],["appomattox"]]},
+ {u:3,q:"Was Reconstruction a success or a failure? Support your answer with evidence.",a:"Reconstruction was partly a success but mostly a failure. It succeeded in passing the 13th, 14th and 15th Amendments, which ended slavery, gave citizenship and equal protection, and protected voting rights. The Freedmen's Bureau built schools and helped freed people. However, Southern states passed Black codes, and the KKK used violence to stop African Americans from voting. Many freed people were trapped in debt by sharecropping. When the Compromise of 1877 removed federal troops, Reconstruction ended and many of the gains were lost.",k:[["13th","14th","15th","amendment"],["freedmen"],["black codes"],["kkk","klan"],["sharecrop"],["1877","troops"]]},
+ {u:4,q:"Describe how life changed for Native Americans between 1865 and 1900.",a:"Life for Native Americans changed dramatically and for the worse. As settlers moved west on the Transcontinental Railroad and through the Homestead Act, the U.S. government broke treaties like the Treaty of Fort Laramie, especially when gold was found in the Black Hills. The buffalo, which Plains nations depended on, were nearly wiped out. Native Americans were forced onto reservations, and some resisted, like Sitting Bull at Little Bighorn, where Custer was defeated. The government also forced assimilation by sending children to boarding schools to erase their culture.",k:[["treat"],["reservation"],["buffalo"],["railroad","homestead","settler"],["sitting bull","custer","little bighorn"],["assimilat","boarding"]]},
+ {u:4,q:"Explain why immigrants came to the United States from 1865 to 1900 (push and pull factors) and what life was like for them in cities.",a:"Immigrants were pushed out of their home countries by poverty, war, famine and religious persecution. They were pulled to America by factory jobs, freedom and opportunity. New immigrants came mostly from Southern and Eastern Europe, unlike old immigrants from Northern and Western Europe. In cities, many lived in crowded, dirty tenements with disease and fire dangers, as Jacob Riis showed. They worked long hours for low pay in dangerous factories. Many also faced nativism from Americans who resented them.",k:[["push"],["pull"],["new immigrant","southern","eastern"],["tenement","crowd"],["riis"],["working","hours","pay"],["nativism","resent","discriminat"]]},
+ {u:5,q:"Describe the problems Progressives wanted to fix and how they fixed them. Include people and laws.",a:"Progressives wanted to fix problems caused by industrialization and city growth. Muckrakers exposed these problems; for example, Upton Sinclair's The Jungle revealed the disgusting meatpacking industry, which led to the Meat Inspection Act and the Pure Food and Drug Act in 1906. Jane Addams opened Hull House to help immigrants. Progressive presidents used government power: Theodore Roosevelt's Square Deal protected consumers, controlled corporations and conserved land; Taft broke up trusts; and Wilson created the Federal Reserve and the Clayton Antitrust Act.",k:[["muckraker"],["sinclair","jungle"],["meat inspection","pure food"],["addams","hull house"],["roosevelt","square deal"],["taft","wilson","trust"]]},
+ {u:5,q:"What caused the Spanish-American War, and how did it make the U.S. an imperial power?",a:"The Spanish-American War had several causes. Americans sympathized with Cubans fighting Spanish rule, and U.S. businesses had sugar investments in Cuba. Yellow journalism by Hearst and Pulitzer exaggerated Spanish cruelty to stir up the public. When the USS Maine exploded in Havana Harbor in 1898, newspapers blamed Spain, and the U.S. declared war. The U.S. won quickly and gained Puerto Rico, Guam and the Philippines. This showed imperialism, because the U.S. now controlled overseas territories and had become a world power.",k:[["maine"],["yellow journalism","newspaper"],["cuba"],["business","sugar","invest"],["puerto rico","guam","philippines"],["imperial","world power"]]}];
+const CARDS=[];UNITS.forEach(u=>u.v.forEach(([t,d])=>CARDS.push({id:u.n+":"+t,ch:u.n,t,d})));
+const CHC=Object.fromEntries(UNITS.map(u=>[u.n,u]));const CH=UNITS;
+
+// ================= STATE / HELPERS =================
+const KEY="ss-midterm";let S={box:{},hist:[],stat:{},chs:[1,2,3,4,5],plan:{},best:{}};try{const x=localStorage.getItem(KEY);if(x)S=Object.assign(S,JSON.parse(x));}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}};
+const stat=(ch,ok)=>{const s=S.stat[ch]||(S.stat[ch]=[0,0]);s[1]++;if(ok)s[0]++;save();};
+const best=(k,v)=>{if(!(S.best[k]>=v)){S.best[k]=v;save();}};
+const $=s=>document.querySelector(s);const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const R=a=>a[Math.floor(Math.random()*a.length)];const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+const norm=s=>String(s).toLowerCase().replace(/[’']/g,"'").replace(/[^a-z0-9' ]/g," ").replace(/\s+/g," ").trim();
+let VOICE=null;function pv(){try{const v=speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang));VOICE=v.find(x=>/en-US/i.test(x.lang))||v[0]||null;}catch(e){}}try{pv();speechSynthesis.onvoiceschanged=pv;}catch(e){}
+function say(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang="en-US";if(VOICE)u.voice=VOICE;u.rate=.95;speechSynthesis.speak(u);}catch(e){}}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-say]");if(b)say(b.dataset.say);});
+const sb=t=>`<button class="speak" data-say="${esc(t)}" aria-label="Read aloud">🔊</button>`;
+const PRAISE=["Nice!","Great job!","Exactly!","You got it!","Perfect!"];
+function confetti(n){const c=$("#conf"),cols=["#2563eb","#7c3aed","#ea580c","#0f766e","#b45309"];for(let i=0;i<n;i++){const e=document.createElement("i");e.style.left=Math.random()*100+"vw";e.style.background=R(cols);e.style.animationDelay=Math.random()*.4+"s";c.appendChild(e);setTimeout(()=>e.remove(),2400);}}
+const hud=(i,n,ok)=>`<div class="hud"><span>${i+1} / ${n}</span><span>✅ ${ok}</span></div><div class="bar"><i style="width:${i/n*100}%"></i></div>`;
+const afterNext=()=>setTimeout(()=>{const n=$("#nb");n&&n.focus();},250);
+const pool=()=>CARDS.filter(c=>S.chs.includes(c.ch));
+const chipBar=again=>`<div class="chips noprint"><span class="muted" style="font-weight:700">Units:</span>${CH.map(c=>`<button class="chip ${S.chs.includes(c.n)?"on":""}" style="${S.chs.includes(c.n)?`background:${c.color};border-color:${c.color}`:""}" onclick="toggleCh(${c.n},'${again}')">${c.short}</button>`).join("")}</div>`;
+function toggleCh(n,again){const i=S.chs.indexOf(n);if(i>=0){if(S.chs.length>1)S.chs.splice(i,1);}else S.chs.push(n);S.chs.sort((a,b)=>a-b);save();eval(again);}
+const tag=ch=>`<span class="key" style="background:${CHC[ch].color};color:#fff">${CHC[ch].short}</span>`;
+function kwCheck(k,txt){const n=" "+norm(txt)+" ";return k.map(g=>({g,hit:g.some(w=>norm(w)&&n.includes(" "+norm(w)))}));}
+function done(name,ok,n,again,extra){const p=ok/n;if(p===1)confetti(60);
+ $("#app").innerHTML=`<section class="panel" style="text-align:center;justify-items:center"><h2>${name}</h2><div class="score">${ok} / ${n}</div>${extra?`<p class="muted">${extra}</p>`:""}<p style="font-size:18px">${p===1?"💯 Perfect!":p>=.8?"🌟 Great work!":"💪 Good practice. Go again!"}</p><div class="row" style="justify-content:center"><button class="btn" onclick="${again}">Play again</button><button class="btn ghost" onclick="nav('home')">Home</button></div></section>`;}
+
+// ================= NAV =================
+const VIEWS=[["home","🏠 Start"],["learn","1 · Learn"],["flash","2 · Flashcards"],["match","3 · Match"],["quiz","4 · Multiple choice"],["sort","5 · Sort it"],["time","6 · Timeline"],["ident","7 · Identification"],["write","8 · Essays"],["exam","📝 Practice Midterm"],["prog","📈 My Progress"]];
+let view="home";
+function nav(v){view=v;try{speechSynthesis.cancel();}catch(e){}
+ $("#tabs").innerHTML=VIEWS.map(([k,l])=>`<button class="tab" aria-current="${k===view}" onclick="nav('${k}')">${l}</button>`).join("");
+ ({home,learn,flash:flashStart,match:matchStart,quiz:quizStart,sort:sortHome,time:timeStart,ident:idStart,write:writeStart,exam:examHome,prog})[v]();window.scrollTo(0,0);}
+const mode=(fn,t,s,c,b)=>`<button class="mode" style="background:${c}" onclick="${fn}"><span class="t">${t}</span><span class="s">${s}</span>${b!=null?`<span class="s">⭐ Best: ${b}%</span>`:""}</button>`;
+const PLAN=["Unit 1: Road to Civil War: Learn + Flashcards","Unit 2: Civil War: Learn + Flashcards + North/South sort","Unit 3: Reconstruction: Learn + Flashcards + amendments sort","Unit 4: 1865–1900 (Native Americans, West): Learn + Flashcards","Unit 4: immigration & cities: push/pull + old/new sort","Unit 5: Progressives & Imperialism: Learn + Flashcards + presidents sort","Timeline game until you get it with 0–2 mistakes","Match + Multiple choice (all units)","Identification + 1 essay a day","Practice Midterm #1 and #2, then review the misses"];
+function home(){const mastered=CARDS.filter(c=>(S.box[c.id]||0)>=2).length;const last=S.hist.filter(h=>h.kind==="exam").slice(-1)[0];
+ $("#app").innerHTML=`<section class="panel"><div class="calm">🗽 <b>Hi Olivia!</b> The midterm covers everything from the start of the year through Imperialism (Modules 15, 17–19, 21 and parts of 20, 22, 23). Do a little at a time; there's a lot, but you've got this.</div>
+ <div class="row"><div class="key" style="font-size:15px">🧠 Flashcards mastered: <b>${mastered} / ${CARDS.length}</b></div>${last?`<div class="key" style="font-size:15px">📝 Last practice midterm: <b>${last.pct}%</b></div>`:""}</div>
+ <div class="tip"><b>The test (100 points):</b> 14 matching (1.5 pts each) · 16 multiple choice (2 pts each) · 3 identifications (5 pts each) · 2 short essays (~3 paragraphs, 32 pts total: 1 required and 1 you choose). If the class didn't cover something, it won't be on the test.</div></section>
+ <section class="panel"><h2>Step by step</h2><div class="grid">
+ ${mode("nav('learn')","1 · Learn 📖","Every term, unit by unit","#2563eb")}
+ ${mode("nav('flash')","2 · Flashcards 🧠","Flip, then sort into Got it / Again","#7c3aed")}
+ ${mode("nav('match')","3 · Match 🧩","Like Part 1 (matching)","#db2777",S.best.match)}
+ ${mode("nav('quiz')","4 · Multiple choice ✅","Like Part 2","#ea580c",S.best.quiz)}
+ ${mode("nav('sort')","5 · Sort it ⚖️","North/South, push/pull, old/new…","#0891b2")}
+ ${mode("nav('time')","6 · Timeline 🕰️","Put events in order","#0f766e",S.best.time)}
+ ${mode("nav('ident')","7 · Identification 🔎","Who/what/when + why it matters","#b45309")}
+ ${mode("nav('write')","8 · Essays ✍️","7 likely essay questions","#4d7c0f")}
+ ${mode("nav('exam')","📝 Practice Midterm","Exactly like the real format","#1f2937",S.best.exam)}
+ ${mode("nav('prog')","📈 My Progress","Scores, units, study plan","#475569")}</div></section>
+ <section class="panel"><h2>🗓️ Study plan <span class="muted" style="font-size:15px">(check off as you go)</span></h2><div class="plan">${PLAN.map((t,i)=>`<label><input type="checkbox" ${S.plan[i]?"checked":""} onchange="S.plan[${i}]=this.checked;save()"><span><b>Day ${i+1}</b> · ${t}</span></label>`).join("")}</div></section>`;}
+
+// ================= 1. LEARN =================
+let LU=1;
+function learn(n){if(n)LU=n;const u=CHC[LU];
+ $("#app").innerHTML=`<section class="panel"><div class="chips">${CH.map(x=>`<button class="chip ${x.n===LU?"on":""}" style="${x.n===LU?`background:${x.color};border-color:${x.color}`:""}" onclick="learn(${x.n})">${x.short}</button>`).join("")}</div>
+ <h2 style="color:${u.color}">${u.title}</h2>${LU===5?`<div class="fix">${FIXES[5]}</div>`:""}${LU===1?`<div class="fix">${FIXES[4]}</div>`:""}
+ <div class="vocab">${u.v.map(([t,d])=>`<div class="vc"><b style="color:${u.color}">${esc(t)}</b>: ${esc(d)} ${sb(t+". "+d)}</div>`).join("")}</div>
+ ${LU<=3?`<h3>North vs. South</h3><table class="t"><tr><th>North</th><th>South</th></tr>${[0,1,2,3,4,5].map(i=>`<tr><td>${esc(SORTS[0].items[i][0])}</td><td>${esc(SORTS[0].items[i+6][0])}</td></tr>`).join("")}</table>${LU===3?`<p class="muted">After the war: the South was destroyed and poor, relying on sharecropping, while Northern industry kept booming.</p>`:""}`:""}
+ <p class="muted" style="font-size:14px">The review sheet uses <i>italics</i> for topics the class is still learning (the PDF doesn't show which ones). Focus first on what you've covered in class.</p>
+ <div class="row noprint"><button class="btn ghost" onclick="window.print()">🖨️ Print</button><button class="btn" onclick="S.chs=[${LU}];save();nav('flash')">🧠 Flashcards for this unit</button></div></section>`;}
+
+// ================= 2. FLASHCARDS =================
+let FC=null;
+function flashStart(){const p=pool();const deck=shuffle(p).sort((a,b)=>(S.box[a.id]||0)-(S.box[b.id]||0)).slice(0,15);FC={deck,i:0,got:0,rev:FC?FC.rev:false};fcStep();}
+function fcStep(){const p=pool();const mastered=p.filter(c=>(S.box[c.id]||0)>=2).length;
+ if(FC.i>=FC.deck.length){$("#app").innerHTML=`<section class="panel" style="text-align:center;justify-items:center"><h2>Round done!</h2><div class="score">${FC.got} / ${FC.deck.length}</div><p>Mastered so far: <b>${mastered} / ${p.length}</b></p><div class="row" style="justify-content:center"><button class="btn" onclick="flashStart()">Another round</button><button class="btn ghost" onclick="nav('home')">Home</button></div></section>`;if(FC.got===FC.deck.length)confetti(40);return;}
+ const c=FC.deck[FC.i];const front=FC.rev?c.d:c.t,back=FC.rev?c.t:c.d;
+ $("#app").innerHTML=`<section class="panel">${chipBar("flashStart()")}<div class="row" style="justify-content:space-between"><span class="muted">Mastered (Got it 2×): <b>${mastered}/${p.length}</b> · ${tag(c.ch)}</span><label class="muted"><input type="checkbox" id="rv" ${FC.rev?"checked":""}> Show definition first</label></div>${hud(FC.i,FC.deck.length,FC.got)}
+ <div class="flash" id="card" tabindex="0" role="button" aria-label="Flip card">${esc(front)}<div class="muted" style="font-size:14px;margin-top:10px;font-weight:600">tap to flip</div></div>
+ <div class="row" id="grade" style="display:none"><button class="btn red" id="ag">🔁 Again</button><button class="btn green" id="gi">✅ Got it</button>${sb(c.t+". "+c.d)}</div></section>`;
+ const flip=()=>{const el=$("#card");el.classList.add("back");el.innerHTML=`<div><div class="muted" style="font-size:15px">${esc(front)}</div><div style="margin-top:8px">${esc(back)}</div></div>`;$("#grade").style.display="";};
+ $("#card").onclick=flip;$("#card").onkeydown=e=>{if(e.key===" "||e.key==="Enter"){e.preventDefault();flip();}};
+ $("#rv").onchange=e=>{FC.rev=e.target.checked;fcStep();};
+ $("#gi").onclick=()=>{S.box[c.id]=Math.min(3,(S.box[c.id]||0)+1);save();FC.got++;FC.i++;fcStep();};
+ $("#ag").onclick=()=>{S.box[c.id]=0;save();FC.deck.push(c);FC.i++;fcStep();};}
+
+// ================= 3. MATCH =================
+let MT=null;
+function matchStart(){const p=shuffle(pool()).slice(0,14);MT={rounds:[p.slice(0,7),p.slice(7,14)].filter(r=>r.length),r:0,miss:0,total:p.length};mtRound();}
+function mtRound(){if(MT.r>=MT.rounds.length){const ok=Math.max(0,MT.total-MT.miss);best("match",Math.round(ok/MT.total*100));return done("Match",ok,MT.total,"matchStart()","Mistakes: "+MT.miss);}
+ const ps=MT.rounds[MT.r];let sel=null,left=ps.length;
+ $("#app").innerHTML=`<section class="panel">${chipBar("matchStart()")}<h2>Match · round ${MT.r+1} of ${MT.rounds.length}</h2><p class="muted">Tap a term, then its description.</p>
+ <div class="row" style="align-items:flex-start;gap:12px"><div class="opts" style="flex:1;min-width:150px;grid-template-columns:1fr">${shuffle(ps).map(c=>`<button class="opt" data-s="${esc(c.id)}"><b>${esc(c.t)}</b></button>`).join("")}</div>
+ <div class="opts" style="flex:2;min-width:200px;grid-template-columns:1fr">${shuffle(ps).map(c=>`<button class="opt" data-e="${esc(c.id)}" style="font-size:14px">${esc(c.d)}</button>`).join("")}</div></div><div id="fb"></div></section>`;
+ document.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-s]").forEach(x=>x.classList.remove("sel"));b.classList.add("sel");sel=b;});
+ document.querySelectorAll("[data-e]").forEach(b=>b.onclick=()=>{if(!sel){$("#fb").innerHTML=`<div class="fb warn">Tap a term first.</div>`;return;}const c=CARDS.find(x=>x.id===b.dataset.e);
+  if(sel.dataset.s===b.dataset.e){stat(c.ch,true);sel.classList.add("gone");b.classList.add("gone");sel=null;left--;$("#fb").innerHTML="";if(!left){MT.r++;setTimeout(mtRound,400);}}
+  else{MT.miss++;stat(c.ch,false);b.classList.add("no");setTimeout(()=>b.classList.remove("no"),500);$("#fb").innerHTML=`<div class="fb no">Not a match. Try again!</div>`;}});}
+
+// ================= 4. MULTIPLE CHOICE =================
+function mcItem(c,rev){const same=CARDS.filter(x=>x.t!==c.t&&x.ch===c.ch);const others=shuffle(same).slice(0,3);
+ return rev?{t:"mc",ch:c.ch,q:`Which term matches: “${c.d}”`,opts:shuffle([c,...others]).map(x=>x.t),ans:c.t,why:`${c.t}: ${c.d}`}
+  :{t:"mc",ch:c.ch,q:`Which best describes “${c.t}”?`,opts:shuffle([c,...others]).map(x=>x.d),ans:c.d,why:`${c.t}: ${c.d}`};}
+function timeMC(){const [a,b]=shuffle(TIMELINE.filter((x,i,arr)=>true)).filter((x,i,arr)=>i<2);if(a[1]===b[1])return timeMC();const first=a[1]<b[1]?a:b;return {t:"mc",ch:a[1]<1865?(a[1]<1861?1:2):(a[1]<=1877?3:a[1]<1900?4:5),q:"Which happened FIRST?",opts:shuffle([a[0],b[0]]),ans:first[0],why:`${a[0]} (${a[1]}) · ${b[0]} (${b[1]})`};}
+let QZ=null;
+function quizStart(){const p=shuffle(pool()).slice(0,13);const items=p.map((c,i)=>mcItem(c,i%2===1));items.push(timeMC(),timeMC(),timeMC());QZ={items:shuffle(items),i:0,ok:0};qzStep();}
+function qzStep(){const n=QZ.items.length;if(QZ.i>=n){const pct=Math.round(QZ.ok/n*100);best("quiz",pct);S.hist.push({kind:"quiz",date:new Date().toISOString(),pct,score:QZ.ok,total:n});save();return done("Multiple choice",QZ.ok,n,"quizStart()");}
+ const it=QZ.items[QZ.i];
+ $("#app").innerHTML=`<section class="panel">${chipBar("quizStart()")}${hud(QZ.i,n,QZ.ok)}<div>${tag(it.ch)}</div><p class="q">${esc(it.q)}</p>
+ <div class="opts" style="grid-template-columns:1fr">${it.opts.map(o=>`<button class="opt" data-o="${esc(o)}">${esc(o)}</button>`).join("")}</div><div id="fb"></div></section>`;
+ document.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{const ok=b.dataset.o===it.ans;document.querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(x.dataset.o===it.ans)x.classList.add("ok");});if(!ok)b.classList.add("no");if(ok)QZ.ok++;stat(it.ch,ok);
+  $("#fb").innerHTML=`<div class="fb ${ok?"ok":"no"}">${ok?R(PRAISE):"Not quite."} ${esc(it.why)}</div><div class="row" style="margin-top:8px"><button class="btn" id="nb">Next</button></div>`;$("#nb").onclick=()=>{QZ.i++;qzStep();};afterNext();});}
+
+// ================= 5. SORT =================
+const SORT_UNIT={ns:1,imm:4,pp:4,amd:3,pres:5};
+function sortHome(){$("#app").innerHTML=`<section class="panel"><h2>⚖️ Sort it</h2><p class="muted">Great for comparing ideas, which often show up in essays.</p><div class="opts">${SORTS.map((s,i)=>`<button class="opt" onclick="sortPlay(${i})"><b>${esc(s.title)}</b>${S.best["sort_"+s.key]!=null?`<br><small class="muted">⭐ ${S.best["sort_"+s.key]}%</small>`:""}</button>`).join("")}</div></section>`;}
+let SO=null;
+function sortPlay(i){const s=SORTS[i];SO={s,i,list:shuffle(s.items),k:0,ok:0};soStep();}
+function soStep(){const s=SO.s,n=SO.list.length;if(SO.k>=n){best("sort_"+s.key,Math.round(SO.ok/n*100));return done(s.title,SO.ok,n,`sortPlay(${SO.i})`);}
+ const [txt,ans]=SO.list[SO.k];const choices=s.three||["a","b"];const label=c=>s.three?c:(c==="a"?s.a:s.b);
+ $("#app").innerHTML=`<section class="panel">${hud(SO.k,n,SO.ok)}<p class="muted">${esc(s.title)}</p><div class="flash" style="min-height:120px;cursor:default">${esc(txt)}</div>
+ <div class="opts">${choices.map(c=>`<button class="opt" data-c="${esc(c)}" style="text-align:center;font-weight:800">${esc(label(c))}</button>`).join("")}</div><div id="fb"></div></section>`;
+ document.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{const ok=b.dataset.c===ans;document.querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(x.dataset.c===ans)x.classList.add("ok");});if(!ok)b.classList.add("no");if(ok)SO.ok++;stat(SORT_UNIT[s.key],ok);
+  $("#fb").innerHTML=`<div class="fb ${ok?"ok":"no"}">${ok?R(PRAISE):"Not quite."} <b>${esc(txt)}</b> → ${esc(label(ans))}</div><div class="row" style="margin-top:8px"><button class="btn" id="nb">Next</button></div>`;$("#nb").onclick=()=>{SO.k++;soStep();};afterNext();});}
+
+// ================= 6. TIMELINE =================
+let TL=null;
+function timeStart(){const ev=shuffle(TIMELINE).slice(0,8).sort((a,b)=>a[1]-b[1]||TIMELINE.indexOf(a)-TIMELINE.indexOf(b));TL={order:ev,tiles:shuffle(ev),next:0,miss:0};tlDraw();}
+function tlDraw(){const placed=TL.order.slice(0,TL.next);
+ $("#app").innerHTML=`<section class="panel"><h2>🕰️ Timeline</h2><p class="muted">Tap the event that happened <b>next</b> (earliest first). ${TL.next}/${TL.order.length} placed · mistakes: ${TL.miss}</p>
+ ${placed.length?`<ol style="margin:0;padding-left:22px">${placed.map(([e,y])=>`<li><b>${y}</b> · ${esc(e)}</li>`).join("")}</ol>`:""}
+ <div class="opts" style="grid-template-columns:1fr">${TL.tiles.filter(t=>!placed.includes(t)).map(t=>`<button class="opt" data-e="${esc(t[0])}">${esc(t[0])}</button>`).join("")}</div><div id="fb"></div>
+ <details><summary class="muted" style="cursor:pointer">See the full timeline</summary><table class="t">${TIMELINE.map(([e,y])=>`<tr><td><b>${y}</b></td><td>${esc(e)}</td></tr>`).join("")}</table></details></section>`;
+ document.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{const t=TL.tiles.find(x=>x[0]===b.dataset.e);const need=TL.order[TL.next];if(t[1]===need[1]){const idx=TL.order.indexOf(t);[TL.order[TL.next],TL.order[idx]]=[TL.order[idx],TL.order[TL.next]];TL.next++;if(TL.next>=TL.order.length){const ok=Math.max(0,TL.order.length-TL.miss);best("time",Math.round(ok/TL.order.length*100));return done("Timeline",ok,TL.order.length,"timeStart()","Mistakes: "+TL.miss);}tlDraw();}
+  else{TL.miss++;b.classList.add("no");setTimeout(()=>b.classList.remove("no"),500);$("#fb").innerHTML=`<div class="fb no">Not yet: that was <b>${t[1]}</b>. Something happened earlier.</div>`;}});}
+
+// ================= 7. IDENTIFICATION =================
+let ID=null;
+function idStart(){ID={list:shuffle(pool()),i:0};idStep();}
+function idStep(){if(ID.i>=ID.list.length)ID.i=0;const c=ID.list[ID.i];
+ $("#app").innerHTML=`<section class="panel">${chipBar("idStart()")}<div class="row" style="justify-content:space-between"><span>${tag(c.ch)}</span><span class="muted">worth 5 points on the test</span></div>
+ <p class="q">Identify: <span style="color:${CHC[c.ch].color}">${esc(c.t)}</span></p>
+ <div class="tip" style="font-size:15px">For 5 points, write 2–3 sentences: <b>WHO or WHAT</b> it is, <b>WHEN</b> (date or era), and <b>WHY it's important</b> (its effect or significance).</div>
+ <textarea class="ans" id="a" placeholder="Write your identification…"></textarea><div class="row"><button class="btn" id="ck">Check</button></div><div id="fb"></div></section>`;
+ $("#ck").onclick=()=>{const t=$("#a").value.trim();const words=new Set(norm(c.d).split(" ").filter(w=>w.length>4));const mine=norm(t).split(" ");const overlap=[...new Set(mine.filter(w=>words.has(w)))];const hasDate=/\d{4}|18\d\d|19\d\d|century|era|age|war|reconstruction/i.test(t);const why=/because|led to|caused|important|result|helped|so that|which|made/i.test(t);
+  $("#fb").innerHTML=`${t?`<div class="keys"><span class="key ${overlap.length>=3?"hit":"miss"}">${overlap.length>=3?"✓":"✗"} key details (${overlap.length})</span><span class="key ${hasDate?"hit":"miss"}">${hasDate?"✓":"✗"} when</span><span class="key ${why?"hit":"miss"}">${why?"✓":"✗"} why it matters</span></div>`:""}
+  <div class="fb ok" style="margin-top:8px"><b>${esc(c.t)}:</b> ${esc(c.d)} ${sb(c.d)}</div><p style="font-weight:700;margin-bottom:0">How did you do?</p><div class="row"><button class="btn red" data-g="0">Need practice</button><button class="btn ghost" data-g="1">Almost</button><button class="btn green" data-g="2">Nailed it</button></div>`;
+  document.querySelectorAll("[data-g]").forEach(b=>b.onclick=()=>{const g=+b.dataset.g;stat(c.ch,g===2);S.box[c.id]=g===2?Math.max(S.box[c.id]||0,2):g===0?0:(S.box[c.id]||0);save();if(g===0)ID.list.push(c);ID.i++;idStep();});};}
+
+// ================= 8. ESSAYS =================
+let WR=null;
+function writeStart(){WR={list:shuffle(ESSAYS.map((_,i)=>i)),i:0};wrStep();}
+function wrStep(){if(WR.i>=WR.list.length)WR.i=0;const ei=WR.list[WR.i];const e=ESSAYS[ei];
+ $("#app").innerHTML=`<section class="panel"><div class="row" style="justify-content:space-between"><span>${tag(e.u)}</span><span class="muted">Essay ${WR.i+1} of ${WR.list.length} · about 3 paragraphs</span></div>
+ <p class="q">${esc(e.q)} ${sb(e.q)}</p><div class="tip" style="font-size:15px">✍️ <b>Paragraph 1:</b> answer the question (thesis). <b>Paragraph 2:</b> evidence: names, dates, events. <b>Paragraph 3:</b> more evidence + conclusion. Use as many specific terms as you can.</div>
+ <textarea class="ans" id="a" style="min-height:180px" placeholder="Write your essay or an outline…"></textarea><div class="row"><button class="btn" id="ck">Check my answer</button><button class="btn ghost" id="sk">Show the model answer</button></div><div id="fb"></div></section>`;
+ const show=txt=>{const r=txt?kwCheck(e.k,txt):null;
+  $("#fb").innerHTML=`${r?`<p><b>Key evidence found (${r.filter(x=>x.hit).length}/${r.length}):</b></p><div class="keys">${r.map(x=>`<span class="key ${x.hit?"hit":"miss"}">${x.hit?"✓":"✗"} ${esc(x.g[0])}</span>`).join("")}</div>`:""}
+  <div class="fb ok" style="margin-top:8px"><b>Model answer:</b> ${esc(e.a)} ${sb(e.a)}</div>
+  <p style="font-weight:700;margin-bottom:0">How did you do?</p><div class="row"><button class="btn red" data-g="0">Need practice</button><button class="btn ghost" data-g="1">Almost</button><button class="btn green" data-g="2">Nailed it</button></div>`;
+  document.querySelectorAll("[data-g]").forEach(b=>b.onclick=()=>{const g=+b.dataset.g;S.box["essay:"+ei]=g;stat(e.u,g===2);if(g===0)WR.list.push(ei);WR.i++;wrStep();});};
+ $("#ck").onclick=()=>{const t=$("#a").value.trim();if(!t){$("#a").focus();return;}show(t);};$("#sk").onclick=()=>show("");}
+
+// ================= PRACTICE MIDTERM =================
+let EX=null;
+function examHome(){$("#app").innerHTML=`<section class="panel"><h2>📝 Practice Midterm</h2>
+ <div class="calm">Same format as the real test (100 points): <b>14 matching</b> (1.5 each) · <b>16 multiple choice</b> (2 each) · <b>3 identifications</b> (5 each) · <b>2 essays</b> (16 each: 1 required, 1 you choose). Corrections come at the end, and your score is saved.</div>
+ <div class="row"><button class="btn" onclick="examStart()">Start the practice midterm</button></div></section>`;}
+function examStart(){const all=shuffle(CARDS);const used=new Set();const pick=k=>{const out=[];let i=0;while(out.length<k&&i<500){const n=CH[i%5].n;const c=all.find(x=>x.ch===n&&!used.has(x.id));if(c){used.add(c.id);out.push(c);}i++;}return out;};
+ const m=pick(14);const mc=[...pick(13).map((c,i)=>mcItem(c,i%2===0)),timeMC(),timeMC(),timeMC()];const ids=pick(3);const es=shuffle(ESSAYS.map((_,i)=>i));
+ EX={items:[{t:"match",cards:m.slice(0,7)},{t:"match",cards:m.slice(7)},...mc,...ids.map(c=>({t:"id",c})),{t:"essay",req:es[0]},{t:"essay2",opts:[es[1],es[2]]}],i:0,ans:[]};exStep();}
+function exStep(){const n=EX.items.length;if(EX.i>=n)return exFinish();const it=EX.items[EX.i];const prev=EX.ans[EX.i];let body="",sec="";
+ if(it.t==="match"){sec="Part 1 · Matching (1.5 pts each)";const defs=it.dorder||(it.dorder=shuffle(it.cards));const L="ABCDEFG";body=`<p class="muted">Pick the letter of the matching description.</p><div style="display:grid;gap:6px">${defs.map((c,j)=>`<div><b>${L[j]}.</b> ${esc(c.d)}</div>`).join("")}</div><table class="t">${it.cards.map((c,j)=>`<tr><td><b>${esc(c.t)}</b></td><td><select class="m">${["<option value=''>–</option>",...defs.map((d,k)=>`<option value="${k}" ${prev&&prev[j]!==""&&prev[j]==k?"selected":""}>${L[k]}</option>`)].join("")}</select></td></tr>`).join("")}</table>`;}
+ if(it.t==="mc"){sec="Part 2 · Multiple choice (2 pts each)";body=`<div>${tag(it.ch)}</div><p class="q">${esc(it.q)}</p><div class="opts" style="grid-template-columns:1fr">${it.opts.map(o=>`<button class="opt ${prev===o?"sel":""}" data-o="${esc(o)}">${esc(o)}</button>`).join("")}</div>`;}
+ if(it.t==="id"){sec="Part 3 · Identification (5 pts)";body=`<p class="q">Identify: ${esc(it.c.t)}</p><p class="muted">Who/what, when, and why it's important.</p><textarea class="ans" id="a">${esc(prev||"")}</textarea>`;}
+ if(it.t==="essay"){sec="Part 4 · Required essay (16 pts)";body=`<p class="q">${esc(ESSAYS[it.req].q)}</p><textarea class="ans" id="a" style="min-height:200px">${esc(prev||"")}</textarea>`;}
+ if(it.t==="essay2"){sec="Part 4 · Choice essay (16 pts): pick ONE";const ch=prev&&prev.c!=null?prev.c:null;body=`<div class="opts" style="grid-template-columns:1fr">${it.opts.map((ei,j)=>`<button class="opt ${ch===j?"sel":""}" data-j="${j}">${esc(ESSAYS[ei].q)}</button>`).join("")}</div><textarea class="ans" id="a" style="min-height:200px" placeholder="Pick a question above, then write…">${esc(prev?prev.t:"")}</textarea>`;}
+ $("#app").innerHTML=`<section class="panel">${hud(EX.i,n,"–")}<b>${sec}</b>${body}<div class="row"><button class="btn ghost" id="bk" ${EX.i?"":"disabled"}>← Back</button><button class="btn" id="nx">${EX.i===n-1?"Finish ✔":"Next →"}</button></div></section>`;
+ let choice=prev&&prev.c!=null?prev.c:null;
+ document.querySelectorAll(".opt[data-o]").forEach(b=>b.onclick=()=>{EX.ans[EX.i]=b.dataset.o;document.querySelectorAll(".opt").forEach(x=>x.classList.toggle("sel",x===b));});
+ document.querySelectorAll(".opt[data-j]").forEach(b=>b.onclick=()=>{choice=+b.dataset.j;document.querySelectorAll(".opt[data-j]").forEach(x=>x.classList.toggle("sel",x===b));});
+ const grab=()=>{if(it.t==="match")EX.ans[EX.i]=[...document.querySelectorAll("select.m")].map(s=>s.value);if(it.t==="id"||it.t==="essay")EX.ans[EX.i]=$("#a").value;if(it.t==="essay2")EX.ans[EX.i]={c:choice,t:$("#a").value};};
+ $("#nx").onclick=()=>{grab();EX.i++;exStep();};$("#bk").onclick=()=>{grab();EX.i--;exStep();};}
+function exFinish(){let pts=0;const rows=[],chs={};const add=(ch,ok,w)=>{const s=chs[ch]||(chs[ch]=[0,0]);s[1]+=w;if(ok)s[0]+=w;};
+ EX.items.forEach((it,i)=>{const a=EX.ans[i];
+  if(it.t==="match")it.cards.forEach((c,j)=>{const ok=!!a&&a[j]!==""&&it.dorder[+a[j]]===c;if(ok)pts+=1.5;add(c.ch,ok,1.5);stat(c.ch,ok);rows.push(["M","Match: "+c.t,a&&a[j]!==""?"ABCDEFG"[+a[j]]:"(blank)",ok,"ABCDEFG"[it.dorder.indexOf(c)]+". "+c.d]);});
+  if(it.t==="mc"){const ok=a===it.ans;if(ok)pts+=2;add(it.ch,ok,2);stat(it.ch,ok);rows.push(["MC",it.q,a||"(blank)",ok,it.ans]);}});
+ const writ=EX.items.map((it,i)=>({it,i,a:EX.ans[i]})).filter(x=>["id","essay","essay2"].includes(x.it.t));
+ const block=x=>{if(x.it.t==="id"){const c=x.it.c;return `<div class="lesson">${tag(c.ch)}<b>Identify: ${esc(c.t)}</b><div><i>You wrote:</i> ${esc(x.a||"")||"<span class='muted'>(blank)</span>"}</div><div class="fb ok"><b>Model:</b> ${esc(c.d)}</div><div class="row">Score (0–5): ${[0,1,2,3,4,5].map(p=>`<label><input type="radio" name="w${x.i}" value="${p}" ${p===(x.a&&x.a.trim()?3:0)?"checked":""}> ${p}</label>`).join(" ")}</div></div>`;}
+  const ei=x.it.t==="essay"?x.it.req:(x.a&&x.a.c!=null?x.it.opts[x.a.c]:x.it.opts[0]);const txt=x.it.t==="essay"?(x.a||""):(x.a?x.a.t:"");const e=ESSAYS[ei];const r=kwCheck(e.k,txt);const sug=Math.min(16,Math.round(r.filter(z=>z.hit).length/r.length*12)+(txt.split(/\n\s*\n/).filter(p=>p.trim()).length>=3?4:txt.trim()?2:0));
+  return `<div class="lesson">${tag(e.u)}<b>${esc(e.q)}</b><div><i>You wrote:</i> ${esc(txt)||"<span class='muted'>(blank)</span>"}</div><div class="keys">${r.map(z=>`<span class="key ${z.hit?"hit":"miss"}">${z.hit?"✓":"✗"} ${esc(z.g[0])}</span>`).join("")}</div><div class="fb ok"><b>Model:</b> ${esc(e.a)}</div><label>Score (0–16): <input type="number" min="0" max="16" class="ans" style="max-width:100px" name="w${x.i}" value="${sug}"></label></div>`;};
+ $("#app").innerHTML=`<section class="panel"><h2>Almost done: score your written answers</h2><p class="muted">Compare with the model and score yourself honestly. The suggested score is just a starting point.</p>${writ.map(block).join("")}<div class="row"><button class="btn" id="fin">See my score</button></div></section>`;
+ $("#fin").onclick=()=>{let wp=0;writ.forEach(x=>{const el=document.querySelector(`input[name="w${x.i}"]:checked`)||document.querySelector(`input[name="w${x.i}"][type=number]`);let v=el?+el.value:0;const max=x.it.t==="id"?5:16;v=Math.max(0,Math.min(max,v||0));wp+=v;const ch=x.it.t==="id"?x.it.c.ch:ESSAYS[x.it.t==="essay"?x.it.req:x.it.opts[(x.a&&x.a.c)||0]].u;add(ch,v>=max*.8,max);const s=chs[ch];s[0]+=v-(v>=max*.8?max:0);});
+  const total=Math.round((pts+wp)*10)/10;const pct=Math.round(total);S.hist.push({kind:"exam",date:new Date().toISOString(),pct,score:total,total:100,chs,obj:pts,writ:wp});save();best("exam",pct);if(pct>=90)confetti(80);
+  $("#app").innerHTML=`<section class="panel" style="text-align:center;justify-items:center"><h2>Practice Midterm</h2><div class="score">${total} / 100</div><p>Matching + multiple choice: ${pts}/53 · Written: ${wp}/47 · ✅ saved to My Progress</p><p style="font-size:18px">${pct>=90?"🌟 Amazing! You're ready.":pct>=75?"💪 Solid! Review the misses below.":"📖 Good start. Study the units below, then try again."}</p>
+  <div class="keys" style="justify-content:center">${Object.entries(chs).map(([c,[a,b]])=>`<span class="key" style="background:${CHC[c].color};color:#fff">${CHC[c].short}: ${Math.round(a/b*100)}%</span>`).join("")}</div></section>
+  <section class="panel"><h2>Review: matching & multiple choice</h2><table class="t"><tr><th></th><th>Question</th><th>You</th><th>Correct</th></tr>${rows.map(r=>`<tr style="background:${r[3]?"#f0fbf3":"#fff1f2"}"><td>${r[0]}</td><td style="font-size:14px">${esc(r[1])}</td><td>${r[3]?"✅":"❌"} ${esc(r[2])}</td><td style="font-size:14px"><b>${esc(r[4])}</b></td></tr>`).join("")}</table>
+  <div class="row"><button class="btn" onclick="examStart()">Take another</button><button class="btn ghost" onclick="nav('prog')">📈 My Progress</button></div></section>`;window.scrollTo(0,0);};}
+
+// ================= PROGRESS =================
+let resetArm=false;
+function prog(){const E=S.hist.filter(h=>h.kind==="exam"),Q=S.hist.filter(h=>h.kind==="quiz");
+ const chBox=n=>{const cs=CARDS.filter(c=>c.ch===n);return [cs.filter(c=>(S.box[c.id]||0)>=2).length,cs.length];};
+ const bars=H=>`<div class="chart">${H.slice(-20).map((h,i)=>`<div class="b"><span>${h.pct}</span><i style="height:${Math.max(4,h.pct*1.1)}px;background:${h.pct>=90?"#15803d":h.pct>=75?"#1d4ed8":h.pct>=60?"#e3a008":"#c02637"}"></i><span>#${H.length-Math.min(20,H.length)+i+1}</span></div>`).join("")}</div>`;
+ const planDone=PLAN.filter((_,i)=>S.plan[i]).length;const essaysNailed=ESSAYS.filter((_,i)=>S.box["essay:"+i]===2).length;
+ $("#app").innerHTML=`<section class="panel"><h2>📈 My Progress</h2>
+ <div class="row"><span class="key" style="font-size:15px">🗓️ Plan: ${planDone}/${PLAN.length}</span><span class="key" style="font-size:15px">✍️ Essays nailed: ${essaysNailed}/${ESSAYS.length}</span><span class="key" style="font-size:15px">🕰️ Timeline best: ${S.best.time!=null?S.best.time+"%":"–"}</span></div>
+ <h3>By unit</h3><table class="t"><tr><th>Unit</th><th>Flashcards mastered</th><th>Accuracy (all games)</th></tr>${CH.map(c=>{const [m,t]=chBox(c.n);const s=S.stat[c.n];const pc=s?Math.round(s[0]/s[1]*100):null;return `<tr><td><b style="color:${c.color}">${c.title}</b></td><td><div class="bar" style="max-width:150px"><i style="width:${m/t*100}%;background:${c.color}"></i></div>${m}/${t}</td><td>${pc==null?"<span class='muted'>not yet</span>":`<b style="color:${pc>=85?"#15803d":pc>=70?"#b45309":"#c02637"}">${pc}%</b>`}</td></tr>`;}).join("")}</table>
+ <h3>Sort games</h3><div class="keys">${SORTS.map(s=>{const b=S.best["sort_"+s.key];return `<span class="key ${b===100?"hit":b!=null?"miss":""}">${esc(s.title.split("?")[0])}: ${b==null?"–":b+"%"}</span>`;}).join("")}</div>
+ ${E.length?`<h3>Practice Midterm scores (out of 100)</h3>${bars(E)}<table class="t"><tr><th>#</th><th>Date</th><th>Score</th><th>By unit</th></tr>${E.map((h,i)=>({h,i})).reverse().map(({h,i})=>`<tr><td>${i+1}</td><td>${new Date(h.date).toLocaleString([], {month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})}</td><td><b>${h.score}</b> <span class="muted">(obj ${h.obj}/53, written ${h.writ}/47)</span></td><td style="font-size:14px">${Object.entries(h.chs||{}).map(([c,[a,b]])=>`${CHC[c].short}: ${Math.round(a/b*100)}%`).join(" · ")}</td></tr>`).join("")}</table>`:`<div class="tip">Take a 📝 Practice Midterm to see your scores here.</div>`}
+ ${Q.length?`<h3>Multiple-choice quiz scores (%)</h3>${bars(Q)}`:""}
+ <div class="row noprint"><button class="btn ghost" id="cp">📋 Copy summary (text to Mom)</button><button class="btn ghost" onclick="window.print()">🖨️ Print</button><button class="btn ${resetArm?"red":"ghost"}" id="rs">${resetArm?"Tap again to erase everything":"Reset progress"}</button></div><div id="cpm" class="muted"></div>
+ <p class="muted" style="font-size:13px">Progress is saved in this browser on this device. Use the same device and browser each time.</p></section>`;
+ $("#cp").onclick=()=>{const txt=`Olivia, Social Studies midterm prep: Practice midterms: ${E.map(h=>h.score+"/100").join(", ")||"none yet"}. Flashcards mastered: ${CARDS.filter(c=>(S.box[c.id]||0)>=2).length}/${CARDS.length}. Essays nailed: ${essaysNailed}/${ESSAYS.length}. Study plan ${planDone}/${PLAN.length}.`;
+  try{navigator.clipboard.writeText(txt).then(()=>$("#cpm").textContent="Copied! Paste it in a text.",()=>$("#cpm").textContent=txt);}catch(e){$("#cpm").textContent=txt;}};
+ $("#rs").onclick=()=>{if(!resetArm){resetArm=true;prog();setTimeout(()=>{if(resetArm){resetArm=false;if(view==="prog")prog();}},4000);return;}resetArm=false;S={box:{},hist:[],stat:{},chs:[1,2,3,4,5],plan:{},best:{}};save();prog();};}
+
+nav("home");
+
+</script></body></html>
